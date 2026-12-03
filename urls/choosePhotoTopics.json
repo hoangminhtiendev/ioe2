@@ -859,12 +859,12 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/dress.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe2/photos/shirt.png",
+          "https://hoangminhtiendev.github.io/ioe2/photos/hat.png",
           "https://hoangminhtiendev.github.io/ioe2/photos/jacket.png",
           "https://hoangminhtiendev.github.io/ioe2/photos/dress.png"
         ],
         "imageNames": [
-          "shirt",
+          "hat",
           "jacket",
           "dress"
         ],
@@ -4368,16 +4368,16 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shirt.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe2/photos/shirt.png",
-          "https://hoangminhtiendev.github.io/ioe2/photos/jacket.png",
+          "https://hoangminhtiendev.github.io/ioe2/photos/socks.png",
+          "https://hoangminhtiendev.github.io/ioe2/photos/hat.png",
           "https://hoangminhtiendev.github.io/ioe2/photos/skirt.png"
         ],
         "imageNames": [
-          "shirt",
-          "jacket",
+          "socks",
+          "hat",
           "skirt"
         ],
-        "correctIndex": 0,
+        "correctIndex": 2,
         "hint": "shirt: cái áo sơ mi"
       },
       {
@@ -7027,14 +7027,14 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shirt.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe2/photos/jacket.png",
+          "https://hoangminhtiendev.github.io/ioe2/photos/skirt.png",
           "https://hoangminhtiendev.github.io/ioe2/photos/sock.png",
-          "https://hoangminhtiendev.github.io/ioe2/photos/shirt.png"
+          "https://hoangminhtiendev.github.io/ioe2/photos/hat.png"
         ],
         "imageNames": [
-          "jacket",
+          "skirt",
           "sock",
-          "shirt"
+          "hat"
         ],
         "correctIndex": 2,
         "hint": "shirt: cái áo sơ mi"
@@ -21762,12 +21762,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe2/photos/itsablackrobot.png",
           "https://hoangminhtiendev.github.io/ioe2/photos/itsawhitejacket.png",
-          "https://hoangminhtiendev.github.io/ioe2/photos/itsawhiteshirt.png"
+          "https://hoangminhtiendev.github.io/ioe2/photos/itsawhitecap.png"
         ],
         "imageNames": [
           "It's a black robot.",
           "It's a white jacket.",
-          "It's a white shirt."
+          "It's a white cap."
         ],
         "correctIndex": 1,
         "hint": "It's a white jacket: Đó là một cái áo khoác màu trắng."
@@ -24693,12 +24693,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe2/photos/itsabrownskirt.png",
           "https://hoangminhtiendev.github.io/ioe2/photos/itsabrownjacket.png",
-          "https://hoangminhtiendev.github.io/ioe2/photos/itsabrownshirt.png"
+          "https://hoangminhtiendev.github.io/ioe2/photos/itsabrowncap.png"
         ],
         "imageNames": [
           "It's a brown skirt.",
           "It's a brown jacket.",
-          "It's a brown shirt."
+          "It's a brown cap."
         ],
         "correctIndex": 0,
         "hint": "It's a brown skirt: Đó là một cái chân váy màu nâu."

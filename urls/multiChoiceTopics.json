@@ -1466,7 +1466,7 @@
       },
       {
         "id": 906,
-        "question": "The letter after W is Y.",
+        "question": "The letter right after W is Y.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -1474,7 +1474,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter after W is Y. → Chữ cái liền sau chữ W là chữ Y."
+        "hint": "✅ B. False\nThe letter right after W is Y. → Chữ cái liền sau chữ W là chữ Y."
       },
       {
         "id": 907,
@@ -2294,7 +2294,7 @@
       },
       {
         "id": 975,
-        "question": "The letter after A is B.",
+        "question": "The letter right after A is B.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -2302,7 +2302,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter after A is B. → Chữ cái liền sau chữ A là chữ B."
+        "hint": "✅ A. True\nThe letter right after A is B. → Chữ cái liền sau chữ A là chữ B."
       },
       {
         "id": 976,
@@ -4769,7 +4769,7 @@
       },
       {
         "id": 1064,
-        "question": "The letter after S is U.",
+        "question": "The letter right after S is U.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -4777,7 +4777,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter after S is U. → Chữ cái liền sau chữ S là chữ U."
+        "hint": "✅ B. False\nThe letter right after S is U. → Chữ cái liền sau chữ S là chữ U."
       },
       {
         "id": 1065,
@@ -4817,7 +4817,7 @@
       },
       {
         "id": 1068,
-        "question": "The letter after U is V.",
+        "question": "The letter right after U is V.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -4825,7 +4825,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter after U is V. → Chữ cái liền sau chữ U là chữ V."
+        "hint": "✅ A. True\nThe letter right after U is V. → Chữ cái liền sau chữ U là chữ V."
       },
       {
         "id": 1069,
@@ -4889,7 +4889,7 @@
       },
       {
         "id": 1074,
-        "question": "The letter after O is Q.",
+        "question": "The letter right after O is Q.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -4897,7 +4897,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter after O is Q. → Chữ cái liền sau chữ O là chữ Q."
+        "hint": "✅ B. False\nThe letter right after O is Q. → Chữ cái liền sau chữ O là chữ Q."
       },
       {
         "id": 1075,
@@ -6620,7 +6620,7 @@
       },
       {
         "id": 1101,
-        "question": "The letter before B is C.",
+        "question": "The letter right before B is C.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -6628,7 +6628,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter before B is C. → Chữ cái liền trước chữ B là chữ C."
+        "hint": "✅ B. False\nThe letter right before B is C. → Chữ cái liền trước chữ B là chữ C."
       },
       {
         "id": 1102,
@@ -6692,7 +6692,7 @@
       },
       {
         "id": 1107,
-        "question": "The letter before Q is P.",
+        "question": "The letter right before Q is P.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -6700,7 +6700,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter before Q is P. → Chữ cái liền trước chữ Q là chữ P."
+        "hint": "✅ A. True\nThe letter right before Q is P. → Chữ cái liền trước chữ Q là chữ P."
       },
       {
         "id": 1108,
@@ -6980,7 +6980,7 @@
       },
       {
         "id": 1131,
-        "question": "The letter after G is H.",
+        "question": "The letter right after G is H.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -6988,7 +6988,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter after G is H. → Chữ cái liền sau chữ G là chữ H."
+        "hint": "✅ A. True\nThe letter right after G is H. → Chữ cái liền sau chữ G là chữ H."
       },
       {
         "id": 1132,
@@ -7376,7 +7376,7 @@
       },
       {
         "id": 1164,
-        "question": "The letter after O is P.",
+        "question": "The letter right after O is P.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -7384,7 +7384,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter after O is P. → Chữ cái liền sau chữ O là chữ P."
+        "hint": "✅ A. True\nThe letter right after O is P. → Chữ cái liền sau chữ O là chữ P."
       },
       {
         "id": 1165,
@@ -7496,7 +7496,7 @@
       },
       {
         "id": 1174,
-        "question": "The letter before N is M.",
+        "question": "The letter right before N is M.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -7504,7 +7504,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter before N is M. → Chữ cái liền trước chữ N là chữ M."
+        "hint": "✅ A. True\nThe letter right before N is M. → Chữ cái liền trước chữ N là chữ M."
       },
       {
         "id": 1175,
@@ -7911,7 +7911,7 @@
       },
       {
         "id": 307,
-        "question": "<i>Find the mistake.</i>\n<b>My grandma have a green doll.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>My grandma <u>have</u> <u>a</u> <u>green</u> <u>doll</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -8163,7 +8163,7 @@
       },
       {
         "id": 325,
-        "question": "<i>Find the mistake.</i>\n<b>These is my puzzle.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>These</u> <u>is</u> <u>my</u> <u>puzzle</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -8219,7 +8219,7 @@
       },
       {
         "id": 329,
-        "question": "<i>Find the mistake.</i>\n<b>There are three bird in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>three</u> <u>bird</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -8373,7 +8373,7 @@
       },
       {
         "id": 340,
-        "question": "<i>Find the mistake.</i>\n<b>There are five goat in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>five</u> <u>goat</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -8485,7 +8485,7 @@
       },
       {
         "id": 348,
-        "question": "<i>Find the mistake.</i>\n<b>My grandma have a red notebook.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>My grandma <u>have</u> <u>a</u> <u>red</u> <u>notebook</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -8877,7 +8877,7 @@
       },
       {
         "id": 376,
-        "question": "<i>Find the mistake.</i>\n<b>I likes rice and water.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>I <u>likes</u> <u>rice</u> <u>and</u> <u>water</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -8975,7 +8975,7 @@
       },
       {
         "id": 383,
-        "question": "<i>Find the mistake.</i>\n<b>This is I robot.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>This</u> <u>is</u> <u>I</u> <u>robot</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -9059,7 +9059,7 @@
       },
       {
         "id": 389,
-        "question": "<i>Find the mistake.</i>\n<b>There are six duck in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>six</u> <u>duck</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -9371,7 +9371,7 @@
       },
       {
         "id": 1213,
-        "question": "The letter after A is C.",
+        "question": "The letter right after A is C.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -9379,7 +9379,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter after A is C. → Chữ cái liền sau chữ A là chữ C."
+        "hint": "✅ B. False\nThe letter right after A is C. → Chữ cái liền sau chữ A là chữ C."
       },
       {
         "id": 1214,
@@ -9575,7 +9575,7 @@
       },
       {
         "id": 1230,
-        "question": "The letter before T is U.",
+        "question": "The letter right before T is U.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -9583,7 +9583,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter before T is U. → Chữ cái liền trước chữ T là chữ U."
+        "hint": "✅ B. False\nThe letter right before T is U. → Chữ cái liền trước chữ T là chữ U."
       },
       {
         "id": 1231,
@@ -10259,7 +10259,7 @@
       },
       {
         "id": 1287,
-        "question": "The letter after C is E.",
+        "question": "The letter right after C is E.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -10267,7 +10267,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter after C is E. → Chữ cái liền sau chữ C là chữ E."
+        "hint": "✅ B. False\nThe letter right after C is E. → Chữ cái liền sau chữ C là chữ E."
       },
       {
         "id": 1288,
@@ -10560,7 +10560,7 @@
       },
       {
         "id": 410,
-        "question": "<i>Find the mistake.</i>\n<b>My brother have a green top.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>My brother <u>have</u> <u>a</u> <u>green</u> <u>top</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -10770,7 +10770,7 @@
       },
       {
         "id": 425,
-        "question": "<i>Find the mistake.</i>\n<b>I have a ant and a bird.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>I</u> <u>have</u> <u>a</u> ant <u>and</u> a bird.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -10854,7 +10854,7 @@
       },
       {
         "id": 431,
-        "question": "<i>Find the mistake.</i>\n<b>I have a egg and a pig.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>I</u> <u>have</u> <u>a</u> egg <u>and</u> a pig.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -11008,7 +11008,7 @@
       },
       {
         "id": 442,
-        "question": "<i>Find the mistake.</i>\n<b>My brother have two pigs.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>My</u> brother <u>have</u> <u>two</u> <u>pigs</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -11078,7 +11078,7 @@
       },
       {
         "id": 447,
-        "question": "<i>Find the mistake.</i>\n<b>Mary have a yellow puppet.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Mary <u>have</u> <u>a</u> <u>yellow</u> <u>puppet</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -11134,7 +11134,7 @@
       },
       {
         "id": 451,
-        "question": "<i>Find the mistake.</i>\n<b>My brother have two rabbits.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>My</u> brother <u>have</u> <u>two</u> <u>rabbits</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -11722,7 +11722,7 @@
       },
       {
         "id": 493,
-        "question": "<i>Find the mistake.</i>\n<b>My brother have two birds.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>My</u> brother <u>have</u> <u>two</u> <u>birds</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -11750,7 +11750,7 @@
       },
       {
         "id": 495,
-        "question": "<i>Find the mistake.</i>\n<b>These is my flag.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>These</u> <u>is</u> <u>my</u> <u>flag</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -11942,7 +11942,7 @@
       },
       {
         "id": 1310,
-        "question": "The letter after Q is R.",
+        "question": "The letter right after Q is R.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -11950,7 +11950,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter after Q is R. → Chữ cái liền sau chữ Q là chữ R."
+        "hint": "✅ A. True\nThe letter right after Q is R. → Chữ cái liền sau chữ Q là chữ R."
       },
       {
         "id": 1311,
@@ -12590,7 +12590,7 @@
       },
       {
         "id": 1364,
-        "question": "The letter before K is L.",
+        "question": "The letter right before K is L.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -12598,7 +12598,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter before K is L. → Chữ cái liền trước chữ K là chữ L."
+        "hint": "✅ B. False\nThe letter right before K is L. → Chữ cái liền trước chữ K là chữ L."
       },
       {
         "id": 1365,
@@ -12674,7 +12674,7 @@
       },
       {
         "id": 1371,
-        "question": "The letter before H is G.",
+        "question": "The letter right before H is G.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -12682,7 +12682,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter before H is G. → Chữ cái liền trước chữ H là chữ G."
+        "hint": "✅ A. True\nThe letter right before H is G. → Chữ cái liền trước chữ H là chữ G."
       },
       {
         "id": 1372,
@@ -13069,7 +13069,7 @@
       },
       {
         "id": 503,
-        "question": "<i>Find the mistake.</i>\n<b>My grandma have a purple boat.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>My grandma <u>have</u> <u>a</u> <u>purple</u> <u>boat</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -13097,7 +13097,7 @@
       },
       {
         "id": 505,
-        "question": "<i>Find the mistake.</i>\n<b>There is two dogs in the park.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>is</u> <u>two</u> <u>dogs</u> in the <u>park</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -13181,7 +13181,7 @@
       },
       {
         "id": 511,
-        "question": "<i>Find the mistake.</i>\n<b>My grandpa have a brown backpack.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>My grandpa <u>have</u> <u>a</u> <u>brown</u> <u>backpack</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -13251,7 +13251,7 @@
       },
       {
         "id": 516,
-        "question": "<i>Find the mistake.</i>\n<b>Ben are my friend.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>Ben</u> <u>are</u> <u>my</u> <u>friend</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -13279,7 +13279,7 @@
       },
       {
         "id": 518,
-        "question": "<i>Find the mistake.</i>\n<b>I likes bread and apples.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>I <u>likes</u> <u>bread</u> <u>and</u> <u>apples</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -13545,7 +13545,7 @@
       },
       {
         "id": 537,
-        "question": "<i>Find the mistake.</i>\n<b>I am eight year old.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>I <u>am</u> <u>eight</u> <u>year</u> <u>old</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -13755,7 +13755,7 @@
       },
       {
         "id": 552,
-        "question": "<i>Find the mistake.</i>\n<b>There are two duck in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>two</u> <u>duck</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -14077,7 +14077,7 @@
       },
       {
         "id": 575,
-        "question": "<i>Find the mistake.</i>\n<b>I is five years old.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>I <u>is</u> <u>five</u> <u>years</u> <u>old</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -14301,7 +14301,7 @@
       },
       {
         "id": 591,
-        "question": "<i>Find the mistake.</i>\n<b>I likes bread and cookies.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>I <u>likes</u> <u>bread</u> <u>and</u> <u>cookies</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -14717,7 +14717,7 @@
       },
       {
         "id": 1424,
-        "question": "The letter after U is W.",
+        "question": "The letter right after U is W.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -14725,7 +14725,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter after U is W. → Chữ cái liền sau chữ U là chữ W."
+        "hint": "✅ B. False\nThe letter right after U is W. → Chữ cái liền sau chữ U là chữ W."
       },
       {
         "id": 1425,
@@ -15970,7 +15970,7 @@
       },
       {
         "id": 624,
-        "question": "<i>Find the mistake.</i>\n<b>Rosy have a brown bike.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Rosy <u>have</u> <u>a</u> <u>brown</u> <u>bike</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -15998,7 +15998,7 @@
       },
       {
         "id": 626,
-        "question": "<i>Find the mistake.</i>\n<b>Rosy are my friend.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>Rosy</u> <u>are</u> <u>my</u> <u>friend</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -16012,7 +16012,7 @@
       },
       {
         "id": 627,
-        "question": "<i>Find the mistake.</i>\n<b>Linh is sing in the classroom.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Linh is <u>sing</u> <u>in</u> <u>the</u> <u>classroom</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -16264,7 +16264,7 @@
       },
       {
         "id": 645,
-        "question": "<i>Find the mistake.</i>\n<b>Dan is sing in the classroom.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Dan is <u>sing</u> <u>in</u> <u>the</u> <u>classroom</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -16278,7 +16278,7 @@
       },
       {
         "id": 646,
-        "question": "<i>Find the mistake.</i>\n<b>Phong are my friend.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>Phong</u> <u>are</u> <u>my</u> <u>friend</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -16390,7 +16390,7 @@
       },
       {
         "id": 654,
-        "question": "<i>Find the mistake.</i>\n<b>Tony have a white bike.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Tony <u>have</u> <u>a</u> <u>white</u> <u>bike</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -16726,7 +16726,7 @@
       },
       {
         "id": 678,
-        "question": "<i>Find the mistake.</i>\n<b>My sister are in the bedroom.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>My sister <u>are</u> <u>in</u> <u>the</u> <u>bedroom</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -16782,7 +16782,7 @@
       },
       {
         "id": 682,
-        "question": "<i>Find the mistake.</i>\n<b>I is six years old.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>I <u>is</u> <u>six</u> <u>years</u> <u>old</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -16824,7 +16824,7 @@
       },
       {
         "id": 685,
-        "question": "<i>Find the mistake.</i>\n<b>There are nine cat in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>nine</u> <u>cat</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -17468,7 +17468,7 @@
       },
       {
         "id": 1536,
-        "question": "The letter before N is O.",
+        "question": "The letter right before N is O.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -17476,11 +17476,11 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter before N is O. → Chữ cái liền trước chữ N là chữ O."
+        "hint": "✅ B. False\nThe letter right before N is O. → Chữ cái liền trước chữ N là chữ O."
       },
       {
         "id": 1537,
-        "question": "The letter after C is D.",
+        "question": "The letter right after C is D.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -17488,7 +17488,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter after C is D. → Chữ cái liền sau chữ C là chữ D."
+        "hint": "✅ A. True\nThe letter right after C is D. → Chữ cái liền sau chữ C là chữ D."
       },
       {
         "id": 1538,
@@ -17876,7 +17876,7 @@
       },
       {
         "id": 1570,
-        "question": "The letter before E is F.",
+        "question": "The letter right before E is F.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -17884,7 +17884,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter before E is F. → Chữ cái liền trước chữ E là chữ F."
+        "hint": "✅ B. False\nThe letter right before E is F. → Chữ cái liền trước chữ E là chữ F."
       },
       {
         "id": 1571,
@@ -18104,7 +18104,7 @@
       },
       {
         "id": 1589,
-        "question": "The letter after K is M.",
+        "question": "The letter right after K is M.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18112,7 +18112,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. False\nThe letter after K is M. → Chữ cái liền sau chữ K là chữ M."
+        "hint": "✅ B. False\nThe letter right after K is M. → Chữ cái liền sau chữ K là chữ M."
       },
       {
         "id": 1590,
@@ -18176,7 +18176,7 @@
       },
       {
         "id": 1595,
-        "question": "The letter before T is S.",
+        "question": "The letter right before T is S.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18184,7 +18184,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter before T is S. → Chữ cái liền trước chữ T là chữ S."
+        "hint": "✅ A. True\nThe letter right before T is S. → Chữ cái liền trước chữ T là chữ S."
       },
       {
         "id": 1596,
@@ -18353,7 +18353,7 @@
       },
       {
         "id": 708,
-        "question": "<i>Find the mistake.</i>\n<b>How many rabbit can you see?</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>How</u> <u>many</u> <u>rabbit</u> can you <u>see</u>?</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18423,7 +18423,7 @@
       },
       {
         "id": 713,
-        "question": "<i>Find the mistake.</i>\n<b>This is I eraser.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>This</u> <u>is</u> <u>I</u> <u>eraser</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18437,7 +18437,7 @@
       },
       {
         "id": 714,
-        "question": "<i>Find the mistake.</i>\n<b>Nam is sing in the classroom.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Nam is <u>sing</u> <u>in</u> <u>the</u> <u>classroom</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18479,7 +18479,7 @@
       },
       {
         "id": 717,
-        "question": "<i>Find the mistake.</i>\n<b>There are eight bird in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>eight</u> <u>bird</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18535,7 +18535,7 @@
       },
       {
         "id": 721,
-        "question": "<i>Find the mistake.</i>\n<b>There are four rabbit in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>four</u> <u>rabbit</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18563,7 +18563,7 @@
       },
       {
         "id": 723,
-        "question": "<i>Find the mistake.</i>\n<b>There are five dog in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>five</u> <u>dog</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18633,7 +18633,7 @@
       },
       {
         "id": 728,
-        "question": "<i>Find the mistake.</i>\n<b>My brother have two goats.</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>My</u> brother <u>have</u> <u>two</u> <u>goats</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18703,7 +18703,7 @@
       },
       {
         "id": 733,
-        "question": "<i>Find the mistake.</i>\n<b>Tony is read in the bedroom.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Tony is <u>read</u> <u>in</u> <u>the</u> <u>bedroom</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18759,7 +18759,7 @@
       },
       {
         "id": 737,
-        "question": "<i>Find the mistake.</i>\n<b>How many dog can you see?</b>",
+        "question": "<i>Find the mistake.</i>\n<b><u>How</u> <u>many</u> <u>dog</u> can you <u>see</u>?</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -18857,7 +18857,7 @@
       },
       {
         "id": 744,
-        "question": "<i>Find the mistake.</i>\n<b>I likes cake and bananas.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>I <u>likes</u> <u>cake</u> <u>and</u> <u>bananas</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -19193,7 +19193,7 @@
       },
       {
         "id": 768,
-        "question": "<i>Find the mistake.</i>\n<b>Phong have a brown chair.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>Phong <u>have</u> <u>a</u> <u>brown</u> <u>chair</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -19207,7 +19207,7 @@
       },
       {
         "id": 769,
-        "question": "<i>Find the mistake.</i>\n<b>There are seven rabbit in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>seven</u> <u>rabbit</u> in the <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -19347,7 +19347,7 @@
       },
       {
         "id": 779,
-        "question": "<i>Find the mistake.</i>\n<b>There is two frogs in the park.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>There <u>is</u> <u>two</u> <u>frogs</u> in the <u>park</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -19613,7 +19613,7 @@
       },
       {
         "id": 798,
-        "question": "<i>Find the mistake.</i>\n<b>My sister are in the garden.</b>",
+        "question": "<i>Find the mistake.</i>\n<b>My sister <u>are</u> <u>in</u> <u>the</u> <u>garden</u>.</b>",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -20519,7 +20519,7 @@
       },
       {
         "id": 1673,
-        "question": "The letter before K is J.",
+        "question": "The letter right before K is J.",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
@@ -20527,7 +20527,7 @@
           "B. False"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. True\nThe letter before K is J. → Chữ cái liền trước chữ K là chữ J."
+        "hint": "✅ A. True\nThe letter right before K is J. → Chữ cái liền trước chữ K là chữ J."
       },
       {
         "id": 1674,

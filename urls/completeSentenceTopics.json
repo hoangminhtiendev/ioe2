@@ -3035,11 +3035,11 @@
       },
       {
         "id": 377,
-        "sentence": "I'm wearing a red _ _ _ _.",
+        "sentence": "I'm wearing a pair of red _ _ _ _s.",
         "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/imwearingaredsock.png",
         "audioUrl": "",
         "answer": "sock",
-        "hint": "I'm wearing a red sock: Mình đang mặc một chiếc tất màu đỏ."
+        "hint": "I'm wearing a pair of red socks: Mình đang mặc một đôi tất màu đỏ."
       },
       {
         "id": 378,

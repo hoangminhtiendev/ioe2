@@ -6,108 +6,199 @@
     "scenes": [
       {
         "id": 1,
-        "word": "ball",
-        "meaning": "brother (anh/em trai)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/brother.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/brother.mp3"
+        "word": "annie",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/annie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/annie.mp3"
       },
       {
         "id": 2,
-        "word": "bike",
-        "meaning": "family (gia đình)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/family.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/family.mp3"
+        "word": "ao dai",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/aodai.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/aodai.mp3"
       },
       {
         "id": 3,
-        "word": "book",
-        "meaning": "father (cha/bố)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/father.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/father.mp3"
-      },
-      {
-        "id": 0,
-        "word": "a ball",
+        "word": "apple",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
-      },
-      {
-        "id": 0,
-        "word": "a bike",
-        "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
-      },
-      {
-        "id": 0,
-        "word": "a book",
-        "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
-      },
-      {
-        "id": 4,
-        "word": "hi",
-        "meaning": "grandfather (ông nội/ông ngoại)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/grandfather.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/grandfather.mp3"
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/apple.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/apple.mp3"
       },
       {
         "id": 5,
-        "word": "bye",
-        "meaning": "grandmother (bà nội/bà ngoại)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/grandmother.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/grandmother.mp3"
+        "word": "australia",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/australia.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/australia.mp3"
       },
       {
         "id": 6,
-        "word": "Hi, I'm Bill",
-        "meaning": "grandfatherrents (ông bà)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/grandfatherrents.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/grandfatherrents.mp3"
+        "word": "ba",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ba.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ba.mp3"
       },
       {
         "id": 7,
-        "word": "Bye, Bill",
-        "meaning": "mother (mẹ)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/mother.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/mother.mp3"
+        "word": "bag",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bag.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bag.mp3"
       },
       {
         "id": 8,
-        "word": "school",
-        "meaning": "parents (cha mẹ)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/parents.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/parents.mp3"
+        "word": "ball",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ball.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ball.mp3"
       },
       {
         "id": 9,
-        "word": "playground",
-        "meaning": "sister (chị/em gái)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/sister.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/sister.mp3"
+        "word": "balloon",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/balloon.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/balloon.mp3"
       },
       {
         "id": 10,
-        "word": "school playground",
-        "meaning": "son (con trai)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/son.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/son.mp3"
+        "word": "banana",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/banana.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/banana.mp3"
       },
       {
         "id": 11,
-        "word": "b",
-        "meaning": "eleven (mười một)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/eleven.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/eleven.mp3"
+        "word": "bao",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bao.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bao.mp3"
       },
       {
-        "id": 0,
-        "word": "Billy is in the school playground.",
+        "id": 12,
+        "word": "bathroom",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bathroom.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bathroom.mp3"
+      },
+      {
+        "id": 13,
+        "word": "bear",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bear.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bear.mp3"
+      },
+      {
+        "id": 177,
+        "word": "phuong",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/phuong.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/phuong.mp3"
+      },
+      {
+        "id": 178,
+        "word": "pineapple",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pineapple.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pineapple.mp3"
+      },
+      {
+        "id": 179,
+        "word": "pink",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pink.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pink.mp3"
+      },
+      {
+        "id": 180,
+        "word": "pizza",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pizza.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pizza.mp3"
+      },
+      {
+        "id": 181,
+        "word": "plane",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/plane.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/plane.mp3"
+      },
+      {
+        "id": 182,
+        "word": "please.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/please.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/please.mp3"
+      },
+      {
+        "id": 183,
+        "word": "polly",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/polly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/polly.mp3"
+      },
+      {
+        "id": 184,
+        "word": "popcorn",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/popcorn.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/popcorn.mp3"
+      },
+      {
+        "id": 265,
+        "word": "you're welcome.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/yourewelcome.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/yourewelcome.mp3"
+      },
+      {
+        "id": 266,
+        "word": "zebra",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/zebra.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/zebra.mp3"
+      },
+      {
+        "id": 267,
+        "word": "zebu",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/zebu.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/zebu.mp3"
+      },
+      {
+        "id": 268,
+        "word": "zoo",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/zoo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/zoo.mp3"
+      },
+      {
+        "id": 269,
+        "word": "Bye, Ba.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byeba.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byeba.mp3"
+      },
+      {
+        "id": 339,
+        "word": "He has a chicken.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasachicken.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasachicken.mp3"
+      },
+      {
+        "id": 340,
+        "word": "He has a cup.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasacup.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasacup.mp3"
+      },
+      {
+        "id": 341,
+        "word": "He has a desk.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasadesk.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasadesk.mp3"
       }
     ]
   },
@@ -117,158 +208,389 @@
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/family.png",
     "scenes": [
       {
-        "id": 12,
-        "word": "dining room",
-        "meaning": "twelve (mười hai)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/twelve.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/twelve.mp3"
-      },
-      {
-        "id": 13,
-        "word": "cake",
-        "meaning": "thirteen (mười ba)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/thirteen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/thirteen.mp3"
-      },
-      {
         "id": 14,
-        "word": "car",
-        "meaning": "fourteen (mười bốn)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/fourteen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/fourteen.mp3"
+        "word": "bed",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bed.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bed.mp3"
       },
       {
         "id": 15,
-        "word": "cat",
-        "meaning": "fifteen (mười lăm)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/fifteen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/fifteen.mp3"
+        "word": "bedroom",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bedroom.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bedroom.mp3"
       },
       {
         "id": 16,
-        "word": "cup",
-        "meaning": "sixteen (mười sáu)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/sixteen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/sixteen.mp3"
-      },
-      {
-        "id": 0,
-        "word": "a cake",
+        "word": "bell",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
-      },
-      {
-        "id": 0,
-        "word": "a car",
-        "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
-      },
-      {
-        "id": 0,
-        "word": "a cat",
-        "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
-      },
-      {
-        "id": 0,
-        "word": "a cup",
-        "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bell.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bell.mp3"
       },
       {
         "id": 17,
-        "word": "c",
-        "meaning": "seventeen (mười bảy)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/seventeen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/seventeen.mp3"
+        "word": "ben",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ben.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ben.mp3"
       },
       {
         "id": 18,
-        "word": "I have a cake",
-        "meaning": "eighteen (mười tám)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/eighteen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/eighteen.mp3"
+        "word": "bike",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bike.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bike.mp3"
       },
       {
         "id": 19,
-        "word": "I have a car",
-        "meaning": "nineteen (mười chín)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/nineteen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/nineteen.mp3"
+        "word": "bill",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bill.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bill.mp3"
       },
       {
         "id": 20,
-        "word": "I have a cat",
-        "meaning": "twenty (hai mươi)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/twenty.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/twenty.mp3"
+        "word": "billy",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/billy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/billy.mp3"
       },
       {
         "id": 21,
-        "word": "I have a cup",
-        "meaning": "photo (ảnh/hình)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/photo.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/photo.mp3"
+        "word": "binh",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/binh.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/binh.mp3"
       },
       {
         "id": 22,
-        "word": "I have a cup and I have a car",
-        "meaning": "sure (chắc chắn)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/sure.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/sure.mp3"
+        "word": "bird",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bird.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bird.mp3"
       },
       {
         "id": 23,
-        "word": "I have a cake and I have a cat",
-        "meaning": "cook (đầu bếp)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/cook.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/cook.mp3"
+        "word": "black",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/black.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/black.mp3"
       },
       {
         "id": 24,
-        "word": "a cup and a cake",
-        "meaning": "doctor (bác sĩ)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/doctor.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/doctor.mp3"
+        "word": "blanket",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/blanket.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/blanket.mp3"
       },
       {
         "id": 25,
-        "word": "a cat and a cat",
-        "meaning": "driver (tài xế/lái xe)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/driver.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/driver.mp3"
+        "word": "blue",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/blue.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/blue.mp3"
       },
       {
         "id": 26,
-        "word": "a cake and a car",
-        "meaning": "farmer (nông dân)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/farmer.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/farmer.mp3"
+        "word": "bobby",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bobby.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bobby.mp3"
       },
       {
         "id": 27,
-        "word": "a cat and a cup",
-        "meaning": "job (công việc)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/job.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/job.mp3"
+        "word": "book",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/book.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/book.mp3"
       },
       {
-        "id": 0,
-        "word": "The cat is in the dining room.",
+        "id": 28,
+        "word": "box",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/box.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/box.mp3"
       },
       {
-        "id": 0,
-        "word": "dining room",
+        "id": 29,
+        "word": "brother",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/brother.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/brother.mp3"
+      },
+      {
+        "id": 30,
+        "word": "brown",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/brown.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/brown.mp3"
+      },
+      {
+        "id": 31,
+        "word": "bus stop",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/busstop.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/busstop.mp3"
+      },
+      {
+        "id": 32,
+        "word": "bye",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/bye.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/bye.mp3"
+      },
+      {
+        "id": 33,
+        "word": "cake",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/cake.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/cake.mp3"
+      },
+      {
+        "id": 34,
+        "word": "cambodia",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/cambodia.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/cambodia.mp3"
+      },
+      {
+        "id": 35,
+        "word": "can",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/can.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/can.mp3"
+      },
+      {
+        "id": 36,
+        "word": "canada",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/canada.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/canada.mp3"
+      },
+      {
+        "id": 37,
+        "word": "candle",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/candle.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/candle.mp3"
+      },
+      {
+        "id": 38,
+        "word": "cap",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/cap.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/cap.mp3"
+      },
+      {
+        "id": 39,
+        "word": "car",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/car.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/car.mp3"
+      },
+      {
+        "id": 40,
+        "word": "cat",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/cat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/cat.mp3"
+      },
+      {
+        "id": 41,
+        "word": "chair",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/chair.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/chair.mp3"
+      },
+      {
+        "id": 42,
+        "word": "charlie",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/charlie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/charlie.mp3"
+      },
+      {
+        "id": 185,
+        "word": "pot",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pot.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pot.mp3"
+      },
+      {
+        "id": 186,
+        "word": "puppet",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/puppet.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/puppet.mp3"
+      },
+      {
+        "id": 187,
+        "word": "purple",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/purple.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/purple.mp3"
+      },
+      {
+        "id": 188,
+        "word": "question",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/question.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/question.mp3"
+      },
+      {
+        "id": 189,
+        "word": "quiz",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/quiz.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/quiz.mp3"
+      },
+      {
+        "id": 190,
+        "word": "rainbow",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/rainbow.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/rainbow.mp3"
+      },
+      {
+        "id": 191,
+        "word": "red",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/red.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/red.mp3"
+      },
+      {
+        "id": 192,
+        "word": "ride",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ride.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ride.mp3"
+      },
+      {
+        "id": 193,
+        "word": "river",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/river.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/river.mp3"
+      },
+      {
+        "id": 194,
+        "word": "road",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/road.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/road.mp3"
+      },
+      {
+        "id": 195,
+        "word": "robot",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/robot.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/robot.mp3"
+      },
+      {
+        "id": 196,
+        "word": "rosy",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/rosy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/rosy.mp3"
+      },
+      {
+        "id": 197,
+        "word": "run",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/run.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/run.mp3"
+      },
+      {
+        "id": 198,
+        "word": "running",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/running.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/running.mp3"
+      },
+      {
+        "id": 199,
+        "word": "sail",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sail.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sail.mp3"
+      },
+      {
+        "id": 200,
+        "word": "sand",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sand.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sand.mp3"
+      },
+      {
+        "id": 201,
+        "word": "sandwich",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sandwich.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sandwich.mp3"
+      },
+      {
+        "id": 342,
+        "word": "He has a dog.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasadog.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasadog.mp3"
+      },
+      {
+        "id": 343,
+        "word": "He has a door.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasadoor.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasadoor.mp3"
+      },
+      {
+        "id": 344,
+        "word": "He has a duck.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasaduck.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasaduck.mp3"
+      },
+      {
+        "id": 345,
+        "word": "He has a fish.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasafish.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasafish.mp3"
+      },
+      {
+        "id": 346,
+        "word": "He has a goat.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasagoat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasagoat.mp3"
+      },
+      {
+        "id": 347,
+        "word": "He has a hat.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasahat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasahat.mp3"
+      },
+      {
+        "id": 348,
+        "word": "He has a horse.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasahorse.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasahorse.mp3"
+      },
+      {
+        "id": 349,
+        "word": "He has a monkey.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasamonkey.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasamonkey.mp3"
+      },
+      {
+        "id": 350,
+        "word": "He has a mouse.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasamouse.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasamouse.mp3"
       }
     ]
   },
@@ -278,158 +600,452 @@
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/father.png",
     "scenes": [
       {
-        "id": 28,
-        "word": "apple",
-        "meaning": "nurse (y tá)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/nurse.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/nurse.mp3"
-      },
-      {
-        "id": 29,
-        "word": "bag",
-        "meaning": "singer (ca sĩ)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/singer.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/singer.mp3"
-      },
-      {
-        "id": 30,
-        "word": "can",
-        "meaning": "teacher (giáo viên)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/teacher.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/teacher.mp3"
-      },
-      {
-        "id": 31,
-        "word": "hat",
-        "meaning": "worker (công nhân)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/worker.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/worker.mp3"
-      },
-      {
-        "id": 0,
-        "word": "an apple",
+        "id": 43,
+        "word": "chicken",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/chicken.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/chicken.mp3"
       },
       {
-        "id": 0,
-        "word": "a bag",
+        "id": 44,
+        "word": "chips",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/chips.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/chips.mp3"
       },
       {
-        "id": 0,
-        "word": "a can",
+        "id": 45,
+        "word": "circle",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/circle.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/circle.mp3"
       },
       {
-        "id": 0,
-        "word": "a hat",
+        "id": 46,
+        "word": "classroom",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/classroom.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/classroom.mp3"
       },
       {
-        "id": 0,
-        "word": "my can",
+        "id": 47,
+        "word": "clock",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/clock.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/clock.mp3"
       },
       {
-        "id": 0,
-        "word": "my hat",
+        "id": 48,
+        "word": "cookie",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/cookie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/cookie.mp3"
       },
       {
-        "id": 0,
-        "word": "my apple",
+        "id": 49,
+        "word": "count",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/count.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/count.mp3"
       },
       {
-        "id": 0,
-        "word": "my bag",
+        "id": 50,
+        "word": "crayon",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/crayon.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/crayon.mp3"
       },
       {
-        "id": 32,
-        "word": "a",
-        "meaning": "pupil (học sinh)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/pupil.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/pupil.mp3"
-      },
-      {
-        "id": 33,
-        "word": "at the street market",
-        "meaning": "around (xung quanh)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/around.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/around.mp3"
-      },
-      {
-        "id": 34,
-        "word": "There is an apple in the bag.",
-        "meaning": "bathroom (phòng tắm)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/bathroom.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/bathroom.mp3"
-      },
-      {
-        "id": 35,
-        "word": "Theree is a cat on the hat.",
-        "meaning": "bedroom (phòng ngủ)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/bedroom.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/bedroom.mp3"
-      },
-      {
-        "id": 36,
-        "word": "There is a can in the bag.",
-        "meaning": "behind (phía sau)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/behind.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/behind.mp3"
-      },
-      {
-        "id": 37,
-        "word": "There is an apple on the hat.",
-        "meaning": "dining room (phòng ăn)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/diningroom.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/diningroom.mp3"
-      },
-      {
-        "id": 0,
-        "word": "This is my bag.",
+        "id": 51,
+        "word": "crocodile",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/crocodile.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/crocodile.mp3"
       },
       {
-        "id": 0,
-        "word": "This is my hat.",
+        "id": 52,
+        "word": "cup",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/cup.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/cup.mp3"
       },
       {
-        "id": 0,
-        "word": "This is my apple.",
+        "id": 53,
+        "word": "daiki",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/daiki.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/daiki.mp3"
       },
       {
-        "id": 0,
-        "word": "This is my can.",
+        "id": 54,
+        "word": "dan",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/dan.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/dan.mp3"
+      },
+      {
+        "id": 55,
+        "word": "dancer",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/dancer.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/dancer.mp3"
+      },
+      {
+        "id": 56,
+        "word": "desk",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/desk.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/desk.mp3"
+      },
+      {
+        "id": 57,
+        "word": "dining room",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/diningroom.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/diningroom.mp3"
+      },
+      {
+        "id": 58,
+        "word": "dog",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/dog.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/dog.mp3"
+      },
+      {
+        "id": 59,
+        "word": "doll",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doll.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doll.mp3"
+      },
+      {
+        "id": 60,
+        "word": "door",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/door.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/door.mp3"
+      },
+      {
+        "id": 61,
+        "word": "draw",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/draw.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/draw.mp3"
+      },
+      {
+        "id": 62,
+        "word": "drive",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/drive.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/drive.mp3"
+      },
+      {
+        "id": 202,
+        "word": "school",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/school.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/school.mp3"
+      },
+      {
+        "id": 203,
+        "word": "school canteen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/schoolcanteen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/schoolcanteen.mp3"
+      },
+      {
+        "id": 204,
+        "word": "school playground",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/schoolplayground.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/schoolplayground.mp3"
+      },
+      {
+        "id": 205,
+        "word": "score a goal",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/scoreagoal.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/scoreagoal.mp3"
+      },
+      {
+        "id": 206,
+        "word": "sea",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sea.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sea.mp3"
+      },
+      {
+        "id": 270,
+        "word": "Bye, Ben.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byeben.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byeben.mp3"
+      },
+      {
+        "id": 271,
+        "word": "Bye, Bill.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byebill.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byebill.mp3"
+      },
+      {
+        "id": 272,
+        "word": "Bye, Billy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byebilly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byebilly.mp3"
+      },
+      {
+        "id": 273,
+        "word": "Bye, Hoa.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byehoa.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byehoa.mp3"
+      },
+      {
+        "id": 274,
+        "word": "Bye, Jen.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byejen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byejen.mp3"
+      },
+      {
+        "id": 275,
+        "word": "Bye, Lucy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byelucy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byelucy.mp3"
+      },
+      {
+        "id": 276,
+        "word": "Bye, Nam.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byenam.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byenam.mp3"
+      },
+      {
+        "id": 277,
+        "word": "Bye, Nick.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byenick.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byenick.mp3"
+      },
+      {
+        "id": 278,
+        "word": "Bye, Tony.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byetony.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byetony.mp3"
+      },
+      {
+        "id": 279,
+        "word": "Bye, Wendy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/byewendy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/byewendy.mp3"
+      },
+      {
+        "id": 280,
+        "word": "Can you run and jump? Yes, I can.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/canyourunandjumpyesican.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/canyourunandjumpyesican.mp3"
+      },
+      {
+        "id": 281,
+        "word": "Can you swim? Yes, I can. / No, I can't.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/canyouswimyesicannoicant.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/canyouswimyesicannoicant.mp3"
+      },
+      {
+        "id": 282,
+        "word": "Colour the cat red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthecatred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthecatred.mp3"
+      },
+      {
+        "id": 283,
+        "word": "Colour the chicken red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthechickenred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthechickenred.mp3"
+      },
+      {
+        "id": 284,
+        "word": "Colour the dog red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthedogred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthedogred.mp3"
+      },
+      {
+        "id": 285,
+        "word": "Colour the duck red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourtheduckred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourtheduckred.mp3"
+      },
+      {
+        "id": 286,
+        "word": "Colour the fish red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthefishred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthefishred.mp3"
+      },
+      {
+        "id": 287,
+        "word": "Colour the goat red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthegoatred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthegoatred.mp3"
+      },
+      {
+        "id": 288,
+        "word": "Colour the horse red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthehorsered.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthehorsered.mp3"
+      },
+      {
+        "id": 289,
+        "word": "Colour the monkey red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthemonkeyred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthemonkeyred.mp3"
+      },
+      {
+        "id": 290,
+        "word": "Colour the mouse red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthemousered.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthemousered.mp3"
+      },
+      {
+        "id": 291,
+        "word": "Colour the tiger red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourthetigerred.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourthetigerred.mp3"
+      },
+      {
+        "id": 292,
+        "word": "Colour the turtle red.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/colourtheturtlered.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/colourtheturtlered.mp3"
+      },
+      {
+        "id": 293,
+        "word": "Do you like cats? Yes, I do. / No, I don't.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doyoulikecatsyesidonoidont.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doyoulikecatsyesidonoidont.mp3"
+      },
+      {
+        "id": 320,
+        "word": "Goodbye, Kim.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyekim.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyekim.mp3"
+      },
+      {
+        "id": 351,
+        "word": "He has a pen.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasapen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasapen.mp3"
+      },
+      {
+        "id": 352,
+        "word": "He has a pencil.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasapencil.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasapencil.mp3"
+      },
+      {
+        "id": 353,
+        "word": "He has a teddy bear.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasateddybear.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasateddybear.mp3"
+      },
+      {
+        "id": 354,
+        "word": "He has a tiger.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasatiger.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasatiger.mp3"
+      },
+      {
+        "id": 355,
+        "word": "He has a top.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasatop.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasatop.mp3"
+      },
+      {
+        "id": 356,
+        "word": "He has a turtle.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasaturtle.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasaturtle.mp3"
+      },
+      {
+        "id": 357,
+        "word": "He has an apple.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasanapple.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasanapple.mp3"
+      },
+      {
+        "id": 358,
+        "word": "He's having noodles.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/heshavingnoodles.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/heshavingnoodles.mp3"
+      },
+      {
+        "id": 359,
+        "word": "He's having nuts and noodles.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/heshavingnutsandnoodles.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/heshavingnutsandnoodles.mp3"
+      },
+      {
+        "id": 360,
+        "word": "He's having nuts.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/heshavingnuts.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/heshavingnuts.mp3"
+      },
+      {
+        "id": 361,
+        "word": "He's holding a teddy bear and watching football.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hesholdingateddybearandwatchingfootball.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hesholdingateddybearandwatchingfootball.mp3"
+      },
+      {
+        "id": 362,
+        "word": "He's holding a teddy bear.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hesholdingateddybear.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hesholdingateddybear.mp3"
+      },
+      {
+        "id": 363,
+        "word": "He's running and washing.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hesrunningandwashing.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hesrunningandwashing.mp3"
+      },
+      {
+        "id": 364,
+        "word": "He's running.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hesrunning.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hesrunning.mp3"
       }
     ]
   },
@@ -439,214 +1055,354 @@
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/grandfather.png",
     "scenes": [
       {
-        "id": 0,
-        "word": "d",
-        "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
-      },
-      {
-        "id": 38,
-        "word": "door",
-        "meaning": "fence (hàng rào)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/fence.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/fence.mp3"
-      },
-      {
-        "id": 39,
+        "id": 63,
         "word": "duck",
-        "meaning": "garden (khu vườn)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/garden.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/garden.mp3"
-      },
-      {
-        "id": 40,
-        "word": "dog",
-        "meaning": "gate (cổng)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/gate.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/gate.mp3"
-      },
-      {
-        "id": 41,
-        "word": "desk",
-        "meaning": "here (ở đây)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/here.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/here.mp3"
-      },
-      {
-        "id": 42,
-        "word": "a duck",
-        "meaning": "house (ngôi nhà)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/house.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/house.mp3"
-      },
-      {
-        "id": 43,
-        "word": "a door",
-        "meaning": "in front of (phía trước)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/infrontof.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/infrontof.mp3"
-      },
-      {
-        "id": 44,
-        "word": "a dog",
-        "meaning": "kitchen (nhà bếp)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/kitchen.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/kitchen.mp3"
-      },
-      {
-        "id": 45,
-        "word": "a desk",
-        "meaning": "living room (phòng khách)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/livingroom.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/livingroom.mp3"
-      },
-      {
-        "id": 46,
-        "word": "a duck and a dog",
-        "meaning": "over there (đằng kia)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/overthere.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/overthere.mp3"
-      },
-      {
-        "id": 47,
-        "word": "a door and a desk",
-        "meaning": "pond (ao)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/pond.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/pond.mp3"
-      },
-      {
-        "id": 48,
-        "word": "This is a door.",
-        "meaning": "there (ở đó)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/there.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/there.mp3"
-      },
-      {
-        "id": 49,
-        "word": "This is a duck.",
-        "meaning": "tree (cây)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/tree.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/tree.mp3"
-      },
-      {
-        "id": 50,
-        "word": "This is a dog.",
-        "meaning": "yard (sân)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/yard.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/yard.mp3"
-      },
-      {
-        "id": 51,
-        "word": "This is a desk.",
-        "meaning": "bed (giường)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/bed.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/bed.mp3"
-      },
-      {
-        "id": 52,
-        "word": "This is a duck. It's on the desk.",
-        "meaning": "big (lớn)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/big.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/big.mp3"
-      },
-      {
-        "id": 53,
-        "word": "This is a dog. It's near the door.",
-        "meaning": "chair (ghế)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/chair.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/chair.mp3"
-      },
-      {
-        "id": 54,
-        "word": "This is a desk. It's near the window.",
-        "meaning": "desk (bàn học)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/desk.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/desk.mp3"
-      },
-      {
-        "id": 55,
-        "word": "The duck is on the desk.",
-        "meaning": "door (cửa)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/door.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/door.mp3"
-      },
-      {
-        "id": 55,
-        "word": "The duck is near the desk.",
-        "meaning": "door (cửa)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/door.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/door.mp3"
-      },
-      {
-        "id": 0,
-        "word": "The duck is near the door.",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/duck.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/duck.mp3"
       },
       {
-        "id": 0,
-        "word": "The duck is on the window.",
+        "id": 65,
+        "word": "eddie",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/eddie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/eddie.mp3"
       },
       {
-        "id": 58,
-        "word": "The duck is near the window.",
-        "meaning": "new (mới)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/new.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/new.mp3"
-      },
-      {
-        "id": 56,
-        "word": "The dog is near the door.",
-        "meaning": "in (bên trong)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/in.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/in.mp3"
-      },
-      {
-        "id": 0,
-        "word": "The dog is near the window.",
+        "id": 66,
+        "word": "egg",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/egg.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/egg.mp3"
       },
       {
-        "id": 0,
-        "word": "The dog is on the window.",
+        "id": 67,
+        "word": "eight",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/eight.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/eight.mp3"
       },
       {
-        "id": 0,
-        "word": "The dog is on the desk.",
+        "id": 68,
+        "word": "eighteen",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/eighteen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/eighteen.mp3"
       },
       {
-        "id": 59,
-        "word": "The dog is near the desk.",
-        "meaning": "old (cũ)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/old.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/old.mp3"
+        "id": 69,
+        "word": "eleven",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/eleven.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/eleven.mp3"
       },
       {
-        "id": 57,
-        "word": "The desk is near the window.",
-        "meaning": "lamp (đèn)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/lamp.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/lamp.mp3"
+        "id": 70,
+        "word": "eraser",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/eraser.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/eraser.mp3"
       },
       {
-        "id": 60,
-        "word": "in the bedroom",
-        "meaning": "on (trên)",
-        "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/on.png",
-        "audioUrl": "https://hoangminhtiendev.github.io/hocki2lop3/audios/on.mp3"
+        "id": 73,
+        "word": "falling to the ground",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/fallingtotheground.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/fallingtotheground.mp3"
+      },
+      {
+        "id": 74,
+        "word": "fan",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/fan.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/fan.mp3"
+      },
+      {
+        "id": 75,
+        "word": "father",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/father.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/father.mp3"
+      },
+      {
+        "id": 76,
+        "word": "fifteen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/fifteen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/fifteen.mp3"
+      },
+      {
+        "id": 77,
+        "word": "fish",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/fish.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/fish.mp3"
+      },
+      {
+        "id": 78,
+        "word": "five",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/five.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/five.mp3"
+      },
+      {
+        "id": 79,
+        "word": "flower",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/flower.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/flower.mp3"
+      },
+      {
+        "id": 81,
+        "word": "football match",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/footballmatch.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/footballmatch.mp3"
+      },
+      {
+        "id": 82,
+        "word": "four",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/four.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/four.mp3"
+      },
+      {
+        "id": 83,
+        "word": "fourteen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/fourteen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/fourteen.mp3"
+      },
+      {
+        "id": 84,
+        "word": "fox",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/fox.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/fox.mp3"
+      },
+      {
+        "id": 85,
+        "word": "freddy",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/freddy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/freddy.mp3"
+      },
+      {
+        "id": 86,
+        "word": "frog",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/frog.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/frog.mp3"
+      },
+      {
+        "id": 87,
+        "word": "garden",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/garden.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/garden.mp3"
+      },
+      {
+        "id": 207,
+        "word": "sem",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sem.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sem.mp3"
+      },
+      {
+        "id": 208,
+        "word": "seven",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/seven.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/seven.mp3"
+      },
+      {
+        "id": 209,
+        "word": "seventeen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/seventeen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/seventeen.mp3"
+      },
+      {
+        "id": 210,
+        "word": "shelf",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/shelf.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shelf.mp3"
+      },
+      {
+        "id": 211,
+        "word": "shell",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/shell.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shell.mp3"
+      },
+      {
+        "id": 212,
+        "word": "shirt",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/shirt.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shirt.mp3"
+      },
+      {
+        "id": 213,
+        "word": "shoes",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/shoes.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shoes.mp3"
+      },
+      {
+        "id": 214,
+        "word": "shop",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/shop.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shop.mp3"
+      },
+      {
+        "id": 215,
+        "word": "shorts",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/shorts.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shorts.mp3"
+      },
+      {
+        "id": 216,
+        "word": "sing",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sing.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sing.mp3"
+      },
+      {
+        "id": 217,
+        "word": "sister",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sister.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sister.mp3"
+      },
+      {
+        "id": 218,
+        "word": "six",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/six.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/six.mp3"
+      },
+      {
+        "id": 294,
+        "word": "Do you like noodles? Yes, I do. I like noodles and chicken.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doyoulikenoodlesyesidoilikenoodlesandchicken.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doyoulikenoodlesyesidoilikenoodlesandchicken.mp3"
+      },
+      {
+        "id": 295,
+        "word": "Does he have a ball? Yes, he does.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doeshehaveaballyeshedoes.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doeshehaveaballyeshedoes.mp3"
+      },
+      {
+        "id": 296,
+        "word": "Does he have a bike? No, he has a car.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doeshehaveabikenohehasacar.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doeshehaveabikenohehasacar.mp3"
+      },
+      {
+        "id": 297,
+        "word": "Does he have a cat? Yes, he has a cat.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doeshehaveacatyeshehasacat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doeshehaveacatyeshehasacat.mp3"
+      },
+      {
+        "id": 298,
+        "word": "Does he have a duck? Yes, he does.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doeshehaveaduckyeshedoes.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doeshehaveaduckyeshedoes.mp3"
+      },
+      {
+        "id": 299,
+        "word": "Does he have a turtle? Yes, he does.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doeshehaveaturtleyeshedoes.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doeshehaveaturtleyeshedoes.mp3"
+      },
+      {
+        "id": 300,
+        "word": "Does she have a bike? No, she doesn't. She has a book.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doesshehaveabikenoshedoesntshehasabook.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doesshehaveabikenoshedoesntshehasabook.mp3"
+      },
+      {
+        "id": 365,
+        "word": "He's washing.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/heswashing.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/heswashing.mp3"
+      },
+      {
+        "id": 366,
+        "word": "He's watching football and running.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/heswatchingfootballandrunning.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/heswatchingfootballandrunning.mp3"
+      },
+      {
+        "id": 367,
+        "word": "He's watching football.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/heswatchingfootball.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/heswatchingfootball.mp3"
+      },
+      {
+        "id": 368,
+        "word": "Hello, I'm Annie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimannie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimannie.mp3"
+      },
+      {
+        "id": 369,
+        "word": "Hello, I'm Ba.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimba.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimba.mp3"
+      },
+      {
+        "id": 370,
+        "word": "Hello, I'm Bao.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbao.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbao.mp3"
+      },
+      {
+        "id": 371,
+        "word": "Hello, I'm Ben. / Goodbye, Ben.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbengoodbyeben.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbengoodbyeben.mp3"
+      },
+      {
+        "id": 372,
+        "word": "Hello, I'm Bill.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbill.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbill.mp3"
+      },
+      {
+        "id": 373,
+        "word": "Hello, I'm Bill. / Goodbye, Bill.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbillgoodbyebill.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbillgoodbyebill.mp3"
+      },
+      {
+        "id": 374,
+        "word": "Hello, I'm Billy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbilly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbilly.mp3"
       }
     ]
   },
@@ -656,11 +1412,326 @@
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/grandmother.png",
     "scenes": [
       {
-        "id": 0,
-        "word": "i",
+        "id": 88,
+        "word": "gift",
         "meaning": "",
-        "imageUrl": "",
-        "audioUrl": ""
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/gift.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/gift.mp3"
+      },
+      {
+        "id": 89,
+        "word": "goat",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goat.mp3"
+      },
+      {
+        "id": 90,
+        "word": "goodbye",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbye.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbye.mp3"
+      },
+      {
+        "id": 91,
+        "word": "grandma",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/grandma.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/grandma.mp3"
+      },
+      {
+        "id": 92,
+        "word": "grandmother",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/grandmother.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/grandmother.mp3"
+      },
+      {
+        "id": 93,
+        "word": "grandpa",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/grandpa.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/grandpa.mp3"
+      },
+      {
+        "id": 94,
+        "word": "grape",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/grape.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/grape.mp3"
+      },
+      {
+        "id": 95,
+        "word": "green",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/green.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/green.mp3"
+      },
+      {
+        "id": 96,
+        "word": "guitar",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/guitar.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/guitar.mp3"
+      },
+      {
+        "id": 99,
+        "word": "hat",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hat.mp3"
+      },
+      {
+        "id": 100,
+        "word": "having noodles",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/havingnoodles.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/havingnoodles.mp3"
+      },
+      {
+        "id": 101,
+        "word": "having nuts",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/havingnuts.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/havingnuts.mp3"
+      },
+      {
+        "id": 104,
+        "word": "hello",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hello.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hello.mp3"
+      },
+      {
+        "id": 105,
+        "word": "henry",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/henry.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/henry.mp3"
+      },
+      {
+        "id": 106,
+        "word": "here you are.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hereyouare.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hereyouare.mp3"
+      },
+      {
+        "id": 107,
+        "word": "hi",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hi.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hi.mp3"
+      },
+      {
+        "id": 108,
+        "word": "hippo",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hippo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hippo.mp3"
+      },
+      {
+        "id": 109,
+        "word": "hoa",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hoa.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hoa.mp3"
+      },
+      {
+        "id": 110,
+        "word": "holding a teddy bear",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/holdingateddybear.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/holdingateddybear.mp3"
+      },
+      {
+        "id": 219,
+        "word": "sixteen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sixteen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sixteen.mp3"
+      },
+      {
+        "id": 220,
+        "word": "slide",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/slide.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/slide.mp3"
+      },
+      {
+        "id": 221,
+        "word": "snake",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/snake.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/snake.mp3"
+      },
+      {
+        "id": 222,
+        "word": "square",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/square.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/square.mp3"
+      },
+      {
+        "id": 223,
+        "word": "stick",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/stick.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/stick.mp3"
+      },
+      {
+        "id": 224,
+        "word": "street market",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/streetmarket.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/streetmarket.mp3"
+      },
+      {
+        "id": 225,
+        "word": "sun",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/sun.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/sun.mp3"
+      },
+      {
+        "id": 226,
+        "word": "swim",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/swim.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/swim.mp3"
+      },
+      {
+        "id": 227,
+        "word": "t-shirt",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/tshirt.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/tshirt.mp3"
+      },
+      {
+        "id": 301,
+        "word": "Does she have a chicken? Yes, she does.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doesshehaveachickenyesshedoes.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doesshehaveachickenyesshedoes.mp3"
+      },
+      {
+        "id": 302,
+        "word": "Does she have a horse? No, she doesn't. She has a goat.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doesshehaveahorsenoshedoesntshehasagoat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doesshehaveahorsenoshedoesntshehasagoat.mp3"
+      },
+      {
+        "id": 303,
+        "word": "Does she have a turtle? Yes, she has a turtle.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/doesshehaveaturtleyesshehasaturtle.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/doesshehaveaturtleyesshehasaturtle.mp3"
+      },
+      {
+        "id": 304,
+        "word": "Goodbye, Annie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyeannie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyeannie.mp3"
+      },
+      {
+        "id": 305,
+        "word": "Goodbye, Ba. / Goodbye, Jen.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyebagoodbyejen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyebagoodbyejen.mp3"
+      },
+      {
+        "id": 306,
+        "word": "Goodbye, Bao.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyebao.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyebao.mp3"
+      },
+      {
+        "id": 307,
+        "word": "Goodbye, Bill.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyebill.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyebill.mp3"
+      },
+      {
+        "id": 308,
+        "word": "Goodbye, Billy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyebilly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyebilly.mp3"
+      },
+      {
+        "id": 375,
+        "word": "Hello, I'm Billy. / Goodbye, Billy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbillygoodbyebilly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbillygoodbyebilly.mp3"
+      },
+      {
+        "id": 376,
+        "word": "Hello, I'm Binh.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbinh.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbinh.mp3"
+      },
+      {
+        "id": 377,
+        "word": "Hello, I'm Bobby.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimbobby.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimbobby.mp3"
+      },
+      {
+        "id": 378,
+        "word": "Hello, I'm Charlie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimcharlie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimcharlie.mp3"
+      },
+      {
+        "id": 379,
+        "word": "Hello, I'm Daiki.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimdaiki.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimdaiki.mp3"
+      },
+      {
+        "id": 380,
+        "word": "Hello, I'm Dan.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimdan.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimdan.mp3"
+      },
+      {
+        "id": 381,
+        "word": "Hello, I'm Eddie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimeddie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimeddie.mp3"
+      },
+      {
+        "id": 382,
+        "word": "Hello, I'm Freddy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimfreddy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimfreddy.mp3"
+      },
+      {
+        "id": 383,
+        "word": "Hello, I'm Henry.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimhenry.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimhenry.mp3"
+      },
+      {
+        "id": 384,
+        "word": "Hello, I'm Hoa.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimhoa.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimhoa.mp3"
       }
     ]
   },
@@ -668,24 +1739,1386 @@
     "id": 6,
     "text": "In the classroom",
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/grandfatherrents.png",
-    "scenes": []
+    "scenes": [
+      {
+        "id": 111,
+        "word": "home",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/home.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/home.mp3"
+      },
+      {
+        "id": 112,
+        "word": "hop",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hop.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hop.mp3"
+      },
+      {
+        "id": 113,
+        "word": "horse",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/horse.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/horse.mp3"
+      },
+      {
+        "id": 114,
+        "word": "i'm sorry.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/imsorry.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/imsorry.mp3"
+      },
+      {
+        "id": 115,
+        "word": "insect",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/insect.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/insect.mp3"
+      },
+      {
+        "id": 116,
+        "word": "jam",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/jam.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/jam.mp3"
+      },
+      {
+        "id": 117,
+        "word": "japan",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/japan.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/japan.mp3"
+      },
+      {
+        "id": 118,
+        "word": "jelly",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/jelly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/jelly.mp3"
+      },
+      {
+        "id": 119,
+        "word": "jen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/jen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/jen.mp3"
+      },
+      {
+        "id": 120,
+        "word": "jenny",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/jenny.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/jenny.mp3"
+      },
+      {
+        "id": 121,
+        "word": "jug",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/jug.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/jug.mp3"
+      },
+      {
+        "id": 122,
+        "word": "juice",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/juice.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/juice.mp3"
+      },
+      {
+        "id": 123,
+        "word": "jump",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/jump.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/jump.mp3"
+      },
+      {
+        "id": 124,
+        "word": "kangaroo",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/kangaroo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/kangaroo.mp3"
+      },
+      {
+        "id": 125,
+        "word": "katie",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/katie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/katie.mp3"
+      },
+      {
+        "id": 126,
+        "word": "key",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/key.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/key.mp3"
+      },
+      {
+        "id": 127,
+        "word": "kick",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/kick.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/kick.mp3"
+      },
+      {
+        "id": 128,
+        "word": "kim",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/kim.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/kim.mp3"
+      },
+      {
+        "id": 129,
+        "word": "kitchen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/kitchen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/kitchen.mp3"
+      },
+      {
+        "id": 130,
+        "word": "kite",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/kite.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/kite.mp3"
+      },
+      {
+        "id": 131,
+        "word": "kitten",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/kitten.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/kitten.mp3"
+      },
+      {
+        "id": 132,
+        "word": "lake",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lake.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lake.mp3"
+      },
+      {
+        "id": 228,
+        "word": "table",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/table.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/table.mp3"
+      },
+      {
+        "id": 229,
+        "word": "teapot",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/teapot.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/teapot.mp3"
+      },
+      {
+        "id": 230,
+        "word": "teddy bear",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/teddybear.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/teddybear.mp3"
+      },
+      {
+        "id": 231,
+        "word": "ten",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ten.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ten.mp3"
+      },
+      {
+        "id": 232,
+        "word": "tent",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/tent.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/tent.mp3"
+      },
+      {
+        "id": 233,
+        "word": "thank you.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/thankyou.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/thankyou.mp3"
+      },
+      {
+        "id": 234,
+        "word": "that's ok.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/thatsok.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/thatsok.mp3"
+      },
+      {
+        "id": 235,
+        "word": "the u.k.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/theuk.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/theuk.mp3"
+      },
+      {
+        "id": 236,
+        "word": "thirteen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/thirteen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/thirteen.mp3"
+      },
+      {
+        "id": 237,
+        "word": "three",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/three.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/three.mp3"
+      },
+      {
+        "id": 238,
+        "word": "tiger",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/tiger.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/tiger.mp3"
+      },
+      {
+        "id": 239,
+        "word": "tim",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/tim.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/tim.mp3"
+      },
+      {
+        "id": 240,
+        "word": "tony",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/tony.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/tony.mp3"
+      },
+      {
+        "id": 241,
+        "word": "top",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/top.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/top.mp3"
+      },
+      {
+        "id": 309,
+        "word": "Goodbye, Binh.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyebinh.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyebinh.mp3"
+      },
+      {
+        "id": 310,
+        "word": "Goodbye, Bobby.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyebobby.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyebobby.mp3"
+      },
+      {
+        "id": 311,
+        "word": "Goodbye, Charlie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyecharlie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyecharlie.mp3"
+      },
+      {
+        "id": 312,
+        "word": "Goodbye, Daiki.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyedaiki.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyedaiki.mp3"
+      },
+      {
+        "id": 313,
+        "word": "Goodbye, Dan.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyedan.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyedan.mp3"
+      },
+      {
+        "id": 314,
+        "word": "Goodbye, Eddie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyeeddie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyeeddie.mp3"
+      },
+      {
+        "id": 315,
+        "word": "Goodbye, Freddy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyefreddy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyefreddy.mp3"
+      },
+      {
+        "id": 316,
+        "word": "Goodbye, Henry.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyehenry.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyehenry.mp3"
+      },
+      {
+        "id": 317,
+        "word": "Goodbye, Hoa.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyehoa.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyehoa.mp3"
+      },
+      {
+        "id": 318,
+        "word": "Goodbye, Jenny.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyejenny.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyejenny.mp3"
+      },
+      {
+        "id": 322,
+        "word": "Goodbye, Lola.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyelola.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyelola.mp3"
+      },
+      {
+        "id": 385,
+        "word": "Hello, I'm Hoa. / Goodbye, Hoa.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimhoagoodbyehoa.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimhoagoodbyehoa.mp3"
+      },
+      {
+        "id": 386,
+        "word": "Hello, I'm Hoa. Nice to meet you. — Nice to meet you, too.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimhoanicetomeetyounicetomeetyoutoo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimhoanicetomeetyounicetomeetyoutoo.mp3"
+      },
+      {
+        "id": 387,
+        "word": "Hello, I'm Jen.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimjen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimjen.mp3"
+      },
+      {
+        "id": 388,
+        "word": "Hello, I'm Jenny.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimjenny.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimjenny.mp3"
+      },
+      {
+        "id": 389,
+        "word": "Hello, I'm Katie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimkatie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimkatie.mp3"
+      },
+      {
+        "id": 390,
+        "word": "Hello, I'm Kim.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimkim.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimkim.mp3"
+      },
+      {
+        "id": 391,
+        "word": "Hello, I'm Lily.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimlily.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimlily.mp3"
+      },
+      {
+        "id": 392,
+        "word": "Hello, I'm Lola.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimlola.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimlola.mp3"
+      },
+      {
+        "id": 393,
+        "word": "Hello, I'm Lucy. / Goodbye, Lucy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimlucygoodbyelucy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimlucygoodbyelucy.mp3"
+      },
+      {
+        "id": 394,
+        "word": "Hello, I'm Mia.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimmia.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimmia.mp3"
+      },
+      {
+        "id": 395,
+        "word": "Hello, I'm Mia. I'm sorry. — That's OK.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimmiaimsorrythatsok.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimmiaimsorrythatsok.mp3"
+      },
+      {
+        "id": 396,
+        "word": "Hello, I'm Nam. / Goodbye, Nam.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimnamgoodbyenam.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimnamgoodbyenam.mp3"
+      },
+      {
+        "id": 397,
+        "word": "Hello, I'm Nick. / Goodbye, Nick.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimnickgoodbyenick.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimnickgoodbyenick.mp3"
+      },
+      {
+        "id": 398,
+        "word": "Hello, I'm Nick. — Goodbye, Nick.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimnickgoodbyenick.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimnickgoodbyenick.mp3"
+      },
+      {
+        "id": 399,
+        "word": "Hello, I'm Phi.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimphi.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimphi.mp3"
+      },
+      {
+        "id": 400,
+        "word": "Hello, I'm Phuong.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimphuong.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimphuong.mp3"
+      },
+      {
+        "id": 401,
+        "word": "Hello, I'm Polly.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimpolly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimpolly.mp3"
+      },
+      {
+        "id": 506,
+        "word": "How many locks? Three.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/howmanylocksthree.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/howmanylocksthree.mp3"
+      },
+      {
+        "id": 507,
+        "word": "How many mice? Two.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/howmanymicetwo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/howmanymicetwo.mp3"
+      }
+    ]
   },
   {
     "id": 7,
     "text": "In the garden",
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/mother.png",
-    "scenes": []
+    "scenes": [
+      {
+        "id": 134,
+        "word": "lemon",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lemon.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lemon.mp3"
+      },
+      {
+        "id": 135,
+        "word": "lemons",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lemons.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lemons.mp3"
+      },
+      {
+        "id": 136,
+        "word": "lily",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lily.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lily.mp3"
+      },
+      {
+        "id": 137,
+        "word": "lion",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lion.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lion.mp3"
+      },
+      {
+        "id": 138,
+        "word": "living room",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/livingroom.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/livingroom.mp3"
+      },
+      {
+        "id": 139,
+        "word": "lock",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lock.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lock.mp3"
+      },
+      {
+        "id": 140,
+        "word": "lola",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lola.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lola.mp3"
+      },
+      {
+        "id": 141,
+        "word": "lollipop",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lollipop.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lollipop.mp3"
+      },
+      {
+        "id": 142,
+        "word": "love",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/love.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/love.mp3"
+      },
+      {
+        "id": 143,
+        "word": "lucy",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/lucy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/lucy.mp3"
+      },
+      {
+        "id": 144,
+        "word": "mango",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/mango.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/mango.mp3"
+      },
+      {
+        "id": 145,
+        "word": "mia",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/mia.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/mia.mp3"
+      },
+      {
+        "id": 146,
+        "word": "milk",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/milk.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/milk.mp3"
+      },
+      {
+        "id": 147,
+        "word": "monkey",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/monkey.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/monkey.mp3"
+      },
+      {
+        "id": 148,
+        "word": "mop",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/mop.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/mop.mp3"
+      },
+      {
+        "id": 149,
+        "word": "mother",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/mother.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/mother.mp3"
+      },
+      {
+        "id": 150,
+        "word": "mouse",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/mouse.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/mouse.mp3"
+      },
+      {
+        "id": 152,
+        "word": "moving",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/moving.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/moving.mp3"
+      },
+      {
+        "id": 153,
+        "word": "music",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/music.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/music.mp3"
+      },
+      {
+        "id": 242,
+        "word": "toy shop",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/toyshop.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/toyshop.mp3"
+      },
+      {
+        "id": 243,
+        "word": "triangle",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/triangle.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/triangle.mp3"
+      },
+      {
+        "id": 244,
+        "word": "truck",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/truck.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/truck.mp3"
+      },
+      {
+        "id": 245,
+        "word": "turtle",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/turtle.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/turtle.mp3"
+      },
+      {
+        "id": 246,
+        "word": "twelve",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/twelve.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/twelve.mp3"
+      },
+      {
+        "id": 247,
+        "word": "twenty",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/twenty.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/twenty.mp3"
+      },
+      {
+        "id": 248,
+        "word": "two",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/two.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/two.mp3"
+      },
+      {
+        "id": 249,
+        "word": "van",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/van.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/van.mp3"
+      },
+      {
+        "id": 250,
+        "word": "viet nam",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/vietnam.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/vietnam.mp3"
+      },
+      {
+        "id": 251,
+        "word": "village",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/village.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/village.mp3"
+      },
+      {
+        "id": 252,
+        "word": "vinh",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/vinh.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/vinh.mp3"
+      },
+      {
+        "id": 253,
+        "word": "volleyball",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/volleyball.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/volleyball.mp3"
+      },
+      {
+        "id": 254,
+        "word": "washing",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/washing.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/washing.mp3"
+      },
+      {
+        "id": 319,
+        "word": "Goodbye, Katie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyekatie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyekatie.mp3"
+      },
+      {
+        "id": 321,
+        "word": "Goodbye, Lily.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyelily.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyelily.mp3"
+      },
+      {
+        "id": 323,
+        "word": "Goodbye, Mia.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyemia.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyemia.mp3"
+      },
+      {
+        "id": 324,
+        "word": "Goodbye, Phi.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyephi.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyephi.mp3"
+      },
+      {
+        "id": 325,
+        "word": "Goodbye, Phuong.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyephuong.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyephuong.mp3"
+      },
+      {
+        "id": 326,
+        "word": "Goodbye, Polly.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyepolly.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyepolly.mp3"
+      },
+      {
+        "id": 327,
+        "word": "Goodbye, Rosy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyerosy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyerosy.mp3"
+      },
+      {
+        "id": 328,
+        "word": "Goodbye, Sem.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyesem.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyesem.mp3"
+      },
+      {
+        "id": 329,
+        "word": "Goodbye, Tim.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyetim.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyetim.mp3"
+      },
+      {
+        "id": 330,
+        "word": "Goodbye, Vinh.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/goodbyevinh.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/goodbyevinh.mp3"
+      },
+      {
+        "id": 331,
+        "word": "He has a bag.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasabag.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasabag.mp3"
+      },
+      {
+        "id": 332,
+        "word": "He has a ball.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasaball.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasaball.mp3"
+      },
+      {
+        "id": 333,
+        "word": "He has a bell.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasabell.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasabell.mp3"
+      },
+      {
+        "id": 402,
+        "word": "Hello, I'm Rosy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimrosy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimrosy.mp3"
+      },
+      {
+        "id": 403,
+        "word": "Hello, I'm Sem.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimsem.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimsem.mp3"
+      },
+      {
+        "id": 404,
+        "word": "Hello, I'm Tim.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimtim.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimtim.mp3"
+      },
+      {
+        "id": 405,
+        "word": "Hello, I'm Tony. / Goodbye, Tony.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimtonygoodbyetony.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimtonygoodbyetony.mp3"
+      },
+      {
+        "id": 406,
+        "word": "Hello, I'm Vinh.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimvinh.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimvinh.mp3"
+      },
+      {
+        "id": 407,
+        "word": "Hello, I'm Wendy. / Goodbye, Wendy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimwendygoodbyewendy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimwendygoodbyewendy.mp3"
+      },
+      {
+        "id": 408,
+        "word": "Hello, I'm Wendy. Nice to meet you, too. — Goodbye, Wendy.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/helloimwendynicetomeetyoutoogoodbyewendy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/helloimwendynicetomeetyoutoogoodbyewendy.mp3"
+      },
+      {
+        "id": 409,
+        "word": "Hello, my name's Charlie. I'm from Australia.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamescharlieimfromaustralia.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamescharlieimfromaustralia.mp3"
+      },
+      {
+        "id": 410,
+        "word": "Hello, my name's Charlie. I'm from Australia. — I'm from the U.K.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamescharlieimfromaustraliaimfromtheuk.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamescharlieimfromaustraliaimfromtheuk.mp3"
+      }
+    ]
   },
   {
     "id": 8,
     "text": "In the park",
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/parents.png",
-    "scenes": []
+    "scenes": [
+      {
+        "id": 154,
+        "word": "nam",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/nam.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/nam.mp3"
+      },
+      {
+        "id": 155,
+        "word": "near",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/near.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/near.mp3"
+      },
+      {
+        "id": 156,
+        "word": "nick",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/nick.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/nick.mp3"
+      },
+      {
+        "id": 157,
+        "word": "nine",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/nine.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/nine.mp3"
+      },
+      {
+        "id": 158,
+        "word": "nineteen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/nineteen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/nineteen.mp3"
+      },
+      {
+        "id": 159,
+        "word": "noodles",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/noodles.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/noodles.mp3"
+      },
+      {
+        "id": 161,
+        "word": "notebook",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/notebook.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/notebook.mp3"
+      },
+      {
+        "id": 162,
+        "word": "nuts",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/nuts.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/nuts.mp3"
+      },
+      {
+        "id": 163,
+        "word": "on the desk",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/onthedesk.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/onthedesk.mp3"
+      },
+      {
+        "id": 164,
+        "word": "one",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/one.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/one.mp3"
+      },
+      {
+        "id": 165,
+        "word": "orange",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/orange.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/orange.mp3"
+      },
+      {
+        "id": 166,
+        "word": "ox",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ox.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ox.mp3"
+      },
+      {
+        "id": 167,
+        "word": "panda",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/panda.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/panda.mp3"
+      },
+      {
+        "id": 168,
+        "word": "papaya",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/papaya.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/papaya.mp3"
+      },
+      {
+        "id": 169,
+        "word": "paper",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/paper.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/paper.mp3"
+      },
+      {
+        "id": 170,
+        "word": "park",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/park.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/park.mp3"
+      },
+      {
+        "id": 171,
+        "word": "party",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/party.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/party.mp3"
+      },
+      {
+        "id": 172,
+        "word": "pasta",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pasta.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pasta.mp3"
+      },
+      {
+        "id": 173,
+        "word": "pear",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pear.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pear.mp3"
+      },
+      {
+        "id": 174,
+        "word": "pen",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pen.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pen.mp3"
+      },
+      {
+        "id": 175,
+        "word": "pencil",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/pencil.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/pencil.mp3"
+      },
+      {
+        "id": 176,
+        "word": "phi",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/phi.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/phi.mp3"
+      },
+      {
+        "id": 255,
+        "word": "watching football",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/watchingfootball.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/watchingfootball.mp3"
+      },
+      {
+        "id": 256,
+        "word": "watermelon",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/watermelon.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/watermelon.mp3"
+      },
+      {
+        "id": 257,
+        "word": "wendy",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/wendy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/wendy.mp3"
+      },
+      {
+        "id": 258,
+        "word": "white",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/white.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/white.mp3"
+      },
+      {
+        "id": 259,
+        "word": "window",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/window.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/window.mp3"
+      },
+      {
+        "id": 260,
+        "word": "write",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/write.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/write.mp3"
+      },
+      {
+        "id": 261,
+        "word": "yam",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/yam.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/yam.mp3"
+      },
+      {
+        "id": 262,
+        "word": "yellow",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/yellow.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/yellow.mp3"
+      },
+      {
+        "id": 263,
+        "word": "yo-yo",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/yoyo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/yoyo.mp3"
+      },
+      {
+        "id": 264,
+        "word": "yogurt",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/yogurt.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/yogurt.mp3"
+      },
+      {
+        "id": 334,
+        "word": "He has a bike.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasabike.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasabike.mp3"
+      },
+      {
+        "id": 335,
+        "word": "He has a book.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasabook.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasabook.mp3"
+      },
+      {
+        "id": 336,
+        "word": "He has a cake.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasacake.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasacake.mp3"
+      },
+      {
+        "id": 337,
+        "word": "He has a can.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasacan.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasacan.mp3"
+      },
+      {
+        "id": 338,
+        "word": "He has a cat.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hehasacat.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hehasacat.mp3"
+      },
+      {
+        "id": 411,
+        "word": "Hello, my name's Daiki. I'm from Japan.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamesdaikiimfromjapan.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamesdaikiimfromjapan.mp3"
+      },
+      {
+        "id": 412,
+        "word": "Hello, my name's Daiki. I'm from Japan. Nice to meet you.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamesdaikiimfromjapannicetomeetyou.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamesdaikiimfromjapannicetomeetyou.mp3"
+      },
+      {
+        "id": 413,
+        "word": "Hello, my name's Henry. I'm from the U.K.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynameshenryimfromtheuk.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynameshenryimfromtheuk.mp3"
+      },
+      {
+        "id": 414,
+        "word": "Hello, my name's Henry. I'm from the U.K. — Nice to meet you, too.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynameshenryimfromtheuknicetomeetyoutoo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynameshenryimfromtheuknicetomeetyoutoo.mp3"
+      },
+      {
+        "id": 415,
+        "word": "Hello, my name's Hoa. I'm from Viet Nam.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynameshoaimfromvietnam.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynameshoaimfromvietnam.mp3"
+      },
+      {
+        "id": 416,
+        "word": "Hello, my name's Hoa. I'm from Viet Nam. Nice to meet you, too.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynameshoaimfromvietnamnicetomeetyoutoo.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynameshoaimfromvietnamnicetomeetyoutoo.mp3"
+      },
+      {
+        "id": 417,
+        "word": "Hello, my name's Jenny. I'm from Canada.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamesjennyimfromcanada.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamesjennyimfromcanada.mp3"
+      },
+      {
+        "id": 418,
+        "word": "Hello, my name's Jenny. I'm from Canada. — Where are you from?",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamesjennyimfromcanadawhereareyoufrom.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamesjennyimfromcanadawhereareyoufrom.mp3"
+      },
+      {
+        "id": 419,
+        "word": "Hello, my name's Sem. I'm from Cambodia.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamessemimfromcambodia.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamessemimfromcambodia.mp3"
+      },
+      {
+        "id": 420,
+        "word": "Hello, my name's Sem. I'm from Cambodia. — Nice to meet you.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hellomynamessemimfromcambodianicetomeetyou.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hellomynamessemimfromcambodianicetomeetyou.mp3"
+      },
+      {
+        "id": 421,
+        "word": "Here you are, Annie. — Thank you.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hereyouareanniethankyou.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hereyouareanniethankyou.mp3"
+      },
+      {
+        "id": 422,
+        "word": "Hi, I'm Annie. / Bye, Annie.",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hiimanniebyeannie.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hiimanniebyeannie.mp3"
+      }
+    ]
   },
   {
     "id": 10,
     "text": "Parts of the body",
     "imageUrl": "https://hoangminhtiendev.github.io/hocki2lop3/photos/face.png",
-    "scenes": []
+    "scenes": [
+      {
+        "id": 4,
+        "word": "arm",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/arm.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/arm.mp3"
+      },
+      {
+        "id": 64,
+        "word": "ear",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ear.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ear.mp3"
+      },
+      {
+        "id": 71,
+        "word": "eye",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/eye.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/eye.mp3"
+      },
+      {
+        "id": 72,
+        "word": "face",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/face.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/face.mp3"
+      },
+      {
+        "id": 80,
+        "word": "foot",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/foot.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/foot.mp3"
+      },
+      {
+        "id": 97,
+        "word": "hair",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hair.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hair.mp3"
+      },
+      {
+        "id": 98,
+        "word": "hand",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hand.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hand.mp3"
+      },
+      {
+        "id": 102,
+        "word": "head",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/head.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/head.mp3"
+      },
+      {
+        "id": 103,
+        "word": "heart",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/heart.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/heart.mp3"
+      },
+      {
+        "id": 133,
+        "word": "leg",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/leg.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/leg.mp3"
+      },
+      {
+        "id": 151,
+        "word": "mouth",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/mouth.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/mouth.mp3"
+      },
+      {
+        "id": 160,
+        "word": "nose",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/nose.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/nose.mp3"
+      },
+      {
+        "id": 1608,
+        "word": "neck",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/neck.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/neck.mp3"
+      },
+      {
+        "id": 2280,
+        "word": "hands",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/hands.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/hands.mp3"
+      },
+      {
+        "id": 2292,
+        "word": "eyes",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/eyes.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/eyes.mp3"
+      },
+      {
+        "id": 2293,
+        "word": "ears",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/ears.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ears.mp3"
+      },
+      {
+        "id": 2295,
+        "word": "arms",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/arms.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/arms.mp3"
+      },
+      {
+        "id": 2296,
+        "word": "legs",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/legs.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/legs.mp3"
+      },
+      {
+        "id": 2297,
+        "word": "fingers",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/fingers.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/fingers.mp3"
+      },
+      {
+        "id": 2321,
+        "word": "feet",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/feet.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/feet.mp3"
+      },
+      {
+        "id": 8897,
+        "word": "knees",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/knees.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/knees.mp3"
+      },
+      {
+        "id": 8899,
+        "word": "toes",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/toes.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/toes.mp3"
+      },
+      {
+        "id": 8900,
+        "word": "teeth",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/teeth.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/teeth.mp3"
+      },
+      {
+        "id": 8901,
+        "word": "shoulders",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/shoulders.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shoulders.mp3"
+      },
+      {
+        "id": 8906,
+        "word": "tummy",
+        "meaning": "",
+        "imageUrl": "https://hoangminhtiendev.github.io/ioe2/photos/tummy.png",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/tummy.mp3"
+      }
+    ]
   }
 ]

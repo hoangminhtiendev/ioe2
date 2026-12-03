@@ -13418,7 +13418,7 @@
         "type": "multiChoice",
         "value": {
           "id": 307,
-          "question": "<i>Find the mistake.</i>\n<b>My grandma have a green doll.</b>",
+          "question": "<i>Find the mistake.</i>\n<b>My grandma <u>have</u> <u>a</u> <u>green</u> <u>doll</u>.</b>",
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
@@ -17046,7 +17046,7 @@
         "type": "multiChoice",
         "value": {
           "id": 325,
-          "question": "<i>Find the mistake.</i>\n<b>These is my puzzle.</b>",
+          "question": "<i>Find the mistake.</i>\n<b><u>These</u> <u>is</u> <u>my</u> <u>puzzle</u>.</b>",
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
@@ -17769,7 +17769,7 @@
         "type": "multiChoice",
         "value": {
           "id": 329,
-          "question": "<i>Find the mistake.</i>\n<b>There are three bird in the garden.</b>",
+          "question": "<i>Find the mistake.</i>\n<b>There <u>are</u> <u>three</u> <u>bird</u> in the <u>garden</u>.</b>",
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
