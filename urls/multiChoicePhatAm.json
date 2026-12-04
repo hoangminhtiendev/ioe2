@@ -1,0 +1,2812 @@
+{
+  "theory": "CÁCH LÀM BÀI\nBước 1 – Đọc to cả 4 từ.\nBước 2 – Nghe âm đầu (hoặc âm cuối) của từng từ.\nBước 3 – Dạng \"different sound\": chọn từ có âm khác 3 từ còn lại.\nDạng \"pronounced like\" – Đọc âm được gạch chân trong từ mẫu, chọn từ có đúng âm đó. – VD: p̲en → Purple\n\n1. ÂM ĐẦU - PHỤ ÂM\np – Thường đọc /p/. Mím môi rồi bật hơi mạnh. – VD: p̲en, p̲ig, p̲izza\nt – Thường đọc /t/. – VD: t̲en, t̲op, t̲ent\nc, k – Thường đọc /k/. Hai chữ thường đọc giống nhau. – VD: c̲at, c̲ar, k̲ite\nv – Thường đọc /v/. Răng trên chạm môi dưới, cổ rung. – VD: v̲an, v̲est, v̲ase\ns – Thường đọc /s/. Xì hơi qua kẽ răng. – VD: s̲un, s̲ock, s̲ea\nz – Thường đọc /z/. Giống s nhưng cổ rung. – VD: z̲oo, z̲ebra, z̲ebu\nm – Thường đọc /m/. – VD: m̲ap, m̲ilk, m̲onkey\nn – Thường đọc /n/. – VD: n̲ose, n̲ut, n̲urse\nr – Thường đọc /r/. – VD: r̲ed, r̲ice, r̲obot\nw – Thường đọc /w/. – VD: w̲ater, w̲indow, w̲atch\ny – Thường đọc /j/. Đọc gần giống \"d\" miền Nam. – VD: y̲ellow, y̲am, y̲o-yo\nj – Thường đọc /dʒ/. Đọc gần giống \"gi\", cổ rung. – VD: j̲am, j̲uice, j̲elly\nch – Thường đọc /tʃ/. Đọc gần giống \"ch\", bật hơi. – VD: c̲h̲air, c̲h̲icken\nsh – Thường đọc /ʃ/. Chu môi, đọc như \"suỵt\". – VD: s̲h̲irt, s̲h̲oes\nqu – Thường đọc /kw/. Đọc gần giống \"quơ\". – VD: q̲u̲een, q̲u̲iz\n\n2. ÂM ĐẦU - NGUYÊN ÂM\no – Đứng đầu các từ này đọc /ɒ/. – VD: o̲range, o̲ctopus, o̲x\nu – Đứng đầu các từ này đọc /ʌ/. – VD: u̲p, u̲mbrella, u̲ncle\n\n3. ÂM CUỐI\nn – Cuối từ đọc /n/. – VD: pen̲, sun̲, lion̲\np – Cuối từ đọc /p/. – VD: map̲, top̲, lollipop̲\nr – Cuối từ viết r. Sách có dạy; giọng Anh - Anh thường không bật rõ âm này. – VD: car̲, jar̲, star̲\ns – Cuối từ đọc /s/. – VD: bus̲, yes̲, octopus̲\nt – Cuối từ đọc /t/. – VD: cat̲, hat̲, net̲\nx – Cuối từ đọc /ks/. – VD: box̲, fox̲, six̲\nz, s, se – Cuối các từ này đọc /z/. – VD: buzz̲, eyes̲, nose̲",
+  "topics": [
+    {
+      "id": 1,
+      "text": "",
+      "imageUrl": "",
+      "scenes": [
+        {
+          "id": 1,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>all",
+            "B. <u>w</u>ater",
+            "C. <u>t</u>ree",
+            "D. <u>w</u>indow"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>t</u>ree\n👉 tree có âm đầu /t/; <u>w</u>all, <u>w</u>ater, <u>w</u>indow có âm đầu /w/.\n🔤 A. wall /wɔːl/ · B. water /wɔːtə/ · C. tree /triː/ · D. window /wɪndəʊ/"
+        },
+        {
+          "id": 2,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>c</u>ake",
+            "B. <u>c</u>oat",
+            "C. <u>c</u>ar",
+            "D. <u>m</u>ountain"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>m</u>ountain\n👉 mountain có âm đầu /m/; <u>c</u>ake, <u>c</u>oat, <u>c</u>ar có âm đầu /k/.\n🔤 A. cake /keɪk/ · B. coat /kəʊt/ · C. car /kɑː/ · D. mountain /maʊntɪn/"
+        },
+        {
+          "id": 3,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>v</u>est",
+            "B. <u>s</u>ail",
+            "C. <u>v</u>ase",
+            "D. <u>v</u>et"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>s</u>ail\n👉 sail có âm đầu /s/; <u>v</u>est, <u>v</u>ase, <u>v</u>et có âm đầu /v/.\n🔤 A. vest /vest/ · B. sail /seɪl/ · C. vase /vɑːz/ · D. vet /vet/"
+        },
+        {
+          "id": 4,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>m</u>eat",
+            "B. <u>v</u>an",
+            "C. <u>m</u>at",
+            "D. <u>m</u>other"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>v</u>an\n👉 van có âm đầu /v/; <u>m</u>eat, <u>m</u>at, <u>m</u>other có âm đầu /m/.\n🔤 A. meat /miːt/ · B. van /væn/ · C. mat /mæt/ · D. mother /mʌðə/"
+        },
+        {
+          "id": 5,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>v</u>olleyball",
+            "B. <u>v</u>ase",
+            "C. <u>v</u>et",
+            "D. <u>t</u>en"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>t</u>en\n👉 ten có âm đầu /t/; <u>v</u>olleyball, <u>v</u>ase, <u>v</u>et có âm đầu /v/.\n🔤 A. volleyball /vɒlɪbɔːl/ · B. vase /vɑːz/ · C. vet /vet/ · D. ten /ten/"
+        },
+        {
+          "id": 6,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>j</u>ar",
+            "B. <u>j</u>am",
+            "C. <u>j</u>uice",
+            "D. <u>z</u>oo"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>z</u>oo\n👉 zoo có âm đầu /z/; <u>j</u>ar, <u>j</u>am, <u>j</u>uice có âm đầu /dʒ/.\n🔤 A. jar /dʒɑː/ · B. jam /dʒæm/ · C. juice /dʒuːs/ · D. zoo /zuː/"
+        },
+        {
+          "id": 7,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>ater",
+            "B. <u>w</u>indow",
+            "C. <u>j</u>uice",
+            "D. <u>w</u>ave"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>j</u>uice\n👉 juice có âm đầu /dʒ/; <u>w</u>ater, <u>w</u>indow, <u>w</u>ave có âm đầu /w/.\n🔤 A. water /wɔːtə/ · B. window /wɪndəʊ/ · C. juice /dʒuːs/ · D. wave /weɪv/"
+        },
+        {
+          "id": 8,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>r</u>oom",
+            "B. <u>r</u>uler",
+            "C. <u>r</u>ed",
+            "D. <u>c</u>ake"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>c</u>ake\n👉 cake có âm đầu /k/; <u>r</u>oom, <u>r</u>uler, <u>r</u>ed có âm đầu /r/.\n🔤 A. room /ruːm/ · B. ruler /ruːlə/ · C. red /red/ · D. cake /keɪk/"
+        },
+        {
+          "id": 9,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>m</u>at",
+            "B. <u>m</u>otorbike",
+            "C. <u>z</u>ebu",
+            "D. <u>m</u>um"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>z</u>ebu\n👉 zebu có âm đầu /z/; <u>m</u>at, <u>m</u>otorbike, <u>m</u>um có âm đầu /m/.\n🔤 A. mat /mæt/ · B. motorbike /məʊtəbaɪk/ · C. zebu /zebuː/ · D. mum /mʌm/"
+        },
+        {
+          "id": 10,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>o-yo",
+            "B. <u>qu</u>een",
+            "C. <u>qu</u>iz",
+            "D. <u>qu</u>estion"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>y</u>o-yo\n👉 yo-yo có âm đầu /j/; <u>qu</u>een, <u>qu</u>iz, <u>qu</u>estion có âm đầu /kw/.\n🔤 A. yo-yo /jəʊjəʊ/ · B. queen /kwiːn/ · C. quiz /kwɪz/ · D. question /kwestʃən/"
+        },
+        {
+          "id": 11,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>s</u>ad",
+            "B. <u>s</u>and",
+            "C. <u>r</u>obot",
+            "D. <u>s</u>ea"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>r</u>obot\n👉 robot có âm đầu /r/; <u>s</u>ad, <u>s</u>and, <u>s</u>ea có âm đầu /s/.\n🔤 A. sad /sæd/ · B. sand /sænd/ · C. robot /rəʊbɒt/ · D. sea /siː/"
+        },
+        {
+          "id": 12,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>ummy",
+            "B. <u>w</u>indow",
+            "C. <u>y</u>am",
+            "D. <u>y</u>o-yo"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>w</u>indow\n👉 window có âm đầu /w/; <u>y</u>ummy, <u>y</u>am, <u>y</u>o-yo có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. window /wɪndəʊ/ · C. yam /jæm/ · D. yo-yo /jəʊjəʊ/"
+        },
+        {
+          "id": 13,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>u</u>nder",
+            "B. <u>u</u>ncle",
+            "C. <u>u</u>p",
+            "D. <u>c</u>omputer"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>c</u>omputer\n👉 computer có âm đầu /k/; <u>u</u>nder, <u>u</u>ncle, <u>u</u>p có âm đầu /ʌ/.\n🔤 A. under /ʌndə/ · B. uncle /ʌŋkəl/ · C. up /ʌp/ · D. computer /kəmpjuːtə/"
+        },
+        {
+          "id": 14,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>j</u>elly",
+            "B. <u>y</u>ogurt",
+            "C. <u>y</u>o-yo",
+            "D. <u>y</u>ard"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>j</u>elly\n👉 jelly có âm đầu /dʒ/; <u>y</u>ogurt, <u>y</u>o-yo, <u>y</u>ard có âm đầu /j/.\n🔤 A. jelly /dʒelɪ/ · B. yogurt /jɒgɜːt/ · C. yo-yo /jəʊjəʊ/ · D. yard /jɑːd/"
+        },
+        {
+          "id": 15,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>sh</u>op",
+            "B. <u>u</u>p",
+            "C. <u>u</u>mbrella",
+            "D. <u>u</u>ncle"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>sh</u>op\n👉 shop có âm đầu /ʃ/; <u>u</u>p, <u>u</u>mbrella, <u>u</u>ncle có âm đầu /ʌ/.\n🔤 A. shop /ʃɒp/ · B. up /ʌp/ · C. umbrella /ʌmbrelə/ · D. uncle /ʌŋkəl/"
+        },
+        {
+          "id": 16,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>j</u>uice",
+            "B. <u>v</u>ase",
+            "C. <u>j</u>elly",
+            "D. <u>j</u>acket"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>v</u>ase\n👉 vase có âm đầu /v/; <u>j</u>uice, <u>j</u>elly, <u>j</u>acket có âm đầu /dʒ/.\n🔤 A. juice /dʒuːs/ · B. vase /vɑːz/ · C. jelly /dʒelɪ/ · D. jacket /dʒækɪt/"
+        },
+        {
+          "id": 17,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>all",
+            "B. <u>s</u>ock",
+            "C. <u>s</u>nake",
+            "D. <u>s</u>ail"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>w</u>all\n👉 wall có âm đầu /w/; <u>s</u>ock, <u>s</u>nake, <u>s</u>ail có âm đầu /s/.\n🔤 A. wall /wɔːl/ · B. sock /sɒk/ · C. snake /sneɪk/ · D. sail /seɪl/"
+        },
+        {
+          "id": 18,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>r</u>ed",
+            "B. <u>r</u>abbit",
+            "C. <u>r</u>oom",
+            "D. <u>ch</u>air"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>ch</u>air\n👉 chair có âm đầu /tʃ/; <u>r</u>ed, <u>r</u>abbit, <u>r</u>oom có âm đầu /r/.\n🔤 A. red /red/ · B. rabbit /ræbɪt/ · C. room /ruːm/ · D. chair /tʃeə/"
+        },
+        {
+          "id": 19,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>p</u>urple",
+            "B. <u>p</u>arrot",
+            "C. <u>p</u>et",
+            "D. <u>o</u>ctopus"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>o</u>ctopus\n👉 octopus có âm đầu /ɒ/; <u>p</u>urple, <u>p</u>arrot, <u>p</u>et có âm đầu /p/.\n🔤 A. purple /pɜːpəl/ · B. parrot /pærət/ · C. pet /pet/ · D. octopus /ɒktəpəs/"
+        },
+        {
+          "id": 20,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>c</u>rayon",
+            "B. <u>k</u>ing",
+            "C. <u>c</u>at",
+            "D. <u>w</u>oman"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>w</u>oman\n👉 woman có âm đầu /w/; <u>c</u>rayon, <u>k</u>ing, <u>c</u>at có âm đầu /k/.\n🔤 A. crayon /kreɪɒn/ · B. king /kɪŋ/ · C. cat /kæt/ · D. woman /wʊmən/"
+        },
+        {
+          "id": 21,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>atch",
+            "B. <u>w</u>alk",
+            "C. <u>sh</u>irt",
+            "D. <u>w</u>indow"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>sh</u>irt\n👉 shirt có âm đầu /ʃ/; <u>w</u>atch, <u>w</u>alk, <u>w</u>indow có âm đầu /w/.\n🔤 A. watch /wɒtʃ/ · B. walk /wɔːk/ · C. shirt /ʃɜːt/ · D. window /wɪndəʊ/"
+        },
+        {
+          "id": 22,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>n</u>oodles",
+            "B. <u>sh</u>irt",
+            "C. <u>sh</u>oes",
+            "D. <u>sh</u>orts"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>n</u>oodles\n👉 noodles có âm đầu /n/; <u>sh</u>irt, <u>sh</u>oes, <u>sh</u>orts có âm đầu /ʃ/.\n🔤 A. noodles /nuːdəlz/ · B. shirt /ʃɜːt/ · C. shoes /ʃuːz/ · D. shorts /ʃɔːts/"
+        },
+        {
+          "id": 23,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>t</u>en",
+            "B. <u>t</u>ruck",
+            "C. <u>sh</u>op",
+            "D. <u>t</u>eapot"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>sh</u>op\n👉 shop có âm đầu /ʃ/; <u>t</u>en, <u>t</u>ruck, <u>t</u>eapot có âm đầu /t/.\n🔤 A. ten /ten/ · B. truck /trʌk/ · C. shop /ʃɒp/ · D. teapot /tiːpɒt/"
+        },
+        {
+          "id": 24,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>t</u>urtle",
+            "B. <u>t</u>ail",
+            "C. <u>y</u>ogurt",
+            "D. <u>t</u>eapot"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>y</u>ogurt\n👉 yogurt có âm đầu /j/; <u>t</u>urtle, <u>t</u>ail, <u>t</u>eapot có âm đầu /t/.\n🔤 A. turtle /tɜːtəl/ · B. tail /teɪl/ · C. yogurt /jɒgɜːt/ · D. teapot /tiːpɒt/"
+        },
+        {
+          "id": 25,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>p</u>ink",
+            "B. <u>v</u>iolin",
+            "C. <u>v</u>an",
+            "D. <u>v</u>illage"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>p</u>ink\n👉 pink có âm đầu /p/; <u>v</u>iolin, <u>v</u>an, <u>v</u>illage có âm đầu /v/.\n🔤 A. pink /pɪŋk/ · B. violin /vaɪəlɪn/ · C. van /væn/ · D. village /vɪlɪdʒ/"
+        },
+        {
+          "id": 26,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>alk",
+            "B. <u>z</u>ebra",
+            "C. <u>z</u>ebu",
+            "D. <u>z</u>oo"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>w</u>alk\n👉 walk có âm đầu /w/; <u>z</u>ebra, <u>z</u>ebu, <u>z</u>oo có âm đầu /z/.\n🔤 A. walk /wɔːk/ · B. zebra /zebrə/ · C. zebu /zebuː/ · D. zoo /zuː/"
+        },
+        {
+          "id": 27,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>u</u>nder",
+            "B. <u>u</u>p",
+            "C. <u>u</u>mbrella",
+            "D. <u>j</u>acket"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>j</u>acket\n👉 jacket có âm đầu /dʒ/; <u>u</u>nder, <u>u</u>p, <u>u</u>mbrella có âm đầu /ʌ/.\n🔤 A. under /ʌndə/ · B. up /ʌp/ · C. umbrella /ʌmbrelə/ · D. jacket /dʒækɪt/"
+        },
+        {
+          "id": 28,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>qu</u>iz",
+            "B. <u>sh</u>op",
+            "C. <u>qu</u>iet",
+            "D. <u>qu</u>estion"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>sh</u>op\n👉 shop có âm đầu /ʃ/; <u>qu</u>iz, <u>qu</u>iet, <u>qu</u>estion có âm đầu /kw/.\n🔤 A. quiz /kwɪz/ · B. shop /ʃɒp/ · C. quiet /kwaɪət/ · D. question /kwestʃən/"
+        },
+        {
+          "id": 29,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>n</u>urse",
+            "B. <u>n</u>et",
+            "C. <u>n</u>ine",
+            "D. <u>w</u>indow"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>w</u>indow\n👉 window có âm đầu /w/; <u>n</u>urse, <u>n</u>et, <u>n</u>ine có âm đầu /n/.\n🔤 A. nurse /nɜːs/ · B. net /net/ · C. nine /naɪn/ · D. window /wɪndəʊ/"
+        },
+        {
+          "id": 30,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>ch</u>icken",
+            "B. <u>m</u>other",
+            "C. <u>ch</u>air",
+            "D. <u>ch</u>in"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>m</u>other\n👉 mother có âm đầu /m/; <u>ch</u>icken, <u>ch</u>air, <u>ch</u>in có âm đầu /tʃ/.\n🔤 A. chicken /tʃɪkɪn/ · B. mother /mʌðə/ · C. chair /tʃeə/ · D. chin /tʃɪn/"
+        },
+        {
+          "id": 31,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>r</u>iver",
+            "B. <u>k</u>ite",
+            "C. <u>r</u>oad",
+            "D. <u>r</u>ainbow"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>k</u>ite\n👉 kite có âm đầu /k/; <u>r</u>iver, <u>r</u>oad, <u>r</u>ainbow có âm đầu /r/.\n🔤 A. river /rɪvə/ · B. kite /kaɪt/ · C. road /rəʊd/ · D. rainbow /reɪnbəʊ/"
+        },
+        {
+          "id": 32,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>ch</u>air",
+            "B. <u>ch</u>icken",
+            "C. <u>ch</u>in",
+            "D. <u>z</u>oo"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>z</u>oo\n👉 zoo có âm đầu /z/; <u>ch</u>air, <u>ch</u>icken, <u>ch</u>in có âm đầu /tʃ/.\n🔤 A. chair /tʃeə/ · B. chicken /tʃɪkɪn/ · C. chin /tʃɪn/ · D. zoo /zuː/"
+        },
+        {
+          "id": 33,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>ch</u>air",
+            "B. <u>qu</u>een",
+            "C. <u>ch</u>icken",
+            "D. <u>ch</u>in"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>qu</u>een\n👉 queen có âm đầu /kw/; <u>ch</u>air, <u>ch</u>icken, <u>ch</u>in có âm đầu /tʃ/.\n🔤 A. chair /tʃeə/ · B. queen /kwiːn/ · C. chicken /tʃɪkɪn/ · D. chin /tʃɪn/"
+        },
+        {
+          "id": 34,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>ard",
+            "B. <u>o</u>x",
+            "C. <u>o</u>ctopus",
+            "D. <u>o</u>range"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>y</u>ard\n👉 yard có âm đầu /j/; <u>o</u>x, <u>o</u>ctopus, <u>o</u>range có âm đầu /ɒ/.\n🔤 A. yard /jɑːd/ · B. ox /ɒks/ · C. octopus /ɒktəpəs/ · D. orange /ɒrɪndʒ/"
+        },
+        {
+          "id": 35,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>ater",
+            "B. <u>z</u>ebra",
+            "C. <u>z</u>oo",
+            "D. <u>z</u>ebu"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>w</u>ater\n👉 water có âm đầu /w/; <u>z</u>ebra, <u>z</u>oo, <u>z</u>ebu có âm đầu /z/.\n🔤 A. water /wɔːtə/ · B. zebra /zebrə/ · C. zoo /zuː/ · D. zebu /zebuː/"
+        },
+        {
+          "id": 36,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>am",
+            "B. <u>y</u>ellow",
+            "C. <u>n</u>oodles",
+            "D. <u>y</u>o-yo"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>n</u>oodles\n👉 noodles có âm đầu /n/; <u>y</u>am, <u>y</u>ellow, <u>y</u>o-yo có âm đầu /j/.\n🔤 A. yam /jæm/ · B. yellow /jeləʊ/ · C. noodles /nuːdəlz/ · D. yo-yo /jəʊjəʊ/"
+        },
+        {
+          "id": 37,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>c</u>ow",
+            "B. <u>j</u>ar",
+            "C. <u>c</u>ard",
+            "D. <u>c</u>ake"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>j</u>ar\n👉 jar có âm đầu /dʒ/; <u>c</u>ow, <u>c</u>ard, <u>c</u>ake có âm đầu /k/.\n🔤 A. cow /kaʊ/ · B. jar /dʒɑː/ · C. card /kɑːd/ · D. cake /keɪk/"
+        },
+        {
+          "id": 38,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>ch</u>in",
+            "B. <u>ch</u>icken",
+            "C. <u>m</u>um",
+            "D. <u>ch</u>air"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>m</u>um\n👉 mum có âm đầu /m/; <u>ch</u>in, <u>ch</u>icken, <u>ch</u>air có âm đầu /tʃ/.\n🔤 A. chin /tʃɪn/ · B. chicken /tʃɪkɪn/ · C. mum /mʌm/ · D. chair /tʃeə/"
+        },
+        {
+          "id": 39,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>ak",
+            "B. <u>y</u>ogurt",
+            "C. <u>o</u>x",
+            "D. <u>y</u>ard"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>o</u>x\n👉 ox có âm đầu /ɒ/; <u>y</u>ak, <u>y</u>ogurt, <u>y</u>ard có âm đầu /j/.\n🔤 A. yak /jæk/ · B. yogurt /jɒgɜːt/ · C. ox /ɒks/ · D. yard /jɑːd/"
+        },
+        {
+          "id": 40,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>o</u>range",
+            "B. <u>o</u>x",
+            "C. <u>v</u>an",
+            "D. <u>o</u>ctopus"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>v</u>an\n👉 van có âm đầu /v/; <u>o</u>range, <u>o</u>x, <u>o</u>ctopus có âm đầu /ɒ/.\n🔤 A. orange /ɒrɪndʒ/ · B. ox /ɒks/ · C. van /væn/ · D. octopus /ɒktəpəs/"
+        },
+        {
+          "id": 41,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>oman",
+            "B. <u>m</u>onkey",
+            "C. <u>m</u>eat",
+            "D. <u>m</u>um"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>w</u>oman\n👉 woman có âm đầu /w/; <u>m</u>onkey, <u>m</u>eat, <u>m</u>um có âm đầu /m/.\n🔤 A. woman /wʊmən/ · B. monkey /mʌŋki/ · C. meat /miːt/ · D. mum /mʌm/"
+        },
+        {
+          "id": 42,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>m</u>ap",
+            "B. <u>m</u>um",
+            "C. <u>s</u>oup",
+            "D. <u>m</u>other"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>s</u>oup\n👉 soup có âm đầu /s/; <u>m</u>ap, <u>m</u>um, <u>m</u>other có âm đầu /m/.\n🔤 A. map /mæp/ · B. mum /mʌm/ · C. soup /suːp/ · D. mother /mʌðə/"
+        },
+        {
+          "id": 43,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>m</u>otorbike",
+            "B. <u>y</u>ummy",
+            "C. <u>m</u>ountain",
+            "D. <u>m</u>onkey"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>y</u>ummy\n👉 yummy có âm đầu /j/; <u>m</u>otorbike, <u>m</u>ountain, <u>m</u>onkey có âm đầu /m/.\n🔤 A. motorbike /məʊtəbaɪk/ · B. yummy /jʌmi/ · C. mountain /maʊntɪn/ · D. monkey /mʌŋki/"
+        },
+        {
+          "id": 44,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>n</u>ose",
+            "B. <u>n</u>oodles",
+            "C. <u>n</u>ine",
+            "D. <u>c</u>ar"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>c</u>ar\n👉 car có âm đầu /k/; <u>n</u>ose, <u>n</u>oodles, <u>n</u>ine có âm đầu /n/.\n🔤 A. nose /nəʊz/ · B. noodles /nuːdəlz/ · C. nine /naɪn/ · D. car /kɑː/"
+        },
+        {
+          "id": 45,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>m</u>ap",
+            "B. <u>p</u>asta",
+            "C. <u>m</u>ountain",
+            "D. <u>m</u>onkey"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>p</u>asta\n👉 pasta có âm đầu /p/; <u>m</u>ap, <u>m</u>ountain, <u>m</u>onkey có âm đầu /m/.\n🔤 A. map /mæp/ · B. pasta /pæstə/ · C. mountain /maʊntɪn/ · D. monkey /mʌŋki/"
+        },
+        {
+          "id": 46,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>ummy",
+            "B. <u>p</u>et",
+            "C. <u>y</u>am",
+            "D. <u>y</u>ak"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>p</u>et\n👉 pet có âm đầu /p/; <u>y</u>ummy, <u>y</u>am, <u>y</u>ak có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. pet /pet/ · C. yam /jæm/ · D. yak /jæk/"
+        },
+        {
+          "id": 47,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>ummy",
+            "B. <u>y</u>ogurt",
+            "C. <u>sh</u>irt",
+            "D. <u>y</u>ard"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>sh</u>irt\n👉 shirt có âm đầu /ʃ/; <u>y</u>ummy, <u>y</u>ogurt, <u>y</u>ard có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. yogurt /jɒgɜːt/ · C. shirt /ʃɜːt/ · D. yard /jɑːd/"
+        },
+        {
+          "id": 48,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>sh</u>orts",
+            "B. <u>j</u>ar",
+            "C. <u>sh</u>oes",
+            "D. <u>sh</u>op"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>j</u>ar\n👉 jar có âm đầu /dʒ/; <u>sh</u>orts, <u>sh</u>oes, <u>sh</u>op có âm đầu /ʃ/.\n🔤 A. shorts /ʃɔːts/ · B. jar /dʒɑː/ · C. shoes /ʃuːz/ · D. shop /ʃɒp/"
+        },
+        {
+          "id": 49,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>u</u>ncle",
+            "B. <u>qu</u>een",
+            "C. <u>qu</u>estion",
+            "D. <u>qu</u>iz"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>u</u>ncle\n👉 uncle có âm đầu /ʌ/; <u>qu</u>een, <u>qu</u>estion, <u>qu</u>iz có âm đầu /kw/.\n🔤 A. uncle /ʌŋkəl/ · B. queen /kwiːn/ · C. question /kwestʃən/ · D. quiz /kwɪz/"
+        },
+        {
+          "id": 50,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>alk",
+            "B. <u>v</u>illage",
+            "C. <u>w</u>ater",
+            "D. <u>w</u>oman"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>v</u>illage\n👉 village có âm đầu /v/; <u>w</u>alk, <u>w</u>ater, <u>w</u>oman có âm đầu /w/.\n🔤 A. walk /wɔːk/ · B. village /vɪlɪdʒ/ · C. water /wɔːtə/ · D. woman /wʊmən/"
+        },
+        {
+          "id": 51,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>p</u>enguin",
+            "B. <u>s</u>tar",
+            "C. <u>p</u>anda",
+            "D. <u>p</u>arrot"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>s</u>tar\n👉 star có âm đầu /s/; <u>p</u>enguin, <u>p</u>anda, <u>p</u>arrot có âm đầu /p/.\n🔤 A. penguin /peŋgwɪn/ · B. star /stɑː/ · C. panda /pændə/ · D. parrot /pærət/"
+        },
+        {
+          "id": 52,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>s</u>ail",
+            "B. <u>y</u>ogurt",
+            "C. <u>s</u>even",
+            "D. <u>s</u>lide"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>y</u>ogurt\n👉 yogurt có âm đầu /j/; <u>s</u>ail, <u>s</u>even, <u>s</u>lide có âm đầu /s/.\n🔤 A. sail /seɪl/ · B. yogurt /jɒgɜːt/ · C. seven /sevən/ · D. slide /slaɪd/"
+        },
+        {
+          "id": 53,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>y</u>o-yo",
+            "B. <u>qu</u>een",
+            "C. <u>qu</u>estion",
+            "D. <u>qu</u>iet"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>y</u>o-yo\n👉 yo-yo có âm đầu /j/; <u>qu</u>een, <u>qu</u>estion, <u>qu</u>iet có âm đầu /kw/.\n🔤 A. yo-yo /jəʊjəʊ/ · B. queen /kwiːn/ · C. question /kwestʃən/ · D. quiet /kwaɪət/"
+        },
+        {
+          "id": 54,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>t</u>ruck",
+            "B. <u>v</u>an",
+            "C. <u>t</u>eapot",
+            "D. <u>t</u>urtle"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>v</u>an\n👉 van có âm đầu /v/; <u>t</u>ruck, <u>t</u>eapot, <u>t</u>urtle có âm đầu /t/.\n🔤 A. truck /trʌk/ · B. van /væn/ · C. teapot /tiːpɒt/ · D. turtle /tɜːtəl/"
+        },
+        {
+          "id": 55,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>j</u>acket",
+            "B. <u>j</u>ar",
+            "C. <u>j</u>elly",
+            "D. <u>o</u>range"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>o</u>range\n👉 orange có âm đầu /ɒ/; <u>j</u>acket, <u>j</u>ar, <u>j</u>elly có âm đầu /dʒ/.\n🔤 A. jacket /dʒækɪt/ · B. jar /dʒɑː/ · C. jelly /dʒelɪ/ · D. orange /ɒrɪndʒ/"
+        },
+        {
+          "id": 56,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>z</u>ebra",
+            "B. <u>c</u>ard",
+            "C. <u>c</u>ookie",
+            "D. <u>c</u>ow"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>z</u>ebra\n👉 zebra có âm đầu /z/; <u>c</u>ard, <u>c</u>ookie, <u>c</u>ow có âm đầu /k/.\n🔤 A. zebra /zebrə/ · B. card /kɑːd/ · C. cookie /kʊki/ · D. cow /kaʊ/"
+        },
+        {
+          "id": 57,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>c</u>oat",
+            "B. <u>c</u>ow",
+            "C. <u>c</u>at",
+            "D. <u>sh</u>irt"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>sh</u>irt\n👉 shirt có âm đầu /ʃ/; <u>c</u>oat, <u>c</u>ow, <u>c</u>at có âm đầu /k/.\n🔤 A. coat /kəʊt/ · B. cow /kaʊ/ · C. cat /kæt/ · D. shirt /ʃɜːt/"
+        },
+        {
+          "id": 58,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>p</u>urple",
+            "B. <u>sh</u>orts",
+            "C. <u>p</u>anda",
+            "D. <u>p</u>ink"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>sh</u>orts\n👉 shorts có âm đầu /ʃ/; <u>p</u>urple, <u>p</u>anda, <u>p</u>ink có âm đầu /p/.\n🔤 A. purple /pɜːpəl/ · B. shorts /ʃɔːts/ · C. panda /pændə/ · D. pink /pɪŋk/"
+        },
+        {
+          "id": 59,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>n</u>ose",
+            "B. <u>n</u>ame",
+            "C. <u>n</u>oodles",
+            "D. <u>p</u>en"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>p</u>en\n👉 pen có âm đầu /p/; <u>n</u>ose, <u>n</u>ame, <u>n</u>oodles có âm đầu /n/.\n🔤 A. nose /nəʊz/ · B. name /neɪm/ · C. noodles /nuːdəlz/ · D. pen /pen/"
+        },
+        {
+          "id": 60,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>v</u>et",
+            "B. <u>v</u>ase",
+            "C. <u>u</u>mbrella",
+            "D. <u>v</u>olleyball"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>u</u>mbrella\n👉 umbrella có âm đầu /ʌ/; <u>v</u>et, <u>v</u>ase, <u>v</u>olleyball có âm đầu /v/.\n🔤 A. vet /vet/ · B. vase /vɑːz/ · C. umbrella /ʌmbrelə/ · D. volleyball /vɒlɪbɔːl/"
+        },
+        {
+          "id": 61,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>j</u>acket",
+            "B. <u>j</u>elly",
+            "C. <u>j</u>am",
+            "D. <u>c</u>omputer"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>c</u>omputer\n👉 computer có âm đầu /k/; <u>j</u>acket, <u>j</u>elly, <u>j</u>am có âm đầu /dʒ/.\n🔤 A. jacket /dʒækɪt/ · B. jelly /dʒelɪ/ · C. jam /dʒæm/ · D. computer /kəmpjuːtə/"
+        },
+        {
+          "id": 62,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>t</u>iger",
+            "B. <u>p</u>encil",
+            "C. <u>p</u>izza",
+            "D. <u>p</u>en"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>t</u>iger\n👉 tiger có âm đầu /t/; <u>p</u>encil, <u>p</u>izza, <u>p</u>en có âm đầu /p/.\n🔤 A. tiger /taɪgə/ · B. pencil /pensəl/ · C. pizza /piːtsə/ · D. pen /pen/"
+        },
+        {
+          "id": 63,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>o</u>range",
+            "B. <u>n</u>et",
+            "C. <u>o</u>ctopus",
+            "D. <u>o</u>x"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>n</u>et\n👉 net có âm đầu /n/; <u>o</u>range, <u>o</u>ctopus, <u>o</u>x có âm đầu /ɒ/.\n🔤 A. orange /ɒrɪndʒ/ · B. net /net/ · C. octopus /ɒktəpəs/ · D. ox /ɒks/"
+        },
+        {
+          "id": 64,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>w</u>ave",
+            "B. <u>w</u>atch",
+            "C. <u>w</u>ater",
+            "D. <u>j</u>acket"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>j</u>acket\n👉 jacket có âm đầu /dʒ/; <u>w</u>ave, <u>w</u>atch, <u>w</u>ater có âm đầu /w/.\n🔤 A. wave /weɪv/ · B. watch /wɒtʃ/ · C. water /wɔːtə/ · D. jacket /dʒækɪt/"
+        },
+        {
+          "id": 65,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>z</u>ebra",
+            "B. <u>r</u>ainbow",
+            "C. <u>r</u>ice",
+            "D. <u>r</u>oad"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>z</u>ebra\n👉 zebra có âm đầu /z/; <u>r</u>ainbow, <u>r</u>ice, <u>r</u>oad có âm đầu /r/.\n🔤 A. zebra /zebrə/ · B. rainbow /reɪnbəʊ/ · C. rice /raɪs/ · D. road /rəʊd/"
+        },
+        {
+          "id": 66,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>s</u>tar",
+            "B. <u>qu</u>iz",
+            "C. <u>s</u>ister",
+            "D. <u>s</u>ea"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>qu</u>iz\n👉 quiz có âm đầu /kw/; <u>s</u>tar, <u>s</u>ister, <u>s</u>ea có âm đầu /s/.\n🔤 A. star /stɑː/ · B. quiz /kwɪz/ · C. sister /sɪstə/ · D. sea /siː/"
+        },
+        {
+          "id": 67,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>n</u>ine",
+            "B. <u>n</u>ose",
+            "C. <u>y</u>ellow",
+            "D. <u>n</u>ut"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>y</u>ellow\n👉 yellow có âm đầu /j/; <u>n</u>ine, <u>n</u>ose, <u>n</u>ut có âm đầu /n/.\n🔤 A. nine /naɪn/ · B. nose /nəʊz/ · C. yellow /jeləʊ/ · D. nut /nʌt/"
+        },
+        {
+          "id": 68,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>sh</u>op",
+            "B. <u>sh</u>orts",
+            "C. <u>sh</u>oes",
+            "D. <u>v</u>illage"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>v</u>illage\n👉 village có âm đầu /v/; <u>sh</u>op, <u>sh</u>orts, <u>sh</u>oes có âm đầu /ʃ/.\n🔤 A. shop /ʃɒp/ · B. shorts /ʃɔːts/ · C. shoes /ʃuːz/ · D. village /vɪlɪdʒ/"
+        },
+        {
+          "id": 69,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>u</u>ncle",
+            "B. <u>u</u>p",
+            "C. <u>s</u>ad",
+            "D. <u>u</u>mbrella"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>s</u>ad\n👉 sad có âm đầu /s/; <u>u</u>ncle, <u>u</u>p, <u>u</u>mbrella có âm đầu /ʌ/.\n🔤 A. uncle /ʌŋkəl/ · B. up /ʌp/ · C. sad /sæd/ · D. umbrella /ʌmbrelə/"
+        },
+        {
+          "id": 70,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>p</u>ool",
+            "B. <u>p</u>ink",
+            "C. <u>n</u>ine",
+            "D. <u>p</u>encil"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>n</u>ine\n👉 nine có âm đầu /n/; <u>p</u>ool, <u>p</u>ink, <u>p</u>encil có âm đầu /p/.\n🔤 A. pool /puːl/ · B. pink /pɪŋk/ · C. nine /naɪn/ · D. pencil /pensəl/"
+        },
+        {
+          "id": 71,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>o</u>x",
+            "B. <u>t</u>urtle",
+            "C. <u>t</u>eapot",
+            "D. <u>t</u>ea"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>o</u>x\n👉 ox có âm đầu /ɒ/; <u>t</u>urtle, <u>t</u>eapot, <u>t</u>ea có âm đầu /t/.\n🔤 A. ox /ɒks/ · B. turtle /tɜːtəl/ · C. teapot /tiːpɒt/ · D. tea /tiː/"
+        },
+        {
+          "id": 72,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>s</u>ea",
+            "B. <u>s</u>even",
+            "C. <u>s</u>ister",
+            "D. <u>k</u>ite"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>k</u>ite\n👉 kite có âm đầu /k/; <u>s</u>ea, <u>s</u>even, <u>s</u>ister có âm đầu /s/.\n🔤 A. sea /siː/ · B. seven /sevən/ · C. sister /sɪstə/ · D. kite /kaɪt/"
+        },
+        {
+          "id": 73,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>r</u>abbit",
+            "B. <u>r</u>ainbow",
+            "C. <u>z</u>ebu",
+            "D. <u>r</u>ed"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>z</u>ebu\n👉 zebu có âm đầu /z/; <u>r</u>abbit, <u>r</u>ainbow, <u>r</u>ed có âm đầu /r/.\n🔤 A. rabbit /ræbɪt/ · B. rainbow /reɪnbəʊ/ · C. zebu /zebuː/ · D. red /red/"
+        },
+        {
+          "id": 74,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>o</u>ctopus",
+            "B. <u>n</u>ine",
+            "C. <u>n</u>eck",
+            "D. <u>n</u>ose"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>o</u>ctopus\n👉 octopus có âm đầu /ɒ/; <u>n</u>ine, <u>n</u>eck, <u>n</u>ose có âm đầu /n/.\n🔤 A. octopus /ɒktəpəs/ · B. nine /naɪn/ · C. neck /nek/ · D. nose /nəʊz/"
+        },
+        {
+          "id": 75,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>c</u>omputer",
+            "B. <u>c</u>ard",
+            "C. <u>m</u>other",
+            "D. <u>k</u>ite"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>m</u>other\n👉 mother có âm đầu /m/; <u>c</u>omputer, <u>c</u>ard, <u>k</u>ite có âm đầu /k/.\n🔤 A. computer /kəmpjuːtə/ · B. card /kɑːd/ · C. mother /mʌðə/ · D. kite /kaɪt/"
+        },
+        {
+          "id": 76,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>ch</u>in",
+            "B. <u>v</u>illage",
+            "C. <u>v</u>iolin",
+            "D. <u>v</u>est"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>ch</u>in\n👉 chin có âm đầu /tʃ/; <u>v</u>illage, <u>v</u>iolin, <u>v</u>est có âm đầu /v/.\n🔤 A. chin /tʃɪn/ · B. village /vɪlɪdʒ/ · C. violin /vaɪəlɪn/ · D. vest /vest/"
+        },
+        {
+          "id": 77,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>t</u>iger",
+            "B. <u>t</u>wo",
+            "C. <u>c</u>rayon",
+            "D. <u>t</u>oy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>c</u>rayon\n👉 crayon có âm đầu /k/; <u>t</u>iger, <u>t</u>wo, <u>t</u>oy có âm đầu /t/.\n🔤 A. tiger /taɪgə/ · B. two /tuː/ · C. crayon /kreɪɒn/ · D. toy /tɔɪ/"
+        },
+        {
+          "id": 78,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>s</u>even",
+            "B. <u>w</u>alk",
+            "C. <u>w</u>ave",
+            "D. <u>w</u>atch"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>s</u>even\n👉 seven có âm đầu /s/; <u>w</u>alk, <u>w</u>ave, <u>w</u>atch có âm đầu /w/.\n🔤 A. seven /sevən/ · B. walk /wɔːk/ · C. wave /weɪv/ · D. watch /wɒtʃ/"
+        },
+        {
+          "id": 79,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>r</u>iver",
+            "B. <u>r</u>ice",
+            "C. <u>o</u>range",
+            "D. <u>r</u>ed"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>o</u>range\n👉 orange có âm đầu /ɒ/; <u>r</u>iver, <u>r</u>ice, <u>r</u>ed có âm đầu /r/.\n🔤 A. river /rɪvə/ · B. rice /raɪs/ · C. orange /ɒrɪndʒ/ · D. red /red/"
+        },
+        {
+          "id": 80,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>r</u>ice",
+            "B. <u>n</u>ose",
+            "C. <u>n</u>ut",
+            "D. <u>n</u>et"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. <u>r</u>ice\n👉 rice có âm đầu /r/; <u>n</u>ose, <u>n</u>ut, <u>n</u>et có âm đầu /n/.\n🔤 A. rice /raɪs/ · B. nose /nəʊz/ · C. nut /nʌt/ · D. net /net/"
+        },
+        {
+          "id": 81,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>qu</u>estion",
+            "B. <u>qu</u>iz",
+            "C. <u>j</u>ar",
+            "D. <u>qu</u>iet"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. <u>j</u>ar\n👉 jar có âm đầu /dʒ/; <u>qu</u>estion, <u>qu</u>iz, <u>qu</u>iet có âm đầu /kw/.\n🔤 A. question /kwestʃən/ · B. quiz /kwɪz/ · C. jar /dʒɑː/ · D. quiet /kwaɪət/"
+        },
+        {
+          "id": 82,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>z</u>oo",
+            "B. <u>z</u>ebra",
+            "C. <u>z</u>ebu",
+            "D. <u>v</u>et"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>v</u>et\n👉 vet có âm đầu /v/; <u>z</u>oo, <u>z</u>ebra, <u>z</u>ebu có âm đầu /z/.\n🔤 A. zoo /zuː/ · B. zebra /zebrə/ · C. zebu /zebuː/ · D. vet /vet/"
+        },
+        {
+          "id": 83,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>t</u>able",
+            "B. <u>t</u>oy",
+            "C. <u>t</u>urtle",
+            "D. <u>u</u>mbrella"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. <u>u</u>mbrella\n👉 umbrella có âm đầu /ʌ/; <u>t</u>able, <u>t</u>oy, <u>t</u>urtle có âm đầu /t/.\n🔤 A. table /teɪbəl/ · B. toy /tɔɪ/ · C. turtle /tɜːtəl/ · D. umbrella /ʌmbrelə/"
+        },
+        {
+          "id": 84,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>v</u>olleyball",
+            "B. <u>s</u>ix",
+            "C. <u>v</u>an",
+            "D. <u>v</u>ase"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>s</u>ix\n👉 six có âm đầu /s/; <u>v</u>olleyball, <u>v</u>an, <u>v</u>ase có âm đầu /v/.\n🔤 A. volleyball /vɒlɪbɔːl/ · B. six /sɪks/ · C. van /væn/ · D. vase /vɑːz/"
+        },
+        {
+          "id": 85,
+          "question": "Choose the word with a different beginning sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. <u>s</u>ea",
+            "B. <u>ch</u>icken",
+            "C. <u>s</u>lide",
+            "D. <u>s</u>ock"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. <u>ch</u>icken\n👉 chicken có âm đầu /tʃ/; <u>s</u>ea, <u>s</u>lide, <u>s</u>ock có âm đầu /s/.\n🔤 A. sea /siː/ · B. chicken /tʃɪkɪn/ · C. slide /slaɪd/ · D. sock /sɒk/"
+        },
+        {
+          "id": 86,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sou<u>p</u>",
+            "B. lollipo<u>p</u>",
+            "C. to<u>p</u>",
+            "D. si<u>x</u>"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. si<u>x</u>\n👉 six có âm cuối /ks/; sou<u>p</u>, lollipo<u>p</u>, to<u>p</u> có âm cuối /p/.\n🔤 A. soup /suːp/ · B. lollipop /lɒlɪpɒp/ · C. top /tɒp/ · D. six /sɪks/"
+        },
+        {
+          "id": 87,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. ma<u>p</u>",
+            "B. lollipo<u>p</u>",
+            "C. bo<u>x</u>",
+            "D. to<u>p</u>"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. bo<u>x</u>\n👉 box có âm cuối /ks/; ma<u>p</u>, lollipo<u>p</u>, to<u>p</u> có âm cuối /p/.\n🔤 A. map /mæp/ · B. lollipop /lɒlɪpɒp/ · C. box /bɒks/ · D. top /tɒp/"
+        },
+        {
+          "id": 88,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. ca<u>r</u>",
+            "B. pe<u>n</u>",
+            "C. pa<u>n</u>",
+            "D. su<u>n</u>"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. ca<u>r</u>\n👉 car có âm cuối /r/; pe<u>n</u>, pa<u>n</u>, su<u>n</u> có âm cuối /n/.\n🔤 A. car /kɑː/ · B. pen /pen/ · C. pan /pæn/ · D. sun /sʌn/"
+        },
+        {
+          "id": 89,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. eye<u>s</u>",
+            "B. shoe<u>s</u>",
+            "C. bu<u>zz</u>",
+            "D. lollipo<u>p</u>"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. lollipo<u>p</u>\n👉 lollipop có âm cuối /p/; eye<u>s</u>, shoe<u>s</u>, bu<u>zz</u> có âm cuối /z/.\n🔤 A. eyes /aɪz/ · B. shoes /ʃuːz/ · C. buzz /bʌz/ · D. lollipop /lɒlɪpɒp/"
+        },
+        {
+          "id": 90,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. fathe<u>r</u>",
+            "B. ca<u>r</u>",
+            "C. siste<u>r</u>",
+            "D. ye<u>s</u>"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. ye<u>s</u>\n👉 yes có âm cuối /s/; fathe<u>r</u>, ca<u>r</u>, siste<u>r</u> có âm cuối /r/.\n🔤 A. father /fɑːðə/ · B. car /kɑː/ · C. sister /sɪstə/ · D. yes /jes/"
+        },
+        {
+          "id": 91,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. lio<u>n</u>",
+            "B. bu<u>zz</u>",
+            "C. shoe<u>s</u>",
+            "D. eye<u>s</u>"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. lio<u>n</u>\n👉 lion có âm cuối /n/; bu<u>zz</u>, shoe<u>s</u>, eye<u>s</u> có âm cuối /z/.\n🔤 A. lion /laɪən/ · B. buzz /bʌz/ · C. shoes /ʃuːz/ · D. eyes /aɪz/"
+        },
+        {
+          "id": 92,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. ha<u>t</u>",
+            "B. ba<u>t</u>",
+            "C. ma<u>p</u>",
+            "D. ne<u>t</u>"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. ma<u>p</u>\n👉 map có âm cuối /p/; ha<u>t</u>, ba<u>t</u>, ne<u>t</u> có âm cuối /t/.\n🔤 A. hat /hæt/ · B. bat /bæt/ · C. map /mæp/ · D. net /net/"
+        },
+        {
+          "id": 93,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. fo<u>x</u>",
+            "B. bo<u>x</u>",
+            "C. si<u>x</u>",
+            "D. ten<u>t</u>"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. ten<u>t</u>\n👉 tent có âm cuối /t/; fo<u>x</u>, bo<u>x</u>, si<u>x</u> có âm cuối /ks/.\n🔤 A. fox /fɒks/ · B. box /bɒks/ · C. six /sɪks/ · D. tent /tent/"
+        },
+        {
+          "id": 94,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sou<u>p</u>",
+            "B. nu<u>t</u>",
+            "C. ma<u>p</u>",
+            "D. lollipo<u>p</u>"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. nu<u>t</u>\n👉 nut có âm cuối /t/; sou<u>p</u>, ma<u>p</u>, lollipo<u>p</u> có âm cuối /p/.\n🔤 A. soup /suːp/ · B. nut /nʌt/ · C. map /mæp/ · D. lollipop /lɒlɪpɒp/"
+        },
+        {
+          "id": 95,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. lollipo<u>p</u>",
+            "B. ne<u>t</u>",
+            "C. ma<u>t</u>",
+            "D. ba<u>t</u>"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. lollipo<u>p</u>\n👉 lollipop có âm cuối /p/; ne<u>t</u>, ma<u>t</u>, ba<u>t</u> có âm cuối /t/.\n🔤 A. lollipop /lɒlɪpɒp/ · B. net /net/ · C. mat /mæt/ · D. bat /bæt/"
+        },
+        {
+          "id": 96,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. eye<u>s</u>",
+            "B. te<u>n</u>",
+            "C. seve<u>n</u>",
+            "D. quee<u>n</u>"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. eye<u>s</u>\n👉 eyes có âm cuối /z/; te<u>n</u>, seve<u>n</u>, quee<u>n</u> có âm cuối /n/.\n🔤 A. eyes /aɪz/ · B. ten /ten/ · C. seven /sevən/ · D. queen /kwiːn/"
+        },
+        {
+          "id": 97,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bu<u>s</u>",
+            "B. to<u>p</u>",
+            "C. ye<u>s</u>",
+            "D. dre<u>ss</u>"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. to<u>p</u>\n👉 top có âm cuối /p/; bu<u>s</u>, ye<u>s</u>, dre<u>ss</u> có âm cuối /s/.\n🔤 A. bus /bʌs/ · B. top /tɒp/ · C. yes /jes/ · D. dress /dres/"
+        },
+        {
+          "id": 98,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bu<u>s</u>",
+            "B. ye<u>s</u>",
+            "C. brothe<u>r</u>",
+            "D. dre<u>ss</u>"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. brothe<u>r</u>\n👉 brother có âm cuối /r/; bu<u>s</u>, ye<u>s</u>, dre<u>ss</u> có âm cuối /s/.\n🔤 A. bus /bʌs/ · B. yes /jes/ · C. brother /brʌðə/ · D. dress /dres/"
+        },
+        {
+          "id": 99,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. ye<u>s</u>",
+            "B. sta<u>r</u>",
+            "C. bu<u>s</u>",
+            "D. dre<u>ss</u>"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. sta<u>r</u>\n👉 star có âm cuối /r/; ye<u>s</u>, bu<u>s</u>, dre<u>ss</u> có âm cuối /s/.\n🔤 A. yes /jes/ · B. star /stɑː/ · C. bus /bʌs/ · D. dress /dres/"
+        },
+        {
+          "id": 100,
+          "question": "Choose the word with a different ending sound.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. ca<u>r</u>",
+            "B. boa<u>t</u>",
+            "C. ha<u>t</u>",
+            "D. ba<u>t</u>"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. ca<u>r</u>\n👉 car có âm cuối /r/; boa<u>t</u>, ha<u>t</u>, ba<u>t</u> có âm cuối /t/.\n🔤 A. car /kɑː/ · B. boat /bəʊt/ · C. hat /hæt/ · D. bat /bæt/"
+        },
+        {
+          "id": 101,
+          "question": "Which word has the underlined part pronounced like letter \"V\" in \"<u>V</u>AN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Popcorn",
+            "B. Net",
+            "C. Tent",
+            "D. Vet"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Vet\n👉 <u>V</u>et có âm đầu /v/ giống <u>v</u>an; Popcorn, Net, Tent không có âm này.\n🔤 A. Popcorn /pɒpkɔːn/ · B. Net /net/ · C. Tent /tent/ · D. Vet /vet/"
+        },
+        {
+          "id": 102,
+          "question": "Which word has the underlined part pronounced like letter \"Z\" in \"<u>Z</u>OO\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Mother",
+            "B. Uncle",
+            "C. Ten",
+            "D. Zebu"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Zebu\n👉 <u>Z</u>ebu có âm đầu /z/ giống <u>z</u>oo; Mother, Uncle, Ten không có âm này.\n🔤 A. Mother /mʌðə/ · B. Uncle /ʌŋkəl/ · C. Ten /ten/ · D. Zebu /zebuː/"
+        },
+        {
+          "id": 103,
+          "question": "Which word has the underlined part pronounced like letter \"M\" in \"<u>M</u>AP\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Six",
+            "B. Neck",
+            "C. Meat",
+            "D. Rice"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Meat\n👉 <u>M</u>eat có âm đầu /m/ giống <u>m</u>ap; Six, Neck, Rice không có âm này.\n🔤 A. Six /sɪks/ · B. Neck /nek/ · C. Meat /miːt/ · D. Rice /raɪs/"
+        },
+        {
+          "id": 104,
+          "question": "Which word has the underlined part pronounced like letters \"CH\" in \"<u>CH</u>AIR\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Jacket",
+            "B. Chin",
+            "C. Ruler",
+            "D. Robot"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Chin\n👉 <u>Ch</u>in có âm đầu /tʃ/ giống <u>ch</u>air; Jacket, Ruler, Robot không có âm này.\n🔤 A. Jacket /dʒækɪt/ · B. Chin /tʃɪn/ · C. Ruler /ruːlə/ · D. Robot /rəʊbɒt/"
+        },
+        {
+          "id": 105,
+          "question": "Which word has the underlined part pronounced like letter \"P\" in \"<u>P</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Net",
+            "B. Pencil",
+            "C. Star",
+            "D. Woman"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Pencil\n👉 <u>P</u>encil có âm đầu /p/ giống <u>p</u>en; Net, Star, Woman không có âm này.\n🔤 A. Net /net/ · B. Pencil /pensəl/ · C. Star /stɑː/ · D. Woman /wʊmən/"
+        },
+        {
+          "id": 106,
+          "question": "Which word has the underlined part pronounced like letter \"Y\" in \"<u>Y</u>ELLOW\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Purple",
+            "B. Sand",
+            "C. Yard",
+            "D. Rainbow"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Yard\n👉 <u>Y</u>ard có âm đầu /j/ giống <u>y</u>ellow; Purple, Sand, Rainbow không có âm này.\n🔤 A. Purple /pɜːpəl/ · B. Sand /sænd/ · C. Yard /jɑːd/ · D. Rainbow /reɪnbəʊ/"
+        },
+        {
+          "id": 107,
+          "question": "Which word has the underlined part pronounced like letter \"Z\" in \"<u>Z</u>OO\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Village",
+            "B. Zebra",
+            "C. Mum",
+            "D. Neck"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Zebra\n👉 <u>Z</u>ebra có âm đầu /z/ giống <u>z</u>oo; Village, Mum, Neck không có âm này.\n🔤 A. Village /vɪlɪdʒ/ · B. Zebra /zebrə/ · C. Mum /mʌm/ · D. Neck /nek/"
+        },
+        {
+          "id": 108,
+          "question": "Which word has the underlined part pronounced like letter \"R\" in \"CA<u>R</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Shop",
+            "B. Mother",
+            "C. Box",
+            "D. Sand"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Mother\n👉 Mothe<u>r</u> có âm cuối /r/ giống ca<u>r</u>; Shop, Box, Sand không có âm này.\n🔤 A. Shop /ʃɒp/ · B. Mother /mʌðə/ · C. Box /bɒks/ · D. Sand /sænd/"
+        },
+        {
+          "id": 109,
+          "question": "Which word has the underlined part pronounced like letters \"SH\" in \"<u>SH</u>IRT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Jar",
+            "B. Shorts",
+            "C. Kitten",
+            "D. Kitchen"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Shorts\n👉 <u>Sh</u>orts có âm đầu /ʃ/ giống <u>sh</u>irt; Jar, Kitten, Kitchen không có âm này.\n🔤 A. Jar /dʒɑː/ · B. Shorts /ʃɔːts/ · C. Kitten /kɪtən/ · D. Kitchen /kɪtʃən/"
+        },
+        {
+          "id": 110,
+          "question": "Which word has the underlined part pronounced like letter \"R\" in \"CA<u>R</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Tent",
+            "B. Father",
+            "C. Nine",
+            "D. Seven"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Father\n👉 Fathe<u>r</u> có âm cuối /r/ giống ca<u>r</u>; Tent, Nine, Seven không có âm này.\n🔤 A. Tent /tent/ · B. Father /fɑːðə/ · C. Nine /naɪn/ · D. Seven /sevən/"
+        },
+        {
+          "id": 111,
+          "question": "Which word has the underlined part pronounced like letter \"S\" in \"BU<u>S</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Car",
+            "B. Penguin",
+            "C. Yes",
+            "D. Purple"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Yes\n👉 Ye<u>s</u> có âm cuối /s/ giống bu<u>s</u>; Car, Penguin, Purple không có âm này.\n🔤 A. Car /kɑː/ · B. Penguin /peŋgwɪn/ · C. Yes /jes/ · D. Purple /pɜːpəl/"
+        },
+        {
+          "id": 112,
+          "question": "Which word has the underlined part pronounced like letter \"R\" in \"<u>R</u>ED\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Shoes",
+            "B. Eyes",
+            "C. Rainbow",
+            "D. Kitten"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Rainbow\n👉 <u>R</u>ainbow có âm đầu /r/ giống <u>r</u>ed; Shoes, Eyes, Kitten không có âm này.\n🔤 A. Shoes /ʃuːz/ · B. Eyes /aɪz/ · C. Rainbow /reɪnbəʊ/ · D. Kitten /kɪtən/"
+        },
+        {
+          "id": 113,
+          "question": "Which word has the underlined part pronounced like letters \"SH\" in \"<u>SH</u>IRT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Shop",
+            "B. Mat",
+            "C. Monkey",
+            "D. Window"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Shop\n👉 <u>Sh</u>op có âm đầu /ʃ/ giống <u>sh</u>irt; Mat, Monkey, Window không có âm này.\n🔤 A. Shop /ʃɒp/ · B. Mat /mæt/ · C. Monkey /mʌŋki/ · D. Window /wɪndəʊ/"
+        },
+        {
+          "id": 114,
+          "question": "Which word has the underlined part pronounced like letters \"QU\" in \"<u>QU</u>EEN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Jelly",
+            "B. Mountain",
+            "C. Kitten",
+            "D. Quiz"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Quiz\n👉 <u>Qu</u>iz có âm đầu /kw/ giống <u>qu</u>een; Jelly, Mountain, Kitten không có âm này.\n🔤 A. Jelly /dʒelɪ/ · B. Mountain /maʊntɪn/ · C. Kitten /kɪtən/ · D. Quiz /kwɪz/"
+        },
+        {
+          "id": 115,
+          "question": "Which word has the underlined part pronounced like letter \"U\" in \"<u>U</u>P\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Cake",
+            "B. Seven",
+            "C. Umbrella",
+            "D. Vest"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Umbrella\n👉 <u>U</u>mbrella có âm đầu /ʌ/ giống <u>u</u>p; Cake, Seven, Vest không có âm này.\n🔤 A. Cake /keɪk/ · B. Seven /sevən/ · C. Umbrella /ʌmbrelə/ · D. Vest /vest/"
+        },
+        {
+          "id": 116,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"<u>T</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Yellow",
+            "B. Truck",
+            "C. Zoo",
+            "D. Milk"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Truck\n👉 <u>T</u>ruck có âm đầu /t/ giống <u>t</u>en; Yellow, Zoo, Milk không có âm này.\n🔤 A. Yellow /jeləʊ/ · B. Truck /trʌk/ · C. Zoo /zuː/ · D. Milk /mɪlk/"
+        },
+        {
+          "id": 117,
+          "question": "Which word has the underlined part pronounced like letter \"N\" in \"<u>N</u>ET\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Teapot",
+            "B. Cake",
+            "C. Sister",
+            "D. Name"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Name\n👉 <u>N</u>ame có âm đầu /n/ giống <u>n</u>et; Teapot, Cake, Sister không có âm này.\n🔤 A. Teapot /tiːpɒt/ · B. Cake /keɪk/ · C. Sister /sɪstə/ · D. Name /neɪm/"
+        },
+        {
+          "id": 118,
+          "question": "Which word has the underlined part pronounced like letter \"O\" in \"<u>O</u>X\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Buzz",
+            "B. Octopus",
+            "C. Sail",
+            "D. Jar"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Octopus\n👉 <u>O</u>ctopus có âm đầu /ɒ/ giống <u>o</u>x; Buzz, Sail, Jar không có âm này.\n🔤 A. Buzz /bʌz/ · B. Octopus /ɒktəpəs/ · C. Sail /seɪl/ · D. Jar /dʒɑː/"
+        },
+        {
+          "id": 119,
+          "question": "Which word has the underlined part pronounced like letter \"V\" in \"<u>V</u>AN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Orange",
+            "B. Dress",
+            "C. Vase",
+            "D. Ten"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Vase\n👉 <u>V</u>ase có âm đầu /v/ giống <u>v</u>an; Orange, Dress, Ten không có âm này.\n🔤 A. Orange /ɒrɪndʒ/ · B. Dress /dres/ · C. Vase /vɑːz/ · D. Ten /ten/"
+        },
+        {
+          "id": 120,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"CA<u>T</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Queen",
+            "B. Panda",
+            "C. Pink",
+            "D. Mat"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Mat\n👉 Ma<u>t</u> có âm cuối /t/ giống ca<u>t</u>; Queen, Panda, Pink không có âm này.\n🔤 A. Queen /kwiːn/ · B. Panda /pændə/ · C. Pink /pɪŋk/ · D. Mat /mæt/"
+        },
+        {
+          "id": 121,
+          "question": "Which word has the underlined part pronounced like letter \"S\" in \"<u>S</u>UN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Tail",
+            "B. Rabbit",
+            "C. Tiger",
+            "D. Sock"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Sock\n👉 <u>S</u>ock có âm đầu /s/ giống <u>s</u>un; Tail, Rabbit, Tiger không có âm này.\n🔤 A. Tail /teɪl/ · B. Rabbit /ræbɪt/ · C. Tiger /taɪgə/ · D. Sock /sɒk/"
+        },
+        {
+          "id": 122,
+          "question": "Which word has the underlined part pronounced like letter \"W\" in \"<u>W</u>ATER\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Window",
+            "B. Chicken",
+            "C. Red",
+            "D. Star"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Window\n👉 <u>W</u>indow có âm đầu /w/ giống <u>w</u>ater; Chicken, Red, Star không có âm này.\n🔤 A. Window /wɪndəʊ/ · B. Chicken /tʃɪkɪn/ · C. Red /red/ · D. Star /stɑː/"
+        },
+        {
+          "id": 123,
+          "question": "Which word has the underlined part pronounced like letter \"N\" in \"PE<u>N</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Table",
+            "B. Sad",
+            "C. Pig",
+            "D. Ten"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Ten\n👉 Te<u>n</u> có âm cuối /n/ giống pe<u>n</u>; Table, Sad, Pig không có âm này.\n🔤 A. Table /teɪbəl/ · B. Sad /sæd/ · C. Pig /pɪg/ · D. Ten /ten/"
+        },
+        {
+          "id": 124,
+          "question": "Which word has the underlined part pronounced like letter \"Z\" in \"<u>Z</u>OO\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Zebu",
+            "B. Map",
+            "C. Coat",
+            "D. Neck"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Zebu\n👉 <u>Z</u>ebu có âm đầu /z/ giống <u>z</u>oo; Map, Coat, Neck không có âm này.\n🔤 A. Zebu /zebuː/ · B. Map /mæp/ · C. Coat /kəʊt/ · D. Neck /nek/"
+        },
+        {
+          "id": 125,
+          "question": "Which word has the underlined part pronounced like letter \"U\" in \"<u>U</u>P\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Chair",
+            "B. Jam",
+            "C. Uncle",
+            "D. Vase"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Uncle\n👉 <u>U</u>ncle có âm đầu /ʌ/ giống <u>u</u>p; Chair, Jam, Vase không có âm này.\n🔤 A. Chair /tʃeə/ · B. Jam /dʒæm/ · C. Uncle /ʌŋkəl/ · D. Vase /vɑːz/"
+        },
+        {
+          "id": 126,
+          "question": "Which word has the underlined part pronounced like letter \"R\" in \"<u>R</u>ED\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Soup",
+            "B. Window",
+            "C. River",
+            "D. Zoo"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. River\n👉 <u>R</u>iver có âm đầu /r/ giống <u>r</u>ed; Soup, Window, Zoo không có âm này.\n🔤 A. Soup /suːp/ · B. Window /wɪndəʊ/ · C. River /rɪvə/ · D. Zoo /zuː/"
+        },
+        {
+          "id": 127,
+          "question": "Which word has the underlined part pronounced like letters \"SH\" in \"<u>SH</u>IRT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Shorts",
+            "B. River",
+            "C. Sock",
+            "D. Jacket"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Shorts\n👉 <u>Sh</u>orts có âm đầu /ʃ/ giống <u>sh</u>irt; River, Sock, Jacket không có âm này.\n🔤 A. Shorts /ʃɔːts/ · B. River /rɪvə/ · C. Sock /sɒk/ · D. Jacket /dʒækɪt/"
+        },
+        {
+          "id": 128,
+          "question": "Which word has the underlined part pronounced like letter \"S\" in \"<u>S</u>UN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Soup",
+            "B. Chair",
+            "C. Park",
+            "D. Room"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Soup\n👉 <u>S</u>oup có âm đầu /s/ giống <u>s</u>un; Chair, Park, Room không có âm này.\n🔤 A. Soup /suːp/ · B. Chair /tʃeə/ · C. Park /pɑːk/ · D. Room /ruːm/"
+        },
+        {
+          "id": 129,
+          "question": "Which word has the underlined part pronounced like letter \"C\" in \"<u>C</u>AT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Robot",
+            "B. Kitten",
+            "C. Mat",
+            "D. Pet"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Kitten\n👉 <u>K</u>itten có âm đầu /k/ giống <u>c</u>at; Robot, Mat, Pet không có âm này.\n🔤 A. Robot /rəʊbɒt/ · B. Kitten /kɪtən/ · C. Mat /mæt/ · D. Pet /pet/"
+        },
+        {
+          "id": 130,
+          "question": "Which word has the underlined part pronounced like letters \"SH\" in \"<u>SH</u>IRT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Top",
+            "B. Sofa",
+            "C. Vest",
+            "D. Shoes"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Shoes\n👉 <u>Sh</u>oes có âm đầu /ʃ/ giống <u>sh</u>irt; Top, Sofa, Vest không có âm này.\n🔤 A. Top /tɒp/ · B. Sofa /səʊfə/ · C. Vest /vest/ · D. Shoes /ʃuːz/"
+        },
+        {
+          "id": 131,
+          "question": "Which word has the underlined part pronounced like letter \"P\" in \"<u>P</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Rice",
+            "B. Yogurt",
+            "C. Sofa",
+            "D. Penguin"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Penguin\n👉 <u>P</u>enguin có âm đầu /p/ giống <u>p</u>en; Rice, Yogurt, Sofa không có âm này.\n🔤 A. Rice /raɪs/ · B. Yogurt /jɒgɜːt/ · C. Sofa /səʊfə/ · D. Penguin /peŋgwɪn/"
+        },
+        {
+          "id": 132,
+          "question": "Which word has the underlined part pronounced like letter \"C\" in \"<u>C</u>AT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Van",
+            "B. King",
+            "C. Turtle",
+            "D. Road"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. King\n👉 <u>K</u>ing có âm đầu /k/ giống <u>c</u>at; Van, Turtle, Road không có âm này.\n🔤 A. Van /væn/ · B. King /kɪŋ/ · C. Turtle /tɜːtəl/ · D. Road /rəʊd/"
+        },
+        {
+          "id": 133,
+          "question": "Which word has the underlined part pronounced like letter \"M\" in \"<u>M</u>AP\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Popcorn",
+            "B. Meat",
+            "C. Park",
+            "D. Nose"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Meat\n👉 <u>M</u>eat có âm đầu /m/ giống <u>m</u>ap; Popcorn, Park, Nose không có âm này.\n🔤 A. Popcorn /pɒpkɔːn/ · B. Meat /miːt/ · C. Park /pɑːk/ · D. Nose /nəʊz/"
+        },
+        {
+          "id": 134,
+          "question": "Which word has the underlined part pronounced like letter \"W\" in \"<u>W</u>ATER\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Penguin",
+            "B. Milk",
+            "C. Sail",
+            "D. Wave"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Wave\n👉 <u>W</u>ave có âm đầu /w/ giống <u>w</u>ater; Penguin, Milk, Sail không có âm này.\n🔤 A. Penguin /peŋgwɪn/ · B. Milk /mɪlk/ · C. Sail /seɪl/ · D. Wave /weɪv/"
+        },
+        {
+          "id": 135,
+          "question": "Which word has the underlined part pronounced like letter \"O\" in \"<u>O</u>X\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Vest",
+            "B. Octopus",
+            "C. Sister",
+            "D. Pasta"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Octopus\n👉 <u>O</u>ctopus có âm đầu /ɒ/ giống <u>o</u>x; Vest, Sister, Pasta không có âm này.\n🔤 A. Vest /vest/ · B. Octopus /ɒktəpəs/ · C. Sister /sɪstə/ · D. Pasta /pæstə/"
+        },
+        {
+          "id": 136,
+          "question": "Which word has the underlined part pronounced like letter \"J\" in \"<u>J</u>AM\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Jar",
+            "B. Soup",
+            "C. Park",
+            "D. Yellow"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Jar\n👉 <u>J</u>ar có âm đầu /dʒ/ giống <u>j</u>am; Soup, Park, Yellow không có âm này.\n🔤 A. Jar /dʒɑː/ · B. Soup /suːp/ · C. Park /pɑːk/ · D. Yellow /jeləʊ/"
+        },
+        {
+          "id": 137,
+          "question": "Which word has the underlined part pronounced like letters \"QU\" in \"<u>QU</u>EEN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Quiz",
+            "B. Pasta",
+            "C. Pool",
+            "D. Sea"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Quiz\n👉 <u>Qu</u>iz có âm đầu /kw/ giống <u>qu</u>een; Pasta, Pool, Sea không có âm này.\n🔤 A. Quiz /kwɪz/ · B. Pasta /pæstə/ · C. Pool /puːl/ · D. Sea /siː/"
+        },
+        {
+          "id": 138,
+          "question": "Which word has the underlined part pronounced like letter \"Z\" in \"<u>Z</u>OO\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Computer",
+            "B. Zebu",
+            "C. Chin",
+            "D. Boat"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Zebu\n👉 <u>Z</u>ebu có âm đầu /z/ giống <u>z</u>oo; Computer, Chin, Boat không có âm này.\n🔤 A. Computer /kəmpjuːtə/ · B. Zebu /zebuː/ · C. Chin /tʃɪn/ · D. Boat /bəʊt/"
+        },
+        {
+          "id": 139,
+          "question": "Which word has the underlined part pronounced like letter \"Z\" in \"<u>Z</u>OO\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Walk",
+            "B. Robot",
+            "C. Zebra",
+            "D. Purple"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Zebra\n👉 <u>Z</u>ebra có âm đầu /z/ giống <u>z</u>oo; Walk, Robot, Purple không có âm này.\n🔤 A. Walk /wɔːk/ · B. Robot /rəʊbɒt/ · C. Zebra /zebrə/ · D. Purple /pɜːpəl/"
+        },
+        {
+          "id": 140,
+          "question": "Which word has the underlined part pronounced like letter \"S\" in \"<u>S</u>UN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Sad",
+            "B. Road",
+            "C. Pan",
+            "D. Tiger"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Sad\n👉 <u>S</u>ad có âm đầu /s/ giống <u>s</u>un; Road, Pan, Tiger không có âm này.\n🔤 A. Sad /sæd/ · B. Road /rəʊd/ · C. Pan /pæn/ · D. Tiger /taɪgə/"
+        },
+        {
+          "id": 141,
+          "question": "Which word has the underlined part pronounced like letter \"V\" in \"<u>V</u>AN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pencil",
+            "B. Hat",
+            "C. Shop",
+            "D. Violin"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Violin\n👉 <u>V</u>iolin có âm đầu /v/ giống <u>v</u>an; Pencil, Hat, Shop không có âm này.\n🔤 A. Pencil /pensəl/ · B. Hat /hæt/ · C. Shop /ʃɒp/ · D. Violin /vaɪəlɪn/"
+        },
+        {
+          "id": 142,
+          "question": "Which word has the underlined part pronounced like letters \"CH\" in \"<u>CH</u>AIR\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Cat",
+            "B. Chin",
+            "C. Crayon",
+            "D. Shirt"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Chin\n👉 <u>Ch</u>in có âm đầu /tʃ/ giống <u>ch</u>air; Cat, Crayon, Shirt không có âm này.\n🔤 A. Cat /kæt/ · B. Chin /tʃɪn/ · C. Crayon /kreɪɒn/ · D. Shirt /ʃɜːt/"
+        },
+        {
+          "id": 143,
+          "question": "Which word has the underlined part pronounced like letter \"W\" in \"<u>W</u>ATER\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Vase",
+            "B. Yak",
+            "C. Wave",
+            "D. Buzz"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Wave\n👉 <u>W</u>ave có âm đầu /w/ giống <u>w</u>ater; Vase, Yak, Buzz không có âm này.\n🔤 A. Vase /vɑːz/ · B. Yak /jæk/ · C. Wave /weɪv/ · D. Buzz /bʌz/"
+        },
+        {
+          "id": 144,
+          "question": "Which word has the underlined part pronounced like letter \"Y\" in \"<u>Y</u>ELLOW\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pan",
+            "B. Ruler",
+            "C. Yogurt",
+            "D. Vase"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Yogurt\n👉 <u>Y</u>ogurt có âm đầu /j/ giống <u>y</u>ellow; Pan, Ruler, Vase không có âm này.\n🔤 A. Pan /pæn/ · B. Ruler /ruːlə/ · C. Yogurt /jɒgɜːt/ · D. Vase /vɑːz/"
+        },
+        {
+          "id": 145,
+          "question": "Which word has the underlined part pronounced like letter \"V\" in \"<u>V</u>AN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Turtle",
+            "B. Kite",
+            "C. Meat",
+            "D. Volleyball"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Volleyball\n👉 <u>V</u>olleyball có âm đầu /v/ giống <u>v</u>an; Turtle, Kite, Meat không có âm này.\n🔤 A. Turtle /tɜːtəl/ · B. Kite /kaɪt/ · C. Meat /miːt/ · D. Volleyball /vɒlɪbɔːl/"
+        },
+        {
+          "id": 146,
+          "question": "Which word has the underlined part pronounced like letter \"Y\" in \"<u>Y</u>ELLOW\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Cow",
+            "B. Yo-yo",
+            "C. Octopus",
+            "D. Rainbow"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Yo-yo\n👉 <u>Y</u>o-yo có âm đầu /j/ giống <u>y</u>ellow; Cow, Octopus, Rainbow không có âm này.\n🔤 A. Cow /kaʊ/ · B. Yo-yo /jəʊjəʊ/ · C. Octopus /ɒktəpəs/ · D. Rainbow /reɪnbəʊ/"
+        },
+        {
+          "id": 147,
+          "question": "Which word has the underlined part pronounced like letter \"U\" in \"<u>U</u>P\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Watch",
+            "B. Red",
+            "C. Umbrella",
+            "D. Yes"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Umbrella\n👉 <u>U</u>mbrella có âm đầu /ʌ/ giống <u>u</u>p; Watch, Red, Yes không có âm này.\n🔤 A. Watch /wɒtʃ/ · B. Red /red/ · C. Umbrella /ʌmbrelə/ · D. Yes /jes/"
+        },
+        {
+          "id": 148,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"<u>T</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Name",
+            "B. Wave",
+            "C. Table",
+            "D. Pink"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Table\n👉 <u>T</u>able có âm đầu /t/ giống <u>t</u>en; Name, Wave, Pink không có âm này.\n🔤 A. Name /neɪm/ · B. Wave /weɪv/ · C. Table /teɪbəl/ · D. Pink /pɪŋk/"
+        },
+        {
+          "id": 149,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"CA<u>T</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Under",
+            "B. Yard",
+            "C. Zebra",
+            "D. Hat"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Hat\n👉 Ha<u>t</u> có âm cuối /t/ giống ca<u>t</u>; Under, Yard, Zebra không có âm này.\n🔤 A. Under /ʌndə/ · B. Yard /jɑːd/ · C. Zebra /zebrə/ · D. Hat /hæt/"
+        },
+        {
+          "id": 150,
+          "question": "Which word has the underlined part pronounced like letter \"R\" in \"<u>R</u>ED\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Mountain",
+            "B. Sun",
+            "C. Rabbit",
+            "D. Yellow"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Rabbit\n👉 <u>R</u>abbit có âm đầu /r/ giống <u>r</u>ed; Mountain, Sun, Yellow không có âm này.\n🔤 A. Mountain /maʊntɪn/ · B. Sun /sʌn/ · C. Rabbit /ræbɪt/ · D. Yellow /jeləʊ/"
+        },
+        {
+          "id": 151,
+          "question": "Which word has the underlined part pronounced like letters \"ZZ\" in \"BU<u>ZZ</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Lion",
+            "B. Crayon",
+            "C. Room",
+            "D. Nose"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Nose\n👉 No<u>se</u> có âm cuối /z/ giống bu<u>zz</u>; Lion, Crayon, Room không có âm này.\n🔤 A. Lion /laɪən/ · B. Crayon /kreɪɒn/ · C. Room /ruːm/ · D. Nose /nəʊz/"
+        },
+        {
+          "id": 152,
+          "question": "Which word has the underlined part pronounced like letter \"O\" in \"<u>O</u>X\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Park",
+            "B. Orange",
+            "C. Sail",
+            "D. Sand"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Orange\n👉 <u>O</u>range có âm đầu /ɒ/ giống <u>o</u>x; Park, Sail, Sand không có âm này.\n🔤 A. Park /pɑːk/ · B. Orange /ɒrɪndʒ/ · C. Sail /seɪl/ · D. Sand /sænd/"
+        },
+        {
+          "id": 153,
+          "question": "Which word has the underlined part pronounced like letter \"S\" in \"BU<u>S</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Dress",
+            "B. Quiet",
+            "C. Red",
+            "D. Kitchen"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Dress\n👉 Dre<u>ss</u> có âm cuối /s/ giống bu<u>s</u>; Quiet, Red, Kitchen không có âm này.\n🔤 A. Dress /dres/ · B. Quiet /kwaɪət/ · C. Red /red/ · D. Kitchen /kɪtʃən/"
+        },
+        {
+          "id": 154,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"<u>T</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. King",
+            "B. Pool",
+            "C. Table",
+            "D. Buzz"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Table\n👉 <u>T</u>able có âm đầu /t/ giống <u>t</u>en; King, Pool, Buzz không có âm này.\n🔤 A. King /kɪŋ/ · B. Pool /puːl/ · C. Table /teɪbəl/ · D. Buzz /bʌz/"
+        },
+        {
+          "id": 155,
+          "question": "Which word has the underlined part pronounced like letter \"N\" in \"<u>N</u>ET\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Brother",
+            "B. Neck",
+            "C. Kite",
+            "D. Tea"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Neck\n👉 <u>N</u>eck có âm đầu /n/ giống <u>n</u>et; Brother, Kite, Tea không có âm này.\n🔤 A. Brother /brʌðə/ · B. Neck /nek/ · C. Kite /kaɪt/ · D. Tea /tiː/"
+        },
+        {
+          "id": 156,
+          "question": "Which word has the underlined part pronounced like letter \"R\" in \"<u>R</u>ED\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. King",
+            "B. Hat",
+            "C. Cat",
+            "D. Road"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Road\n👉 <u>R</u>oad có âm đầu /r/ giống <u>r</u>ed; King, Hat, Cat không có âm này.\n🔤 A. King /kɪŋ/ · B. Hat /hæt/ · C. Cat /kæt/ · D. Road /rəʊd/"
+        },
+        {
+          "id": 157,
+          "question": "Which word has the underlined part pronounced like letter \"R\" in \"<u>R</u>ED\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Slide",
+            "B. Juice",
+            "C. Box",
+            "D. River"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. River\n👉 <u>R</u>iver có âm đầu /r/ giống <u>r</u>ed; Slide, Juice, Box không có âm này.\n🔤 A. Slide /slaɪd/ · B. Juice /dʒuːs/ · C. Box /bɒks/ · D. River /rɪvə/"
+        },
+        {
+          "id": 158,
+          "question": "Which word has the underlined part pronounced like letters \"QU\" in \"<u>QU</u>EEN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Quiet",
+            "B. Sail",
+            "C. Zoo",
+            "D. Six"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Quiet\n👉 <u>Qu</u>iet có âm đầu /kw/ giống <u>qu</u>een; Sail, Zoo, Six không có âm này.\n🔤 A. Quiet /kwaɪət/ · B. Sail /seɪl/ · C. Zoo /zuː/ · D. Six /sɪks/"
+        },
+        {
+          "id": 159,
+          "question": "Which word has the underlined part pronounced like letter \"O\" in \"<u>O</u>X\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Octopus",
+            "B. Yes",
+            "C. Cat",
+            "D. Rabbit"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Octopus\n👉 <u>O</u>ctopus có âm đầu /ɒ/ giống <u>o</u>x; Yes, Cat, Rabbit không có âm này.\n🔤 A. Octopus /ɒktəpəs/ · B. Yes /jes/ · C. Cat /kæt/ · D. Rabbit /ræbɪt/"
+        },
+        {
+          "id": 160,
+          "question": "Which word has the underlined part pronounced like letter \"P\" in \"MA<u>P</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Yogurt",
+            "B. Soup",
+            "C. Jam",
+            "D. Yes"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Soup\n👉 Sou<u>p</u> có âm cuối /p/ giống ma<u>p</u>; Yogurt, Jam, Yes không có âm này.\n🔤 A. Yogurt /jɒgɜːt/ · B. Soup /suːp/ · C. Jam /dʒæm/ · D. Yes /jes/"
+        },
+        {
+          "id": 161,
+          "question": "Which word has the underlined part pronounced like letter \"W\" in \"<u>W</u>ATER\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Walk",
+            "B. Nut",
+            "C. Yummy",
+            "D. Tree"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Walk\n👉 <u>W</u>alk có âm đầu /w/ giống <u>w</u>ater; Nut, Yummy, Tree không có âm này.\n🔤 A. Walk /wɔːk/ · B. Nut /nʌt/ · C. Yummy /jʌmi/ · D. Tree /triː/"
+        },
+        {
+          "id": 162,
+          "question": "Which word has the underlined part pronounced like letter \"M\" in \"<u>M</u>AP\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Watch",
+            "B. Tail",
+            "C. Chair",
+            "D. Mountain"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Mountain\n👉 <u>M</u>ountain có âm đầu /m/ giống <u>m</u>ap; Watch, Tail, Chair không có âm này.\n🔤 A. Watch /wɒtʃ/ · B. Tail /teɪl/ · C. Chair /tʃeə/ · D. Mountain /maʊntɪn/"
+        },
+        {
+          "id": 163,
+          "question": "Which word has the underlined part pronounced like letters \"ZZ\" in \"BU<u>ZZ</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Rice",
+            "B. Brother",
+            "C. Tiger",
+            "D. Quiz"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Quiz\n👉 Qui<u>z</u> có âm cuối /z/ giống bu<u>zz</u>; Rice, Brother, Tiger không có âm này.\n🔤 A. Rice /raɪs/ · B. Brother /brʌðə/ · C. Tiger /taɪgə/ · D. Quiz /kwɪz/"
+        },
+        {
+          "id": 164,
+          "question": "Which word has the underlined part pronounced like letter \"P\" in \"MA<u>P</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Fox",
+            "B. Mother",
+            "C. Lollipop",
+            "D. Card"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Lollipop\n👉 Lollipo<u>p</u> có âm cuối /p/ giống ma<u>p</u>; Fox, Mother, Card không có âm này.\n🔤 A. Fox /fɒks/ · B. Mother /mʌðə/ · C. Lollipop /lɒlɪpɒp/ · D. Card /kɑːd/"
+        },
+        {
+          "id": 165,
+          "question": "Which word has the underlined part pronounced like letter \"P\" in \"<u>P</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pig",
+            "B. Mum",
+            "C. Camera",
+            "D. Watch"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Pig\n👉 <u>P</u>ig có âm đầu /p/ giống <u>p</u>en; Mum, Camera, Watch không có âm này.\n🔤 A. Pig /pɪg/ · B. Mum /mʌm/ · C. Camera /kæmrə/ · D. Watch /wɒtʃ/"
+        },
+        {
+          "id": 166,
+          "question": "Which word has the underlined part pronounced like letter \"W\" in \"<u>W</u>ATER\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Map",
+            "B. Window",
+            "C. Bus",
+            "D. Yo-yo"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Window\n👉 <u>W</u>indow có âm đầu /w/ giống <u>w</u>ater; Map, Bus, Yo-yo không có âm này.\n🔤 A. Map /mæp/ · B. Window /wɪndəʊ/ · C. Bus /bʌs/ · D. Yo-yo /jəʊjəʊ/"
+        },
+        {
+          "id": 167,
+          "question": "Which word has the underlined part pronounced like letters \"SH\" in \"<u>SH</u>IRT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Shop",
+            "B. Vest",
+            "C. Net",
+            "D. Pizza"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Shop\n👉 <u>Sh</u>op có âm đầu /ʃ/ giống <u>sh</u>irt; Vest, Net, Pizza không có âm này.\n🔤 A. Shop /ʃɒp/ · B. Vest /vest/ · C. Net /net/ · D. Pizza /piːtsə/"
+        },
+        {
+          "id": 168,
+          "question": "Which word has the underlined part pronounced like letter \"S\" in \"<u>S</u>UN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pool",
+            "B. Sock",
+            "C. Pet",
+            "D. Vet"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Sock\n👉 <u>S</u>ock có âm đầu /s/ giống <u>s</u>un; Pool, Pet, Vet không có âm này.\n🔤 A. Pool /puːl/ · B. Sock /sɒk/ · C. Pet /pet/ · D. Vet /vet/"
+        },
+        {
+          "id": 169,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"<u>T</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Ox",
+            "B. Turtle",
+            "C. Box",
+            "D. Nine"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Turtle\n👉 <u>T</u>urtle có âm đầu /t/ giống <u>t</u>en; Ox, Box, Nine không có âm này.\n🔤 A. Ox /ɒks/ · B. Turtle /tɜːtəl/ · C. Box /bɒks/ · D. Nine /naɪn/"
+        },
+        {
+          "id": 170,
+          "question": "Which word has the underlined part pronounced like letter \"J\" in \"<u>J</u>AM\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Jar",
+            "B. Panda",
+            "C. Pencil",
+            "D. Ten"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Jar\n👉 <u>J</u>ar có âm đầu /dʒ/ giống <u>j</u>am; Panda, Pencil, Ten không có âm này.\n🔤 A. Jar /dʒɑː/ · B. Panda /pændə/ · C. Pencil /pensəl/ · D. Ten /ten/"
+        },
+        {
+          "id": 171,
+          "question": "Which word has the underlined part pronounced like letter \"Y\" in \"<u>Y</u>ELLOW\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Yak",
+            "B. Woman",
+            "C. Vet",
+            "D. Shoes"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Yak\n👉 <u>Y</u>ak có âm đầu /j/ giống <u>y</u>ellow; Woman, Vet, Shoes không có âm này.\n🔤 A. Yak /jæk/ · B. Woman /wʊmən/ · C. Vet /vet/ · D. Shoes /ʃuːz/"
+        },
+        {
+          "id": 172,
+          "question": "Which word has the underlined part pronounced like letter \"P\" in \"<u>P</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pencil",
+            "B. Cake",
+            "C. Net",
+            "D. Question"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Pencil\n👉 <u>P</u>encil có âm đầu /p/ giống <u>p</u>en; Cake, Net, Question không có âm này.\n🔤 A. Pencil /pensəl/ · B. Cake /keɪk/ · C. Net /net/ · D. Question /kwestʃən/"
+        },
+        {
+          "id": 173,
+          "question": "Which word has the underlined part pronounced like letters \"CH\" in \"<u>CH</u>AIR\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pizza",
+            "B. Turtle",
+            "C. Yogurt",
+            "D. Chicken"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Chicken\n👉 <u>Ch</u>icken có âm đầu /tʃ/ giống <u>ch</u>air; Pizza, Turtle, Yogurt không có âm này.\n🔤 A. Pizza /piːtsə/ · B. Turtle /tɜːtəl/ · C. Yogurt /jɒgɜːt/ · D. Chicken /tʃɪkɪn/"
+        },
+        {
+          "id": 174,
+          "question": "Which word has the underlined part pronounced like letter \"X\" in \"BO<u>X</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Two",
+            "B. Ox",
+            "C. Camera",
+            "D. Question"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Ox\n👉 O<u>x</u> có âm cuối /ks/ giống bo<u>x</u>; Two, Camera, Question không có âm này.\n🔤 A. Two /tuː/ · B. Ox /ɒks/ · C. Camera /kæmrə/ · D. Question /kwestʃən/"
+        },
+        {
+          "id": 175,
+          "question": "Which word has the underlined part pronounced like letter \"Y\" in \"<u>Y</u>ELLOW\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Teapot",
+            "B. Fox",
+            "C. Yak",
+            "D. Tent"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Yak\n👉 <u>Y</u>ak có âm đầu /j/ giống <u>y</u>ellow; Teapot, Fox, Tent không có âm này.\n🔤 A. Teapot /tiːpɒt/ · B. Fox /fɒks/ · C. Yak /jæk/ · D. Tent /tent/"
+        },
+        {
+          "id": 176,
+          "question": "Which word has the underlined part pronounced like letters \"CH\" in \"<u>CH</u>AIR\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Lion",
+            "B. Tree",
+            "C. Jacket",
+            "D. Chicken"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Chicken\n👉 <u>Ch</u>icken có âm đầu /tʃ/ giống <u>ch</u>air; Lion, Tree, Jacket không có âm này.\n🔤 A. Lion /laɪən/ · B. Tree /triː/ · C. Jacket /dʒækɪt/ · D. Chicken /tʃɪkɪn/"
+        },
+        {
+          "id": 177,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"CA<u>T</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Popcorn",
+            "B. Bat",
+            "C. Volleyball",
+            "D. Wall"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Bat\n👉 Ba<u>t</u> có âm cuối /t/ giống ca<u>t</u>; Popcorn, Volleyball, Wall không có âm này.\n🔤 A. Popcorn /pɒpkɔːn/ · B. Bat /bæt/ · C. Volleyball /vɒlɪbɔːl/ · D. Wall /wɔːl/"
+        },
+        {
+          "id": 178,
+          "question": "Which word has the underlined part pronounced like letter \"J\" in \"<u>J</u>AM\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Jelly",
+            "B. Room",
+            "C. Tree",
+            "D. Dress"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Jelly\n👉 <u>J</u>elly có âm đầu /dʒ/ giống <u>j</u>am; Room, Tree, Dress không có âm này.\n🔤 A. Jelly /dʒelɪ/ · B. Room /ruːm/ · C. Tree /triː/ · D. Dress /dres/"
+        },
+        {
+          "id": 179,
+          "question": "Which word has the underlined part pronounced like letter \"N\" in \"<u>N</u>ET\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pool",
+            "B. Bus",
+            "C. Nine",
+            "D. Yak"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Nine\n👉 <u>N</u>ine có âm đầu /n/ giống <u>n</u>et; Pool, Bus, Yak không có âm này.\n🔤 A. Pool /puːl/ · B. Bus /bʌs/ · C. Nine /naɪn/ · D. Yak /jæk/"
+        },
+        {
+          "id": 180,
+          "question": "Which word has the underlined part pronounced like letter \"N\" in \"<u>N</u>ET\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Juice",
+            "B. Ox",
+            "C. Nurse",
+            "D. Wave"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Nurse\n👉 <u>N</u>urse có âm đầu /n/ giống <u>n</u>et; Juice, Ox, Wave không có âm này.\n🔤 A. Juice /dʒuːs/ · B. Ox /ɒks/ · C. Nurse /nɜːs/ · D. Wave /weɪv/"
+        },
+        {
+          "id": 181,
+          "question": "Which word has the underlined part pronounced like letter \"M\" in \"<u>M</u>AP\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pasta",
+            "B. Van",
+            "C. Monkey",
+            "D. Seven"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Monkey\n👉 <u>M</u>onkey có âm đầu /m/ giống <u>m</u>ap; Pasta, Van, Seven không có âm này.\n🔤 A. Pasta /pæstə/ · B. Van /væn/ · C. Monkey /mʌŋki/ · D. Seven /sevən/"
+        },
+        {
+          "id": 182,
+          "question": "Which word has the underlined part pronounced like letter \"J\" in \"<u>J</u>AM\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Jelly",
+            "B. Boat",
+            "C. Yummy",
+            "D. Bus"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Jelly\n👉 <u>J</u>elly có âm đầu /dʒ/ giống <u>j</u>am; Boat, Yummy, Bus không có âm này.\n🔤 A. Jelly /dʒelɪ/ · B. Boat /bəʊt/ · C. Yummy /jʌmi/ · D. Bus /bʌs/"
+        },
+        {
+          "id": 183,
+          "question": "Which word has the underlined part pronounced like letter \"C\" in \"<u>C</u>AT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Yellow",
+            "B. Jam",
+            "C. Kite",
+            "D. Name"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Kite\n👉 <u>K</u>ite có âm đầu /k/ giống <u>c</u>at; Yellow, Jam, Name không có âm này.\n🔤 A. Yellow /jeləʊ/ · B. Jam /dʒæm/ · C. Kite /kaɪt/ · D. Name /neɪm/"
+        },
+        {
+          "id": 184,
+          "question": "Which word has the underlined part pronounced like letter \"T\" in \"<u>T</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pig",
+            "B. Camera",
+            "C. Van",
+            "D. Toy"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Toy\n👉 <u>T</u>oy có âm đầu /t/ giống <u>t</u>en; Pig, Camera, Van không có âm này.\n🔤 A. Pig /pɪg/ · B. Camera /kæmrə/ · C. Van /væn/ · D. Toy /tɔɪ/"
+        },
+        {
+          "id": 185,
+          "question": "Which word has the underlined part pronounced like letter \"N\" in \"<u>N</u>ET\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Road",
+            "B. Nurse",
+            "C. Map",
+            "D. Tail"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Nurse\n👉 <u>N</u>urse có âm đầu /n/ giống <u>n</u>et; Road, Map, Tail không có âm này.\n🔤 A. Road /rəʊd/ · B. Nurse /nɜːs/ · C. Map /mæp/ · D. Tail /teɪl/"
+        },
+        {
+          "id": 186,
+          "question": "Which word has the underlined part pronounced like letter \"S\" in \"<u>S</u>UN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Seven",
+            "B. Pan",
+            "C. Queen",
+            "D. Village"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Seven\n👉 <u>S</u>even có âm đầu /s/ giống <u>s</u>un; Pan, Queen, Village không có âm này.\n🔤 A. Seven /sevən/ · B. Pan /pæn/ · C. Queen /kwiːn/ · D. Village /vɪlɪdʒ/"
+        },
+        {
+          "id": 187,
+          "question": "Which word has the underlined part pronounced like letters \"QU\" in \"<u>QU</u>EEN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Parrot",
+            "B. Quiz",
+            "C. Chair",
+            "D. Walk"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Quiz\n👉 <u>Qu</u>iz có âm đầu /kw/ giống <u>qu</u>een; Parrot, Chair, Walk không có âm này.\n🔤 A. Parrot /pærət/ · B. Quiz /kwɪz/ · C. Chair /tʃeə/ · D. Walk /wɔːk/"
+        },
+        {
+          "id": 188,
+          "question": "Which word has the underlined part pronounced like letters \"CH\" in \"<u>CH</u>AIR\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Chicken",
+            "B. Eyes",
+            "C. Purple",
+            "D. Up"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Chicken\n👉 <u>Ch</u>icken có âm đầu /tʃ/ giống <u>ch</u>air; Eyes, Purple, Up không có âm này.\n🔤 A. Chicken /tʃɪkɪn/ · B. Eyes /aɪz/ · C. Purple /pɜːpəl/ · D. Up /ʌp/"
+        },
+        {
+          "id": 189,
+          "question": "Which word has the underlined part pronounced like letters \"QU\" in \"<u>QU</u>EEN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Zebu",
+            "B. Pet",
+            "C. Map",
+            "D. Question"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Question\n👉 <u>Qu</u>estion có âm đầu /kw/ giống <u>qu</u>een; Zebu, Pet, Map không có âm này.\n🔤 A. Zebu /zebuː/ · B. Pet /pet/ · C. Map /mæp/ · D. Question /kwestʃən/"
+        },
+        {
+          "id": 190,
+          "question": "Which word has the underlined part pronounced like letter \"X\" in \"BO<u>X</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Six",
+            "B. Bat",
+            "C. Tea",
+            "D. Teapot"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Six\n👉 Si<u>x</u> có âm cuối /ks/ giống bo<u>x</u>; Bat, Tea, Teapot không có âm này.\n🔤 A. Six /sɪks/ · B. Bat /bæt/ · C. Tea /tiː/ · D. Teapot /tiːpɒt/"
+        },
+        {
+          "id": 191,
+          "question": "Which word has the underlined part pronounced like letter \"J\" in \"<u>J</u>AM\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Six",
+            "B. Fox",
+            "C. Sock",
+            "D. Jelly"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Jelly\n👉 <u>J</u>elly có âm đầu /dʒ/ giống <u>j</u>am; Six, Fox, Sock không có âm này.\n🔤 A. Six /sɪks/ · B. Fox /fɒks/ · C. Sock /sɒk/ · D. Jelly /dʒelɪ/"
+        },
+        {
+          "id": 192,
+          "question": "Which word has the underlined part pronounced like letter \"C\" in \"<u>C</u>AT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Room",
+            "B. Pasta",
+            "C. Name",
+            "D. King"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. King\n👉 <u>K</u>ing có âm đầu /k/ giống <u>c</u>at; Room, Pasta, Name không có âm này.\n🔤 A. Room /ruːm/ · B. Pasta /pæstə/ · C. Name /neɪm/ · D. King /kɪŋ/"
+        },
+        {
+          "id": 193,
+          "question": "Which word has the underlined part pronounced like letter \"N\" in \"PE<u>N</u>\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Van",
+            "B. Mom",
+            "C. Bat",
+            "D. Shorts"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Van\n👉 Va<u>n</u> có âm cuối /n/ giống pe<u>n</u>; Mom, Bat, Shorts không có âm này.\n🔤 A. Van /væn/ · B. Mom /mɒm/ · C. Bat /bæt/ · D. Shorts /ʃɔːts/"
+        },
+        {
+          "id": 194,
+          "question": "Which word has the underlined part pronounced like letter \"M\" in \"<u>M</u>AP\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Mountain",
+            "B. Table",
+            "C. Shoes",
+            "D. Pen"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Mountain\n👉 <u>M</u>ountain có âm đầu /m/ giống <u>m</u>ap; Table, Shoes, Pen không có âm này.\n🔤 A. Mountain /maʊntɪn/ · B. Table /teɪbəl/ · C. Shoes /ʃuːz/ · D. Pen /pen/"
+        },
+        {
+          "id": 195,
+          "question": "Which word has the underlined part pronounced like letter \"U\" in \"<u>U</u>P\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Cake",
+            "B. Milk",
+            "C. Umbrella",
+            "D. Panda"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Umbrella\n👉 <u>U</u>mbrella có âm đầu /ʌ/ giống <u>u</u>p; Cake, Milk, Panda không có âm này.\n🔤 A. Cake /keɪk/ · B. Milk /mɪlk/ · C. Umbrella /ʌmbrelə/ · D. Panda /pændə/"
+        },
+        {
+          "id": 196,
+          "question": "Which word has the underlined part pronounced like letter \"P\" in \"<u>P</u>EN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Meat",
+            "B. Milk",
+            "C. Popcorn",
+            "D. Tail"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Popcorn\n👉 <u>P</u>opcorn có âm đầu /p/ giống <u>p</u>en; Meat, Milk, Tail không có âm này.\n🔤 A. Meat /miːt/ · B. Milk /mɪlk/ · C. Popcorn /pɒpkɔːn/ · D. Tail /teɪl/"
+        },
+        {
+          "id": 197,
+          "question": "Which word has the underlined part pronounced like letter \"C\" in \"<u>C</u>AT\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Pan",
+            "B. Slide",
+            "C. Cow",
+            "D. Nose"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Cow\n👉 <u>C</u>ow có âm đầu /k/ giống <u>c</u>at; Pan, Slide, Nose không có âm này.\n🔤 A. Pan /pæn/ · B. Slide /slaɪd/ · C. Cow /kaʊ/ · D. Nose /nəʊz/"
+        },
+        {
+          "id": 198,
+          "question": "Which word has the underlined part pronounced like letter \"O\" in \"<u>O</u>X\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Orange",
+            "B. Eyes",
+            "C. Hat",
+            "D. Queen"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Orange\n👉 <u>O</u>range có âm đầu /ɒ/ giống <u>o</u>x; Eyes, Hat, Queen không có âm này.\n🔤 A. Orange /ɒrɪndʒ/ · B. Eyes /aɪz/ · C. Hat /hæt/ · D. Queen /kwiːn/"
+        },
+        {
+          "id": 199,
+          "question": "Which word has the underlined part pronounced like letter \"U\" in \"<u>U</u>P\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Eyes",
+            "B. Vet",
+            "C. Uncle",
+            "D. Pet"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Uncle\n👉 <u>U</u>ncle có âm đầu /ʌ/ giống <u>u</u>p; Eyes, Vet, Pet không có âm này.\n🔤 A. Eyes /aɪz/ · B. Vet /vet/ · C. Uncle /ʌŋkəl/ · D. Pet /pet/"
+        },
+        {
+          "id": 200,
+          "question": "Which word has the underlined part pronounced like letter \"V\" in \"<u>V</u>AN\"?",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Slide",
+            "B. Cookie",
+            "C. Brother",
+            "D. Volleyball"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Volleyball\n👉 <u>V</u>olleyball có âm đầu /v/ giống <u>v</u>an; Slide, Cookie, Brother không có âm này.\n🔤 A. Slide /slaɪd/ · B. Cookie /kʊki/ · C. Brother /brʌðə/ · D. Volleyball /vɒlɪbɔːl/"
+        }
+      ]
+    }
+  ]
+}
