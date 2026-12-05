@@ -12,13 +12,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>all",
-            "B. <u>w</u>ater",
-            "C. <u>t</u>ree",
-            "D. <u>w</u>indow"
+            "A. wall",
+            "B. water",
+            "C. tree",
+            "D. window"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>t</u>ree\n👉 tree có âm đầu /t/; <u>w</u>all, <u>w</u>ater, <u>w</u>indow có âm đầu /w/.\n🔤 A. wall /wɔːl/ · B. water /wɔːtə/ · C. tree /triː/ · D. window /wɪndəʊ/"
+          "hint": "✅ C. tree\n👉 tree có âm đầu /t/; wall, water, window có âm đầu /w/.\n🔤 A. wall /wɔːl/ · B. water /wɔːtə/ · C. tree /triː/ · D. window /wɪndəʊ/"
         },
         {
           "id": 2,
@@ -26,13 +26,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>c</u>ake",
-            "B. <u>c</u>oat",
-            "C. <u>c</u>ar",
-            "D. <u>m</u>ountain"
+            "A. cake",
+            "B. coat",
+            "C. car",
+            "D. mountain"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>m</u>ountain\n👉 mountain có âm đầu /m/; <u>c</u>ake, <u>c</u>oat, <u>c</u>ar có âm đầu /k/.\n🔤 A. cake /keɪk/ · B. coat /kəʊt/ · C. car /kɑː/ · D. mountain /maʊntɪn/"
+          "hint": "✅ D. mountain\n👉 mountain có âm đầu /m/; cake, coat, car có âm đầu /k/.\n🔤 A. cake /keɪk/ · B. coat /kəʊt/ · C. car /kɑː/ · D. mountain /maʊntɪn/"
         },
         {
           "id": 3,
@@ -40,13 +40,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>v</u>est",
-            "B. <u>s</u>ail",
-            "C. <u>v</u>ase",
-            "D. <u>v</u>et"
+            "A. vest",
+            "B. sail",
+            "C. vase",
+            "D. vet"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>s</u>ail\n👉 sail có âm đầu /s/; <u>v</u>est, <u>v</u>ase, <u>v</u>et có âm đầu /v/.\n🔤 A. vest /vest/ · B. sail /seɪl/ · C. vase /vɑːz/ · D. vet /vet/"
+          "hint": "✅ B. sail\n👉 sail có âm đầu /s/; vest, vase, vet có âm đầu /v/.\n🔤 A. vest /vest/ · B. sail /seɪl/ · C. vase /vɑːz/ · D. vet /vet/"
         },
         {
           "id": 4,
@@ -54,13 +54,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>m</u>eat",
-            "B. <u>v</u>an",
-            "C. <u>m</u>at",
-            "D. <u>m</u>other"
+            "A. meat",
+            "B. van",
+            "C. mat",
+            "D. mother"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>v</u>an\n👉 van có âm đầu /v/; <u>m</u>eat, <u>m</u>at, <u>m</u>other có âm đầu /m/.\n🔤 A. meat /miːt/ · B. van /væn/ · C. mat /mæt/ · D. mother /mʌðə/"
+          "hint": "✅ B. van\n👉 van có âm đầu /v/; meat, mat, mother có âm đầu /m/.\n🔤 A. meat /miːt/ · B. van /væn/ · C. mat /mæt/ · D. mother /mʌðə/"
         },
         {
           "id": 5,
@@ -68,13 +68,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>v</u>olleyball",
-            "B. <u>v</u>ase",
-            "C. <u>v</u>et",
-            "D. <u>t</u>en"
+            "A. volleyball",
+            "B. vase",
+            "C. vet",
+            "D. ten"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>t</u>en\n👉 ten có âm đầu /t/; <u>v</u>olleyball, <u>v</u>ase, <u>v</u>et có âm đầu /v/.\n🔤 A. volleyball /vɒlɪbɔːl/ · B. vase /vɑːz/ · C. vet /vet/ · D. ten /ten/"
+          "hint": "✅ D. ten\n👉 ten có âm đầu /t/; volleyball, vase, vet có âm đầu /v/.\n🔤 A. volleyball /vɒlɪbɔːl/ · B. vase /vɑːz/ · C. vet /vet/ · D. ten /ten/"
         },
         {
           "id": 6,
@@ -82,13 +82,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>j</u>ar",
-            "B. <u>j</u>am",
-            "C. <u>j</u>uice",
-            "D. <u>z</u>oo"
+            "A. jar",
+            "B. jam",
+            "C. juice",
+            "D. zoo"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>z</u>oo\n👉 zoo có âm đầu /z/; <u>j</u>ar, <u>j</u>am, <u>j</u>uice có âm đầu /dʒ/.\n🔤 A. jar /dʒɑː/ · B. jam /dʒæm/ · C. juice /dʒuːs/ · D. zoo /zuː/"
+          "hint": "✅ D. zoo\n👉 zoo có âm đầu /z/; jar, jam, juice có âm đầu /dʒ/.\n🔤 A. jar /dʒɑː/ · B. jam /dʒæm/ · C. juice /dʒuːs/ · D. zoo /zuː/"
         },
         {
           "id": 7,
@@ -96,13 +96,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>ater",
-            "B. <u>w</u>indow",
-            "C. <u>j</u>uice",
-            "D. <u>w</u>ave"
+            "A. water",
+            "B. window",
+            "C. juice",
+            "D. wave"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>j</u>uice\n👉 juice có âm đầu /dʒ/; <u>w</u>ater, <u>w</u>indow, <u>w</u>ave có âm đầu /w/.\n🔤 A. water /wɔːtə/ · B. window /wɪndəʊ/ · C. juice /dʒuːs/ · D. wave /weɪv/"
+          "hint": "✅ C. juice\n👉 juice có âm đầu /dʒ/; water, window, wave có âm đầu /w/.\n🔤 A. water /wɔːtə/ · B. window /wɪndəʊ/ · C. juice /dʒuːs/ · D. wave /weɪv/"
         },
         {
           "id": 8,
@@ -110,13 +110,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>r</u>oom",
-            "B. <u>r</u>uler",
-            "C. <u>r</u>ed",
-            "D. <u>c</u>ake"
+            "A. room",
+            "B. ruler",
+            "C. red",
+            "D. cake"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>c</u>ake\n👉 cake có âm đầu /k/; <u>r</u>oom, <u>r</u>uler, <u>r</u>ed có âm đầu /r/.\n🔤 A. room /ruːm/ · B. ruler /ruːlə/ · C. red /red/ · D. cake /keɪk/"
+          "hint": "✅ D. cake\n👉 cake có âm đầu /k/; room, ruler, red có âm đầu /r/.\n🔤 A. room /ruːm/ · B. ruler /ruːlə/ · C. red /red/ · D. cake /keɪk/"
         },
         {
           "id": 9,
@@ -124,13 +124,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>m</u>at",
-            "B. <u>m</u>otorbike",
-            "C. <u>z</u>ebu",
-            "D. <u>m</u>um"
+            "A. mat",
+            "B. motorbike",
+            "C. zebu",
+            "D. mum"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>z</u>ebu\n👉 zebu có âm đầu /z/; <u>m</u>at, <u>m</u>otorbike, <u>m</u>um có âm đầu /m/.\n🔤 A. mat /mæt/ · B. motorbike /məʊtəbaɪk/ · C. zebu /zebuː/ · D. mum /mʌm/"
+          "hint": "✅ C. zebu\n👉 zebu có âm đầu /z/; mat, motorbike, mum có âm đầu /m/.\n🔤 A. mat /mæt/ · B. motorbike /məʊtəbaɪk/ · C. zebu /zebuː/ · D. mum /mʌm/"
         },
         {
           "id": 10,
@@ -138,13 +138,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>o-yo",
-            "B. <u>qu</u>een",
-            "C. <u>qu</u>iz",
-            "D. <u>qu</u>estion"
+            "A. yo-yo",
+            "B. queen",
+            "C. quiz",
+            "D. question"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>y</u>o-yo\n👉 yo-yo có âm đầu /j/; <u>qu</u>een, <u>qu</u>iz, <u>qu</u>estion có âm đầu /kw/.\n🔤 A. yo-yo /jəʊjəʊ/ · B. queen /kwiːn/ · C. quiz /kwɪz/ · D. question /kwestʃən/"
+          "hint": "✅ A. yo-yo\n👉 yo-yo có âm đầu /j/; queen, quiz, question có âm đầu /kw/.\n🔤 A. yo-yo /jəʊjəʊ/ · B. queen /kwiːn/ · C. quiz /kwɪz/ · D. question /kwestʃən/"
         },
         {
           "id": 11,
@@ -152,13 +152,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>s</u>ad",
-            "B. <u>s</u>and",
-            "C. <u>r</u>obot",
-            "D. <u>s</u>ea"
+            "A. sad",
+            "B. sand",
+            "C. robot",
+            "D. sea"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>r</u>obot\n👉 robot có âm đầu /r/; <u>s</u>ad, <u>s</u>and, <u>s</u>ea có âm đầu /s/.\n🔤 A. sad /sæd/ · B. sand /sænd/ · C. robot /rəʊbɒt/ · D. sea /siː/"
+          "hint": "✅ C. robot\n👉 robot có âm đầu /r/; sad, sand, sea có âm đầu /s/.\n🔤 A. sad /sæd/ · B. sand /sænd/ · C. robot /rəʊbɒt/ · D. sea /siː/"
         },
         {
           "id": 12,
@@ -166,13 +166,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>ummy",
-            "B. <u>w</u>indow",
-            "C. <u>y</u>am",
-            "D. <u>y</u>o-yo"
+            "A. yummy",
+            "B. window",
+            "C. yam",
+            "D. yo-yo"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>w</u>indow\n👉 window có âm đầu /w/; <u>y</u>ummy, <u>y</u>am, <u>y</u>o-yo có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. window /wɪndəʊ/ · C. yam /jæm/ · D. yo-yo /jəʊjəʊ/"
+          "hint": "✅ B. window\n👉 window có âm đầu /w/; yummy, yam, yo-yo có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. window /wɪndəʊ/ · C. yam /jæm/ · D. yo-yo /jəʊjəʊ/"
         },
         {
           "id": 13,
@@ -180,13 +180,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>u</u>nder",
-            "B. <u>u</u>ncle",
-            "C. <u>u</u>p",
-            "D. <u>c</u>omputer"
+            "A. under",
+            "B. uncle",
+            "C. up",
+            "D. computer"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>c</u>omputer\n👉 computer có âm đầu /k/; <u>u</u>nder, <u>u</u>ncle, <u>u</u>p có âm đầu /ʌ/.\n🔤 A. under /ʌndə/ · B. uncle /ʌŋkəl/ · C. up /ʌp/ · D. computer /kəmpjuːtə/"
+          "hint": "✅ D. computer\n👉 computer có âm đầu /k/; under, uncle, up có âm đầu /ʌ/.\n🔤 A. under /ʌndə/ · B. uncle /ʌŋkəl/ · C. up /ʌp/ · D. computer /kəmpjuːtə/"
         },
         {
           "id": 14,
@@ -194,13 +194,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>j</u>elly",
-            "B. <u>y</u>ogurt",
-            "C. <u>y</u>o-yo",
-            "D. <u>y</u>ard"
+            "A. jelly",
+            "B. yogurt",
+            "C. yo-yo",
+            "D. yard"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>j</u>elly\n👉 jelly có âm đầu /dʒ/; <u>y</u>ogurt, <u>y</u>o-yo, <u>y</u>ard có âm đầu /j/.\n🔤 A. jelly /dʒelɪ/ · B. yogurt /jɒgɜːt/ · C. yo-yo /jəʊjəʊ/ · D. yard /jɑːd/"
+          "hint": "✅ A. jelly\n👉 jelly có âm đầu /dʒ/; yogurt, yo-yo, yard có âm đầu /j/.\n🔤 A. jelly /dʒelɪ/ · B. yogurt /jɒgɜːt/ · C. yo-yo /jəʊjəʊ/ · D. yard /jɑːd/"
         },
         {
           "id": 15,
@@ -208,13 +208,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>sh</u>op",
-            "B. <u>u</u>p",
-            "C. <u>u</u>mbrella",
-            "D. <u>u</u>ncle"
+            "A. shop",
+            "B. up",
+            "C. umbrella",
+            "D. uncle"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>sh</u>op\n👉 shop có âm đầu /ʃ/; <u>u</u>p, <u>u</u>mbrella, <u>u</u>ncle có âm đầu /ʌ/.\n🔤 A. shop /ʃɒp/ · B. up /ʌp/ · C. umbrella /ʌmbrelə/ · D. uncle /ʌŋkəl/"
+          "hint": "✅ A. shop\n👉 shop có âm đầu /ʃ/; up, umbrella, uncle có âm đầu /ʌ/.\n🔤 A. shop /ʃɒp/ · B. up /ʌp/ · C. umbrella /ʌmbrelə/ · D. uncle /ʌŋkəl/"
         },
         {
           "id": 16,
@@ -222,13 +222,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>j</u>uice",
-            "B. <u>v</u>ase",
-            "C. <u>j</u>elly",
-            "D. <u>j</u>acket"
+            "A. juice",
+            "B. vase",
+            "C. jelly",
+            "D. jacket"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>v</u>ase\n👉 vase có âm đầu /v/; <u>j</u>uice, <u>j</u>elly, <u>j</u>acket có âm đầu /dʒ/.\n🔤 A. juice /dʒuːs/ · B. vase /vɑːz/ · C. jelly /dʒelɪ/ · D. jacket /dʒækɪt/"
+          "hint": "✅ B. vase\n👉 vase có âm đầu /v/; juice, jelly, jacket có âm đầu /dʒ/.\n🔤 A. juice /dʒuːs/ · B. vase /vɑːz/ · C. jelly /dʒelɪ/ · D. jacket /dʒækɪt/"
         },
         {
           "id": 17,
@@ -236,13 +236,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>all",
-            "B. <u>s</u>ock",
-            "C. <u>s</u>nake",
-            "D. <u>s</u>ail"
+            "A. wall",
+            "B. sock",
+            "C. snake",
+            "D. sail"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>w</u>all\n👉 wall có âm đầu /w/; <u>s</u>ock, <u>s</u>nake, <u>s</u>ail có âm đầu /s/.\n🔤 A. wall /wɔːl/ · B. sock /sɒk/ · C. snake /sneɪk/ · D. sail /seɪl/"
+          "hint": "✅ A. wall\n👉 wall có âm đầu /w/; sock, snake, sail có âm đầu /s/.\n🔤 A. wall /wɔːl/ · B. sock /sɒk/ · C. snake /sneɪk/ · D. sail /seɪl/"
         },
         {
           "id": 18,
@@ -250,13 +250,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>r</u>ed",
-            "B. <u>r</u>abbit",
-            "C. <u>r</u>oom",
-            "D. <u>ch</u>air"
+            "A. red",
+            "B. rabbit",
+            "C. room",
+            "D. chair"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>ch</u>air\n👉 chair có âm đầu /tʃ/; <u>r</u>ed, <u>r</u>abbit, <u>r</u>oom có âm đầu /r/.\n🔤 A. red /red/ · B. rabbit /ræbɪt/ · C. room /ruːm/ · D. chair /tʃeə/"
+          "hint": "✅ D. chair\n👉 chair có âm đầu /tʃ/; red, rabbit, room có âm đầu /r/.\n🔤 A. red /red/ · B. rabbit /ræbɪt/ · C. room /ruːm/ · D. chair /tʃeə/"
         },
         {
           "id": 19,
@@ -264,13 +264,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>p</u>urple",
-            "B. <u>p</u>arrot",
-            "C. <u>p</u>et",
-            "D. <u>o</u>ctopus"
+            "A. purple",
+            "B. parrot",
+            "C. pet",
+            "D. octopus"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>o</u>ctopus\n👉 octopus có âm đầu /ɒ/; <u>p</u>urple, <u>p</u>arrot, <u>p</u>et có âm đầu /p/.\n🔤 A. purple /pɜːpəl/ · B. parrot /pærət/ · C. pet /pet/ · D. octopus /ɒktəpəs/"
+          "hint": "✅ D. octopus\n👉 octopus có âm đầu /ɒ/; purple, parrot, pet có âm đầu /p/.\n🔤 A. purple /pɜːpəl/ · B. parrot /pærət/ · C. pet /pet/ · D. octopus /ɒktəpəs/"
         },
         {
           "id": 20,
@@ -278,13 +278,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>c</u>rayon",
-            "B. <u>k</u>ing",
-            "C. <u>c</u>at",
-            "D. <u>w</u>oman"
+            "A. crayon",
+            "B. king",
+            "C. cat",
+            "D. woman"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>w</u>oman\n👉 woman có âm đầu /w/; <u>c</u>rayon, <u>k</u>ing, <u>c</u>at có âm đầu /k/.\n🔤 A. crayon /kreɪɒn/ · B. king /kɪŋ/ · C. cat /kæt/ · D. woman /wʊmən/"
+          "hint": "✅ D. woman\n👉 woman có âm đầu /w/; crayon, king, cat có âm đầu /k/.\n🔤 A. crayon /kreɪɒn/ · B. king /kɪŋ/ · C. cat /kæt/ · D. woman /wʊmən/"
         },
         {
           "id": 21,
@@ -292,13 +292,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>atch",
-            "B. <u>w</u>alk",
-            "C. <u>sh</u>irt",
-            "D. <u>w</u>indow"
+            "A. watch",
+            "B. walk",
+            "C. shirt",
+            "D. window"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>sh</u>irt\n👉 shirt có âm đầu /ʃ/; <u>w</u>atch, <u>w</u>alk, <u>w</u>indow có âm đầu /w/.\n🔤 A. watch /wɒtʃ/ · B. walk /wɔːk/ · C. shirt /ʃɜːt/ · D. window /wɪndəʊ/"
+          "hint": "✅ C. shirt\n👉 shirt có âm đầu /ʃ/; watch, walk, window có âm đầu /w/.\n🔤 A. watch /wɒtʃ/ · B. walk /wɔːk/ · C. shirt /ʃɜːt/ · D. window /wɪndəʊ/"
         },
         {
           "id": 22,
@@ -306,13 +306,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>n</u>oodles",
-            "B. <u>sh</u>irt",
-            "C. <u>sh</u>oes",
-            "D. <u>sh</u>orts"
+            "A. noodles",
+            "B. shirt",
+            "C. shoes",
+            "D. shorts"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>n</u>oodles\n👉 noodles có âm đầu /n/; <u>sh</u>irt, <u>sh</u>oes, <u>sh</u>orts có âm đầu /ʃ/.\n🔤 A. noodles /nuːdəlz/ · B. shirt /ʃɜːt/ · C. shoes /ʃuːz/ · D. shorts /ʃɔːts/"
+          "hint": "✅ A. noodles\n👉 noodles có âm đầu /n/; shirt, shoes, shorts có âm đầu /ʃ/.\n🔤 A. noodles /nuːdəlz/ · B. shirt /ʃɜːt/ · C. shoes /ʃuːz/ · D. shorts /ʃɔːts/"
         },
         {
           "id": 23,
@@ -320,13 +320,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>t</u>en",
-            "B. <u>t</u>ruck",
-            "C. <u>sh</u>op",
-            "D. <u>t</u>eapot"
+            "A. ten",
+            "B. truck",
+            "C. shop",
+            "D. teapot"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>sh</u>op\n👉 shop có âm đầu /ʃ/; <u>t</u>en, <u>t</u>ruck, <u>t</u>eapot có âm đầu /t/.\n🔤 A. ten /ten/ · B. truck /trʌk/ · C. shop /ʃɒp/ · D. teapot /tiːpɒt/"
+          "hint": "✅ C. shop\n👉 shop có âm đầu /ʃ/; ten, truck, teapot có âm đầu /t/.\n🔤 A. ten /ten/ · B. truck /trʌk/ · C. shop /ʃɒp/ · D. teapot /tiːpɒt/"
         },
         {
           "id": 24,
@@ -334,13 +334,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>t</u>urtle",
-            "B. <u>t</u>ail",
-            "C. <u>y</u>ogurt",
-            "D. <u>t</u>eapot"
+            "A. turtle",
+            "B. tail",
+            "C. yogurt",
+            "D. teapot"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>y</u>ogurt\n👉 yogurt có âm đầu /j/; <u>t</u>urtle, <u>t</u>ail, <u>t</u>eapot có âm đầu /t/.\n🔤 A. turtle /tɜːtəl/ · B. tail /teɪl/ · C. yogurt /jɒgɜːt/ · D. teapot /tiːpɒt/"
+          "hint": "✅ C. yogurt\n👉 yogurt có âm đầu /j/; turtle, tail, teapot có âm đầu /t/.\n🔤 A. turtle /tɜːtəl/ · B. tail /teɪl/ · C. yogurt /jɒgɜːt/ · D. teapot /tiːpɒt/"
         },
         {
           "id": 25,
@@ -348,13 +348,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>p</u>ink",
-            "B. <u>v</u>iolin",
-            "C. <u>v</u>an",
-            "D. <u>v</u>illage"
+            "A. pink",
+            "B. violin",
+            "C. van",
+            "D. village"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>p</u>ink\n👉 pink có âm đầu /p/; <u>v</u>iolin, <u>v</u>an, <u>v</u>illage có âm đầu /v/.\n🔤 A. pink /pɪŋk/ · B. violin /vaɪəlɪn/ · C. van /væn/ · D. village /vɪlɪdʒ/"
+          "hint": "✅ A. pink\n👉 pink có âm đầu /p/; violin, van, village có âm đầu /v/.\n🔤 A. pink /pɪŋk/ · B. violin /vaɪəlɪn/ · C. van /væn/ · D. village /vɪlɪdʒ/"
         },
         {
           "id": 26,
@@ -362,13 +362,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>alk",
-            "B. <u>z</u>ebra",
-            "C. <u>z</u>ebu",
-            "D. <u>z</u>oo"
+            "A. walk",
+            "B. zebra",
+            "C. zebu",
+            "D. zoo"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>w</u>alk\n👉 walk có âm đầu /w/; <u>z</u>ebra, <u>z</u>ebu, <u>z</u>oo có âm đầu /z/.\n🔤 A. walk /wɔːk/ · B. zebra /zebrə/ · C. zebu /zebuː/ · D. zoo /zuː/"
+          "hint": "✅ A. walk\n👉 walk có âm đầu /w/; zebra, zebu, zoo có âm đầu /z/.\n🔤 A. walk /wɔːk/ · B. zebra /zebrə/ · C. zebu /zebuː/ · D. zoo /zuː/"
         },
         {
           "id": 27,
@@ -376,13 +376,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>u</u>nder",
-            "B. <u>u</u>p",
-            "C. <u>u</u>mbrella",
-            "D. <u>j</u>acket"
+            "A. under",
+            "B. up",
+            "C. umbrella",
+            "D. jacket"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>j</u>acket\n👉 jacket có âm đầu /dʒ/; <u>u</u>nder, <u>u</u>p, <u>u</u>mbrella có âm đầu /ʌ/.\n🔤 A. under /ʌndə/ · B. up /ʌp/ · C. umbrella /ʌmbrelə/ · D. jacket /dʒækɪt/"
+          "hint": "✅ D. jacket\n👉 jacket có âm đầu /dʒ/; under, up, umbrella có âm đầu /ʌ/.\n🔤 A. under /ʌndə/ · B. up /ʌp/ · C. umbrella /ʌmbrelə/ · D. jacket /dʒækɪt/"
         },
         {
           "id": 28,
@@ -390,13 +390,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>qu</u>iz",
-            "B. <u>sh</u>op",
-            "C. <u>qu</u>iet",
-            "D. <u>qu</u>estion"
+            "A. quiz",
+            "B. shop",
+            "C. quiet",
+            "D. question"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>sh</u>op\n👉 shop có âm đầu /ʃ/; <u>qu</u>iz, <u>qu</u>iet, <u>qu</u>estion có âm đầu /kw/.\n🔤 A. quiz /kwɪz/ · B. shop /ʃɒp/ · C. quiet /kwaɪət/ · D. question /kwestʃən/"
+          "hint": "✅ B. shop\n👉 shop có âm đầu /ʃ/; quiz, quiet, question có âm đầu /kw/.\n🔤 A. quiz /kwɪz/ · B. shop /ʃɒp/ · C. quiet /kwaɪət/ · D. question /kwestʃən/"
         },
         {
           "id": 29,
@@ -404,13 +404,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>n</u>urse",
-            "B. <u>n</u>et",
-            "C. <u>n</u>ine",
-            "D. <u>w</u>indow"
+            "A. nurse",
+            "B. net",
+            "C. nine",
+            "D. window"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>w</u>indow\n👉 window có âm đầu /w/; <u>n</u>urse, <u>n</u>et, <u>n</u>ine có âm đầu /n/.\n🔤 A. nurse /nɜːs/ · B. net /net/ · C. nine /naɪn/ · D. window /wɪndəʊ/"
+          "hint": "✅ D. window\n👉 window có âm đầu /w/; nurse, net, nine có âm đầu /n/.\n🔤 A. nurse /nɜːs/ · B. net /net/ · C. nine /naɪn/ · D. window /wɪndəʊ/"
         },
         {
           "id": 30,
@@ -418,13 +418,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>ch</u>icken",
-            "B. <u>m</u>other",
-            "C. <u>ch</u>air",
-            "D. <u>ch</u>in"
+            "A. chicken",
+            "B. mother",
+            "C. chair",
+            "D. chin"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>m</u>other\n👉 mother có âm đầu /m/; <u>ch</u>icken, <u>ch</u>air, <u>ch</u>in có âm đầu /tʃ/.\n🔤 A. chicken /tʃɪkɪn/ · B. mother /mʌðə/ · C. chair /tʃeə/ · D. chin /tʃɪn/"
+          "hint": "✅ B. mother\n👉 mother có âm đầu /m/; chicken, chair, chin có âm đầu /tʃ/.\n🔤 A. chicken /tʃɪkɪn/ · B. mother /mʌðə/ · C. chair /tʃeə/ · D. chin /tʃɪn/"
         },
         {
           "id": 31,
@@ -432,13 +432,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>r</u>iver",
-            "B. <u>k</u>ite",
-            "C. <u>r</u>oad",
-            "D. <u>r</u>ainbow"
+            "A. river",
+            "B. kite",
+            "C. road",
+            "D. rainbow"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>k</u>ite\n👉 kite có âm đầu /k/; <u>r</u>iver, <u>r</u>oad, <u>r</u>ainbow có âm đầu /r/.\n🔤 A. river /rɪvə/ · B. kite /kaɪt/ · C. road /rəʊd/ · D. rainbow /reɪnbəʊ/"
+          "hint": "✅ B. kite\n👉 kite có âm đầu /k/; river, road, rainbow có âm đầu /r/.\n🔤 A. river /rɪvə/ · B. kite /kaɪt/ · C. road /rəʊd/ · D. rainbow /reɪnbəʊ/"
         },
         {
           "id": 32,
@@ -446,13 +446,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>ch</u>air",
-            "B. <u>ch</u>icken",
-            "C. <u>ch</u>in",
-            "D. <u>z</u>oo"
+            "A. chair",
+            "B. chicken",
+            "C. chin",
+            "D. zoo"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>z</u>oo\n👉 zoo có âm đầu /z/; <u>ch</u>air, <u>ch</u>icken, <u>ch</u>in có âm đầu /tʃ/.\n🔤 A. chair /tʃeə/ · B. chicken /tʃɪkɪn/ · C. chin /tʃɪn/ · D. zoo /zuː/"
+          "hint": "✅ D. zoo\n👉 zoo có âm đầu /z/; chair, chicken, chin có âm đầu /tʃ/.\n🔤 A. chair /tʃeə/ · B. chicken /tʃɪkɪn/ · C. chin /tʃɪn/ · D. zoo /zuː/"
         },
         {
           "id": 33,
@@ -460,13 +460,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>ch</u>air",
-            "B. <u>qu</u>een",
-            "C. <u>ch</u>icken",
-            "D. <u>ch</u>in"
+            "A. chair",
+            "B. queen",
+            "C. chicken",
+            "D. chin"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>qu</u>een\n👉 queen có âm đầu /kw/; <u>ch</u>air, <u>ch</u>icken, <u>ch</u>in có âm đầu /tʃ/.\n🔤 A. chair /tʃeə/ · B. queen /kwiːn/ · C. chicken /tʃɪkɪn/ · D. chin /tʃɪn/"
+          "hint": "✅ B. queen\n👉 queen có âm đầu /kw/; chair, chicken, chin có âm đầu /tʃ/.\n🔤 A. chair /tʃeə/ · B. queen /kwiːn/ · C. chicken /tʃɪkɪn/ · D. chin /tʃɪn/"
         },
         {
           "id": 34,
@@ -474,13 +474,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>ard",
-            "B. <u>o</u>x",
-            "C. <u>o</u>ctopus",
-            "D. <u>o</u>range"
+            "A. yard",
+            "B. ox",
+            "C. octopus",
+            "D. orange"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>y</u>ard\n👉 yard có âm đầu /j/; <u>o</u>x, <u>o</u>ctopus, <u>o</u>range có âm đầu /ɒ/.\n🔤 A. yard /jɑːd/ · B. ox /ɒks/ · C. octopus /ɒktəpəs/ · D. orange /ɒrɪndʒ/"
+          "hint": "✅ A. yard\n👉 yard có âm đầu /j/; ox, octopus, orange có âm đầu /ɒ/.\n🔤 A. yard /jɑːd/ · B. ox /ɒks/ · C. octopus /ɒktəpəs/ · D. orange /ɒrɪndʒ/"
         },
         {
           "id": 35,
@@ -488,13 +488,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>ater",
-            "B. <u>z</u>ebra",
-            "C. <u>z</u>oo",
-            "D. <u>z</u>ebu"
+            "A. water",
+            "B. zebra",
+            "C. zoo",
+            "D. zebu"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>w</u>ater\n👉 water có âm đầu /w/; <u>z</u>ebra, <u>z</u>oo, <u>z</u>ebu có âm đầu /z/.\n🔤 A. water /wɔːtə/ · B. zebra /zebrə/ · C. zoo /zuː/ · D. zebu /zebuː/"
+          "hint": "✅ A. water\n👉 water có âm đầu /w/; zebra, zoo, zebu có âm đầu /z/.\n🔤 A. water /wɔːtə/ · B. zebra /zebrə/ · C. zoo /zuː/ · D. zebu /zebuː/"
         },
         {
           "id": 36,
@@ -502,13 +502,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>am",
-            "B. <u>y</u>ellow",
-            "C. <u>n</u>oodles",
-            "D. <u>y</u>o-yo"
+            "A. yam",
+            "B. yellow",
+            "C. noodles",
+            "D. yo-yo"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>n</u>oodles\n👉 noodles có âm đầu /n/; <u>y</u>am, <u>y</u>ellow, <u>y</u>o-yo có âm đầu /j/.\n🔤 A. yam /jæm/ · B. yellow /jeləʊ/ · C. noodles /nuːdəlz/ · D. yo-yo /jəʊjəʊ/"
+          "hint": "✅ C. noodles\n👉 noodles có âm đầu /n/; yam, yellow, yo-yo có âm đầu /j/.\n🔤 A. yam /jæm/ · B. yellow /jeləʊ/ · C. noodles /nuːdəlz/ · D. yo-yo /jəʊjəʊ/"
         },
         {
           "id": 37,
@@ -516,13 +516,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>c</u>ow",
-            "B. <u>j</u>ar",
-            "C. <u>c</u>ard",
-            "D. <u>c</u>ake"
+            "A. cow",
+            "B. jar",
+            "C. card",
+            "D. cake"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>j</u>ar\n👉 jar có âm đầu /dʒ/; <u>c</u>ow, <u>c</u>ard, <u>c</u>ake có âm đầu /k/.\n🔤 A. cow /kaʊ/ · B. jar /dʒɑː/ · C. card /kɑːd/ · D. cake /keɪk/"
+          "hint": "✅ B. jar\n👉 jar có âm đầu /dʒ/; cow, card, cake có âm đầu /k/.\n🔤 A. cow /kaʊ/ · B. jar /dʒɑː/ · C. card /kɑːd/ · D. cake /keɪk/"
         },
         {
           "id": 38,
@@ -530,13 +530,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>ch</u>in",
-            "B. <u>ch</u>icken",
-            "C. <u>m</u>um",
-            "D. <u>ch</u>air"
+            "A. chin",
+            "B. chicken",
+            "C. mum",
+            "D. chair"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>m</u>um\n👉 mum có âm đầu /m/; <u>ch</u>in, <u>ch</u>icken, <u>ch</u>air có âm đầu /tʃ/.\n🔤 A. chin /tʃɪn/ · B. chicken /tʃɪkɪn/ · C. mum /mʌm/ · D. chair /tʃeə/"
+          "hint": "✅ C. mum\n👉 mum có âm đầu /m/; chin, chicken, chair có âm đầu /tʃ/.\n🔤 A. chin /tʃɪn/ · B. chicken /tʃɪkɪn/ · C. mum /mʌm/ · D. chair /tʃeə/"
         },
         {
           "id": 39,
@@ -544,13 +544,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>ak",
-            "B. <u>y</u>ogurt",
-            "C. <u>o</u>x",
-            "D. <u>y</u>ard"
+            "A. yak",
+            "B. yogurt",
+            "C. ox",
+            "D. yard"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>o</u>x\n👉 ox có âm đầu /ɒ/; <u>y</u>ak, <u>y</u>ogurt, <u>y</u>ard có âm đầu /j/.\n🔤 A. yak /jæk/ · B. yogurt /jɒgɜːt/ · C. ox /ɒks/ · D. yard /jɑːd/"
+          "hint": "✅ C. ox\n👉 ox có âm đầu /ɒ/; yak, yogurt, yard có âm đầu /j/.\n🔤 A. yak /jæk/ · B. yogurt /jɒgɜːt/ · C. ox /ɒks/ · D. yard /jɑːd/"
         },
         {
           "id": 40,
@@ -558,13 +558,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>o</u>range",
-            "B. <u>o</u>x",
-            "C. <u>v</u>an",
-            "D. <u>o</u>ctopus"
+            "A. orange",
+            "B. ox",
+            "C. van",
+            "D. octopus"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>v</u>an\n👉 van có âm đầu /v/; <u>o</u>range, <u>o</u>x, <u>o</u>ctopus có âm đầu /ɒ/.\n🔤 A. orange /ɒrɪndʒ/ · B. ox /ɒks/ · C. van /væn/ · D. octopus /ɒktəpəs/"
+          "hint": "✅ C. van\n👉 van có âm đầu /v/; orange, ox, octopus có âm đầu /ɒ/.\n🔤 A. orange /ɒrɪndʒ/ · B. ox /ɒks/ · C. van /væn/ · D. octopus /ɒktəpəs/"
         },
         {
           "id": 41,
@@ -572,13 +572,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>oman",
-            "B. <u>m</u>onkey",
-            "C. <u>m</u>eat",
-            "D. <u>m</u>um"
+            "A. woman",
+            "B. monkey",
+            "C. meat",
+            "D. mum"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>w</u>oman\n👉 woman có âm đầu /w/; <u>m</u>onkey, <u>m</u>eat, <u>m</u>um có âm đầu /m/.\n🔤 A. woman /wʊmən/ · B. monkey /mʌŋki/ · C. meat /miːt/ · D. mum /mʌm/"
+          "hint": "✅ A. woman\n👉 woman có âm đầu /w/; monkey, meat, mum có âm đầu /m/.\n🔤 A. woman /wʊmən/ · B. monkey /mʌŋki/ · C. meat /miːt/ · D. mum /mʌm/"
         },
         {
           "id": 42,
@@ -586,13 +586,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>m</u>ap",
-            "B. <u>m</u>um",
-            "C. <u>s</u>oup",
-            "D. <u>m</u>other"
+            "A. map",
+            "B. mum",
+            "C. soup",
+            "D. mother"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>s</u>oup\n👉 soup có âm đầu /s/; <u>m</u>ap, <u>m</u>um, <u>m</u>other có âm đầu /m/.\n🔤 A. map /mæp/ · B. mum /mʌm/ · C. soup /suːp/ · D. mother /mʌðə/"
+          "hint": "✅ C. soup\n👉 soup có âm đầu /s/; map, mum, mother có âm đầu /m/.\n🔤 A. map /mæp/ · B. mum /mʌm/ · C. soup /suːp/ · D. mother /mʌðə/"
         },
         {
           "id": 43,
@@ -600,13 +600,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>m</u>otorbike",
-            "B. <u>y</u>ummy",
-            "C. <u>m</u>ountain",
-            "D. <u>m</u>onkey"
+            "A. motorbike",
+            "B. yummy",
+            "C. mountain",
+            "D. monkey"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>y</u>ummy\n👉 yummy có âm đầu /j/; <u>m</u>otorbike, <u>m</u>ountain, <u>m</u>onkey có âm đầu /m/.\n🔤 A. motorbike /məʊtəbaɪk/ · B. yummy /jʌmi/ · C. mountain /maʊntɪn/ · D. monkey /mʌŋki/"
+          "hint": "✅ B. yummy\n👉 yummy có âm đầu /j/; motorbike, mountain, monkey có âm đầu /m/.\n🔤 A. motorbike /məʊtəbaɪk/ · B. yummy /jʌmi/ · C. mountain /maʊntɪn/ · D. monkey /mʌŋki/"
         },
         {
           "id": 44,
@@ -614,13 +614,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>n</u>ose",
-            "B. <u>n</u>oodles",
-            "C. <u>n</u>ine",
-            "D. <u>c</u>ar"
+            "A. nose",
+            "B. noodles",
+            "C. nine",
+            "D. car"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>c</u>ar\n👉 car có âm đầu /k/; <u>n</u>ose, <u>n</u>oodles, <u>n</u>ine có âm đầu /n/.\n🔤 A. nose /nəʊz/ · B. noodles /nuːdəlz/ · C. nine /naɪn/ · D. car /kɑː/"
+          "hint": "✅ D. car\n👉 car có âm đầu /k/; nose, noodles, nine có âm đầu /n/.\n🔤 A. nose /nəʊz/ · B. noodles /nuːdəlz/ · C. nine /naɪn/ · D. car /kɑː/"
         },
         {
           "id": 45,
@@ -628,13 +628,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>m</u>ap",
-            "B. <u>p</u>asta",
-            "C. <u>m</u>ountain",
-            "D. <u>m</u>onkey"
+            "A. map",
+            "B. pasta",
+            "C. mountain",
+            "D. monkey"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>p</u>asta\n👉 pasta có âm đầu /p/; <u>m</u>ap, <u>m</u>ountain, <u>m</u>onkey có âm đầu /m/.\n🔤 A. map /mæp/ · B. pasta /pæstə/ · C. mountain /maʊntɪn/ · D. monkey /mʌŋki/"
+          "hint": "✅ B. pasta\n👉 pasta có âm đầu /p/; map, mountain, monkey có âm đầu /m/.\n🔤 A. map /mæp/ · B. pasta /pæstə/ · C. mountain /maʊntɪn/ · D. monkey /mʌŋki/"
         },
         {
           "id": 46,
@@ -642,13 +642,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>ummy",
-            "B. <u>p</u>et",
-            "C. <u>y</u>am",
-            "D. <u>y</u>ak"
+            "A. yummy",
+            "B. pet",
+            "C. yam",
+            "D. yak"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>p</u>et\n👉 pet có âm đầu /p/; <u>y</u>ummy, <u>y</u>am, <u>y</u>ak có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. pet /pet/ · C. yam /jæm/ · D. yak /jæk/"
+          "hint": "✅ B. pet\n👉 pet có âm đầu /p/; yummy, yam, yak có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. pet /pet/ · C. yam /jæm/ · D. yak /jæk/"
         },
         {
           "id": 47,
@@ -656,13 +656,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>ummy",
-            "B. <u>y</u>ogurt",
-            "C. <u>sh</u>irt",
-            "D. <u>y</u>ard"
+            "A. yummy",
+            "B. yogurt",
+            "C. shirt",
+            "D. yard"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>sh</u>irt\n👉 shirt có âm đầu /ʃ/; <u>y</u>ummy, <u>y</u>ogurt, <u>y</u>ard có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. yogurt /jɒgɜːt/ · C. shirt /ʃɜːt/ · D. yard /jɑːd/"
+          "hint": "✅ C. shirt\n👉 shirt có âm đầu /ʃ/; yummy, yogurt, yard có âm đầu /j/.\n🔤 A. yummy /jʌmi/ · B. yogurt /jɒgɜːt/ · C. shirt /ʃɜːt/ · D. yard /jɑːd/"
         },
         {
           "id": 48,
@@ -670,13 +670,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>sh</u>orts",
-            "B. <u>j</u>ar",
-            "C. <u>sh</u>oes",
-            "D. <u>sh</u>op"
+            "A. shorts",
+            "B. jar",
+            "C. shoes",
+            "D. shop"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>j</u>ar\n👉 jar có âm đầu /dʒ/; <u>sh</u>orts, <u>sh</u>oes, <u>sh</u>op có âm đầu /ʃ/.\n🔤 A. shorts /ʃɔːts/ · B. jar /dʒɑː/ · C. shoes /ʃuːz/ · D. shop /ʃɒp/"
+          "hint": "✅ B. jar\n👉 jar có âm đầu /dʒ/; shorts, shoes, shop có âm đầu /ʃ/.\n🔤 A. shorts /ʃɔːts/ · B. jar /dʒɑː/ · C. shoes /ʃuːz/ · D. shop /ʃɒp/"
         },
         {
           "id": 49,
@@ -684,13 +684,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>u</u>ncle",
-            "B. <u>qu</u>een",
-            "C. <u>qu</u>estion",
-            "D. <u>qu</u>iz"
+            "A. uncle",
+            "B. queen",
+            "C. question",
+            "D. quiz"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>u</u>ncle\n👉 uncle có âm đầu /ʌ/; <u>qu</u>een, <u>qu</u>estion, <u>qu</u>iz có âm đầu /kw/.\n🔤 A. uncle /ʌŋkəl/ · B. queen /kwiːn/ · C. question /kwestʃən/ · D. quiz /kwɪz/"
+          "hint": "✅ A. uncle\n👉 uncle có âm đầu /ʌ/; queen, question, quiz có âm đầu /kw/.\n🔤 A. uncle /ʌŋkəl/ · B. queen /kwiːn/ · C. question /kwestʃən/ · D. quiz /kwɪz/"
         },
         {
           "id": 50,
@@ -698,13 +698,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>alk",
-            "B. <u>v</u>illage",
-            "C. <u>w</u>ater",
-            "D. <u>w</u>oman"
+            "A. walk",
+            "B. village",
+            "C. water",
+            "D. woman"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>v</u>illage\n👉 village có âm đầu /v/; <u>w</u>alk, <u>w</u>ater, <u>w</u>oman có âm đầu /w/.\n🔤 A. walk /wɔːk/ · B. village /vɪlɪdʒ/ · C. water /wɔːtə/ · D. woman /wʊmən/"
+          "hint": "✅ B. village\n👉 village có âm đầu /v/; walk, water, woman có âm đầu /w/.\n🔤 A. walk /wɔːk/ · B. village /vɪlɪdʒ/ · C. water /wɔːtə/ · D. woman /wʊmən/"
         },
         {
           "id": 51,
@@ -712,13 +712,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>p</u>enguin",
-            "B. <u>s</u>tar",
-            "C. <u>p</u>anda",
-            "D. <u>p</u>arrot"
+            "A. penguin",
+            "B. star",
+            "C. panda",
+            "D. parrot"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>s</u>tar\n👉 star có âm đầu /s/; <u>p</u>enguin, <u>p</u>anda, <u>p</u>arrot có âm đầu /p/.\n🔤 A. penguin /peŋgwɪn/ · B. star /stɑː/ · C. panda /pændə/ · D. parrot /pærət/"
+          "hint": "✅ B. star\n👉 star có âm đầu /s/; penguin, panda, parrot có âm đầu /p/.\n🔤 A. penguin /peŋgwɪn/ · B. star /stɑː/ · C. panda /pændə/ · D. parrot /pærət/"
         },
         {
           "id": 52,
@@ -726,13 +726,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>s</u>ail",
-            "B. <u>y</u>ogurt",
-            "C. <u>s</u>even",
-            "D. <u>s</u>lide"
+            "A. sail",
+            "B. yogurt",
+            "C. seven",
+            "D. slide"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>y</u>ogurt\n👉 yogurt có âm đầu /j/; <u>s</u>ail, <u>s</u>even, <u>s</u>lide có âm đầu /s/.\n🔤 A. sail /seɪl/ · B. yogurt /jɒgɜːt/ · C. seven /sevən/ · D. slide /slaɪd/"
+          "hint": "✅ B. yogurt\n👉 yogurt có âm đầu /j/; sail, seven, slide có âm đầu /s/.\n🔤 A. sail /seɪl/ · B. yogurt /jɒgɜːt/ · C. seven /sevən/ · D. slide /slaɪd/"
         },
         {
           "id": 53,
@@ -740,13 +740,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>y</u>o-yo",
-            "B. <u>qu</u>een",
-            "C. <u>qu</u>estion",
-            "D. <u>qu</u>iet"
+            "A. yo-yo",
+            "B. queen",
+            "C. question",
+            "D. quiet"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>y</u>o-yo\n👉 yo-yo có âm đầu /j/; <u>qu</u>een, <u>qu</u>estion, <u>qu</u>iet có âm đầu /kw/.\n🔤 A. yo-yo /jəʊjəʊ/ · B. queen /kwiːn/ · C. question /kwestʃən/ · D. quiet /kwaɪət/"
+          "hint": "✅ A. yo-yo\n👉 yo-yo có âm đầu /j/; queen, question, quiet có âm đầu /kw/.\n🔤 A. yo-yo /jəʊjəʊ/ · B. queen /kwiːn/ · C. question /kwestʃən/ · D. quiet /kwaɪət/"
         },
         {
           "id": 54,
@@ -754,13 +754,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>t</u>ruck",
-            "B. <u>v</u>an",
-            "C. <u>t</u>eapot",
-            "D. <u>t</u>urtle"
+            "A. truck",
+            "B. van",
+            "C. teapot",
+            "D. turtle"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>v</u>an\n👉 van có âm đầu /v/; <u>t</u>ruck, <u>t</u>eapot, <u>t</u>urtle có âm đầu /t/.\n🔤 A. truck /trʌk/ · B. van /væn/ · C. teapot /tiːpɒt/ · D. turtle /tɜːtəl/"
+          "hint": "✅ B. van\n👉 van có âm đầu /v/; truck, teapot, turtle có âm đầu /t/.\n🔤 A. truck /trʌk/ · B. van /væn/ · C. teapot /tiːpɒt/ · D. turtle /tɜːtəl/"
         },
         {
           "id": 55,
@@ -768,13 +768,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>j</u>acket",
-            "B. <u>j</u>ar",
-            "C. <u>j</u>elly",
-            "D. <u>o</u>range"
+            "A. jacket",
+            "B. jar",
+            "C. jelly",
+            "D. orange"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>o</u>range\n👉 orange có âm đầu /ɒ/; <u>j</u>acket, <u>j</u>ar, <u>j</u>elly có âm đầu /dʒ/.\n🔤 A. jacket /dʒækɪt/ · B. jar /dʒɑː/ · C. jelly /dʒelɪ/ · D. orange /ɒrɪndʒ/"
+          "hint": "✅ D. orange\n👉 orange có âm đầu /ɒ/; jacket, jar, jelly có âm đầu /dʒ/.\n🔤 A. jacket /dʒækɪt/ · B. jar /dʒɑː/ · C. jelly /dʒelɪ/ · D. orange /ɒrɪndʒ/"
         },
         {
           "id": 56,
@@ -782,13 +782,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>z</u>ebra",
-            "B. <u>c</u>ard",
-            "C. <u>c</u>ookie",
-            "D. <u>c</u>ow"
+            "A. zebra",
+            "B. card",
+            "C. cookie",
+            "D. cow"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>z</u>ebra\n👉 zebra có âm đầu /z/; <u>c</u>ard, <u>c</u>ookie, <u>c</u>ow có âm đầu /k/.\n🔤 A. zebra /zebrə/ · B. card /kɑːd/ · C. cookie /kʊki/ · D. cow /kaʊ/"
+          "hint": "✅ A. zebra\n👉 zebra có âm đầu /z/; card, cookie, cow có âm đầu /k/.\n🔤 A. zebra /zebrə/ · B. card /kɑːd/ · C. cookie /kʊki/ · D. cow /kaʊ/"
         },
         {
           "id": 57,
@@ -796,13 +796,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>c</u>oat",
-            "B. <u>c</u>ow",
-            "C. <u>c</u>at",
-            "D. <u>sh</u>irt"
+            "A. coat",
+            "B. cow",
+            "C. cat",
+            "D. shirt"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>sh</u>irt\n👉 shirt có âm đầu /ʃ/; <u>c</u>oat, <u>c</u>ow, <u>c</u>at có âm đầu /k/.\n🔤 A. coat /kəʊt/ · B. cow /kaʊ/ · C. cat /kæt/ · D. shirt /ʃɜːt/"
+          "hint": "✅ D. shirt\n👉 shirt có âm đầu /ʃ/; coat, cow, cat có âm đầu /k/.\n🔤 A. coat /kəʊt/ · B. cow /kaʊ/ · C. cat /kæt/ · D. shirt /ʃɜːt/"
         },
         {
           "id": 58,
@@ -810,13 +810,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>p</u>urple",
-            "B. <u>sh</u>orts",
-            "C. <u>p</u>anda",
-            "D. <u>p</u>ink"
+            "A. purple",
+            "B. shorts",
+            "C. panda",
+            "D. pink"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>sh</u>orts\n👉 shorts có âm đầu /ʃ/; <u>p</u>urple, <u>p</u>anda, <u>p</u>ink có âm đầu /p/.\n🔤 A. purple /pɜːpəl/ · B. shorts /ʃɔːts/ · C. panda /pændə/ · D. pink /pɪŋk/"
+          "hint": "✅ B. shorts\n👉 shorts có âm đầu /ʃ/; purple, panda, pink có âm đầu /p/.\n🔤 A. purple /pɜːpəl/ · B. shorts /ʃɔːts/ · C. panda /pændə/ · D. pink /pɪŋk/"
         },
         {
           "id": 59,
@@ -824,13 +824,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>n</u>ose",
-            "B. <u>n</u>ame",
-            "C. <u>n</u>oodles",
-            "D. <u>p</u>en"
+            "A. nose",
+            "B. name",
+            "C. noodles",
+            "D. pen"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>p</u>en\n👉 pen có âm đầu /p/; <u>n</u>ose, <u>n</u>ame, <u>n</u>oodles có âm đầu /n/.\n🔤 A. nose /nəʊz/ · B. name /neɪm/ · C. noodles /nuːdəlz/ · D. pen /pen/"
+          "hint": "✅ D. pen\n👉 pen có âm đầu /p/; nose, name, noodles có âm đầu /n/.\n🔤 A. nose /nəʊz/ · B. name /neɪm/ · C. noodles /nuːdəlz/ · D. pen /pen/"
         },
         {
           "id": 60,
@@ -838,13 +838,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>v</u>et",
-            "B. <u>v</u>ase",
-            "C. <u>u</u>mbrella",
-            "D. <u>v</u>olleyball"
+            "A. vet",
+            "B. vase",
+            "C. umbrella",
+            "D. volleyball"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>u</u>mbrella\n👉 umbrella có âm đầu /ʌ/; <u>v</u>et, <u>v</u>ase, <u>v</u>olleyball có âm đầu /v/.\n🔤 A. vet /vet/ · B. vase /vɑːz/ · C. umbrella /ʌmbrelə/ · D. volleyball /vɒlɪbɔːl/"
+          "hint": "✅ C. umbrella\n👉 umbrella có âm đầu /ʌ/; vet, vase, volleyball có âm đầu /v/.\n🔤 A. vet /vet/ · B. vase /vɑːz/ · C. umbrella /ʌmbrelə/ · D. volleyball /vɒlɪbɔːl/"
         },
         {
           "id": 61,
@@ -852,13 +852,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>j</u>acket",
-            "B. <u>j</u>elly",
-            "C. <u>j</u>am",
-            "D. <u>c</u>omputer"
+            "A. jacket",
+            "B. jelly",
+            "C. jam",
+            "D. computer"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>c</u>omputer\n👉 computer có âm đầu /k/; <u>j</u>acket, <u>j</u>elly, <u>j</u>am có âm đầu /dʒ/.\n🔤 A. jacket /dʒækɪt/ · B. jelly /dʒelɪ/ · C. jam /dʒæm/ · D. computer /kəmpjuːtə/"
+          "hint": "✅ D. computer\n👉 computer có âm đầu /k/; jacket, jelly, jam có âm đầu /dʒ/.\n🔤 A. jacket /dʒækɪt/ · B. jelly /dʒelɪ/ · C. jam /dʒæm/ · D. computer /kəmpjuːtə/"
         },
         {
           "id": 62,
@@ -866,13 +866,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>t</u>iger",
-            "B. <u>p</u>encil",
-            "C. <u>p</u>izza",
-            "D. <u>p</u>en"
+            "A. tiger",
+            "B. pencil",
+            "C. pizza",
+            "D. pen"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>t</u>iger\n👉 tiger có âm đầu /t/; <u>p</u>encil, <u>p</u>izza, <u>p</u>en có âm đầu /p/.\n🔤 A. tiger /taɪgə/ · B. pencil /pensəl/ · C. pizza /piːtsə/ · D. pen /pen/"
+          "hint": "✅ A. tiger\n👉 tiger có âm đầu /t/; pencil, pizza, pen có âm đầu /p/.\n🔤 A. tiger /taɪgə/ · B. pencil /pensəl/ · C. pizza /piːtsə/ · D. pen /pen/"
         },
         {
           "id": 63,
@@ -880,13 +880,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>o</u>range",
-            "B. <u>n</u>et",
-            "C. <u>o</u>ctopus",
-            "D. <u>o</u>x"
+            "A. orange",
+            "B. net",
+            "C. octopus",
+            "D. ox"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>n</u>et\n👉 net có âm đầu /n/; <u>o</u>range, <u>o</u>ctopus, <u>o</u>x có âm đầu /ɒ/.\n🔤 A. orange /ɒrɪndʒ/ · B. net /net/ · C. octopus /ɒktəpəs/ · D. ox /ɒks/"
+          "hint": "✅ B. net\n👉 net có âm đầu /n/; orange, octopus, ox có âm đầu /ɒ/.\n🔤 A. orange /ɒrɪndʒ/ · B. net /net/ · C. octopus /ɒktəpəs/ · D. ox /ɒks/"
         },
         {
           "id": 64,
@@ -894,13 +894,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>w</u>ave",
-            "B. <u>w</u>atch",
-            "C. <u>w</u>ater",
-            "D. <u>j</u>acket"
+            "A. wave",
+            "B. watch",
+            "C. water",
+            "D. jacket"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>j</u>acket\n👉 jacket có âm đầu /dʒ/; <u>w</u>ave, <u>w</u>atch, <u>w</u>ater có âm đầu /w/.\n🔤 A. wave /weɪv/ · B. watch /wɒtʃ/ · C. water /wɔːtə/ · D. jacket /dʒækɪt/"
+          "hint": "✅ D. jacket\n👉 jacket có âm đầu /dʒ/; wave, watch, water có âm đầu /w/.\n🔤 A. wave /weɪv/ · B. watch /wɒtʃ/ · C. water /wɔːtə/ · D. jacket /dʒækɪt/"
         },
         {
           "id": 65,
@@ -908,13 +908,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>z</u>ebra",
-            "B. <u>r</u>ainbow",
-            "C. <u>r</u>ice",
-            "D. <u>r</u>oad"
+            "A. zebra",
+            "B. rainbow",
+            "C. rice",
+            "D. road"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>z</u>ebra\n👉 zebra có âm đầu /z/; <u>r</u>ainbow, <u>r</u>ice, <u>r</u>oad có âm đầu /r/.\n🔤 A. zebra /zebrə/ · B. rainbow /reɪnbəʊ/ · C. rice /raɪs/ · D. road /rəʊd/"
+          "hint": "✅ A. zebra\n👉 zebra có âm đầu /z/; rainbow, rice, road có âm đầu /r/.\n🔤 A. zebra /zebrə/ · B. rainbow /reɪnbəʊ/ · C. rice /raɪs/ · D. road /rəʊd/"
         },
         {
           "id": 66,
@@ -922,13 +922,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>s</u>tar",
-            "B. <u>qu</u>iz",
-            "C. <u>s</u>ister",
-            "D. <u>s</u>ea"
+            "A. star",
+            "B. quiz",
+            "C. sister",
+            "D. sea"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>qu</u>iz\n👉 quiz có âm đầu /kw/; <u>s</u>tar, <u>s</u>ister, <u>s</u>ea có âm đầu /s/.\n🔤 A. star /stɑː/ · B. quiz /kwɪz/ · C. sister /sɪstə/ · D. sea /siː/"
+          "hint": "✅ B. quiz\n👉 quiz có âm đầu /kw/; star, sister, sea có âm đầu /s/.\n🔤 A. star /stɑː/ · B. quiz /kwɪz/ · C. sister /sɪstə/ · D. sea /siː/"
         },
         {
           "id": 67,
@@ -936,13 +936,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>n</u>ine",
-            "B. <u>n</u>ose",
-            "C. <u>y</u>ellow",
-            "D. <u>n</u>ut"
+            "A. nine",
+            "B. nose",
+            "C. yellow",
+            "D. nut"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>y</u>ellow\n👉 yellow có âm đầu /j/; <u>n</u>ine, <u>n</u>ose, <u>n</u>ut có âm đầu /n/.\n🔤 A. nine /naɪn/ · B. nose /nəʊz/ · C. yellow /jeləʊ/ · D. nut /nʌt/"
+          "hint": "✅ C. yellow\n👉 yellow có âm đầu /j/; nine, nose, nut có âm đầu /n/.\n🔤 A. nine /naɪn/ · B. nose /nəʊz/ · C. yellow /jeləʊ/ · D. nut /nʌt/"
         },
         {
           "id": 68,
@@ -950,13 +950,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>sh</u>op",
-            "B. <u>sh</u>orts",
-            "C. <u>sh</u>oes",
-            "D. <u>v</u>illage"
+            "A. shop",
+            "B. shorts",
+            "C. shoes",
+            "D. village"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>v</u>illage\n👉 village có âm đầu /v/; <u>sh</u>op, <u>sh</u>orts, <u>sh</u>oes có âm đầu /ʃ/.\n🔤 A. shop /ʃɒp/ · B. shorts /ʃɔːts/ · C. shoes /ʃuːz/ · D. village /vɪlɪdʒ/"
+          "hint": "✅ D. village\n👉 village có âm đầu /v/; shop, shorts, shoes có âm đầu /ʃ/.\n🔤 A. shop /ʃɒp/ · B. shorts /ʃɔːts/ · C. shoes /ʃuːz/ · D. village /vɪlɪdʒ/"
         },
         {
           "id": 69,
@@ -964,13 +964,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>u</u>ncle",
-            "B. <u>u</u>p",
-            "C. <u>s</u>ad",
-            "D. <u>u</u>mbrella"
+            "A. uncle",
+            "B. up",
+            "C. sad",
+            "D. umbrella"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>s</u>ad\n👉 sad có âm đầu /s/; <u>u</u>ncle, <u>u</u>p, <u>u</u>mbrella có âm đầu /ʌ/.\n🔤 A. uncle /ʌŋkəl/ · B. up /ʌp/ · C. sad /sæd/ · D. umbrella /ʌmbrelə/"
+          "hint": "✅ C. sad\n👉 sad có âm đầu /s/; uncle, up, umbrella có âm đầu /ʌ/.\n🔤 A. uncle /ʌŋkəl/ · B. up /ʌp/ · C. sad /sæd/ · D. umbrella /ʌmbrelə/"
         },
         {
           "id": 70,
@@ -978,13 +978,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>p</u>ool",
-            "B. <u>p</u>ink",
-            "C. <u>n</u>ine",
-            "D. <u>p</u>encil"
+            "A. pool",
+            "B. pink",
+            "C. nine",
+            "D. pencil"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>n</u>ine\n👉 nine có âm đầu /n/; <u>p</u>ool, <u>p</u>ink, <u>p</u>encil có âm đầu /p/.\n🔤 A. pool /puːl/ · B. pink /pɪŋk/ · C. nine /naɪn/ · D. pencil /pensəl/"
+          "hint": "✅ C. nine\n👉 nine có âm đầu /n/; pool, pink, pencil có âm đầu /p/.\n🔤 A. pool /puːl/ · B. pink /pɪŋk/ · C. nine /naɪn/ · D. pencil /pensəl/"
         },
         {
           "id": 71,
@@ -992,13 +992,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>o</u>x",
-            "B. <u>t</u>urtle",
-            "C. <u>t</u>eapot",
-            "D. <u>t</u>ea"
+            "A. ox",
+            "B. turtle",
+            "C. teapot",
+            "D. tea"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>o</u>x\n👉 ox có âm đầu /ɒ/; <u>t</u>urtle, <u>t</u>eapot, <u>t</u>ea có âm đầu /t/.\n🔤 A. ox /ɒks/ · B. turtle /tɜːtəl/ · C. teapot /tiːpɒt/ · D. tea /tiː/"
+          "hint": "✅ A. ox\n👉 ox có âm đầu /ɒ/; turtle, teapot, tea có âm đầu /t/.\n🔤 A. ox /ɒks/ · B. turtle /tɜːtəl/ · C. teapot /tiːpɒt/ · D. tea /tiː/"
         },
         {
           "id": 72,
@@ -1006,13 +1006,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>s</u>ea",
-            "B. <u>s</u>even",
-            "C. <u>s</u>ister",
-            "D. <u>k</u>ite"
+            "A. sea",
+            "B. seven",
+            "C. sister",
+            "D. kite"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>k</u>ite\n👉 kite có âm đầu /k/; <u>s</u>ea, <u>s</u>even, <u>s</u>ister có âm đầu /s/.\n🔤 A. sea /siː/ · B. seven /sevən/ · C. sister /sɪstə/ · D. kite /kaɪt/"
+          "hint": "✅ D. kite\n👉 kite có âm đầu /k/; sea, seven, sister có âm đầu /s/.\n🔤 A. sea /siː/ · B. seven /sevən/ · C. sister /sɪstə/ · D. kite /kaɪt/"
         },
         {
           "id": 73,
@@ -1020,13 +1020,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>r</u>abbit",
-            "B. <u>r</u>ainbow",
-            "C. <u>z</u>ebu",
-            "D. <u>r</u>ed"
+            "A. rabbit",
+            "B. rainbow",
+            "C. zebu",
+            "D. red"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>z</u>ebu\n👉 zebu có âm đầu /z/; <u>r</u>abbit, <u>r</u>ainbow, <u>r</u>ed có âm đầu /r/.\n🔤 A. rabbit /ræbɪt/ · B. rainbow /reɪnbəʊ/ · C. zebu /zebuː/ · D. red /red/"
+          "hint": "✅ C. zebu\n👉 zebu có âm đầu /z/; rabbit, rainbow, red có âm đầu /r/.\n🔤 A. rabbit /ræbɪt/ · B. rainbow /reɪnbəʊ/ · C. zebu /zebuː/ · D. red /red/"
         },
         {
           "id": 74,
@@ -1034,13 +1034,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>o</u>ctopus",
-            "B. <u>n</u>ine",
-            "C. <u>n</u>eck",
-            "D. <u>n</u>ose"
+            "A. octopus",
+            "B. nine",
+            "C. neck",
+            "D. nose"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>o</u>ctopus\n👉 octopus có âm đầu /ɒ/; <u>n</u>ine, <u>n</u>eck, <u>n</u>ose có âm đầu /n/.\n🔤 A. octopus /ɒktəpəs/ · B. nine /naɪn/ · C. neck /nek/ · D. nose /nəʊz/"
+          "hint": "✅ A. octopus\n👉 octopus có âm đầu /ɒ/; nine, neck, nose có âm đầu /n/.\n🔤 A. octopus /ɒktəpəs/ · B. nine /naɪn/ · C. neck /nek/ · D. nose /nəʊz/"
         },
         {
           "id": 75,
@@ -1048,13 +1048,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>c</u>omputer",
-            "B. <u>c</u>ard",
-            "C. <u>m</u>other",
-            "D. <u>k</u>ite"
+            "A. computer",
+            "B. card",
+            "C. mother",
+            "D. kite"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>m</u>other\n👉 mother có âm đầu /m/; <u>c</u>omputer, <u>c</u>ard, <u>k</u>ite có âm đầu /k/.\n🔤 A. computer /kəmpjuːtə/ · B. card /kɑːd/ · C. mother /mʌðə/ · D. kite /kaɪt/"
+          "hint": "✅ C. mother\n👉 mother có âm đầu /m/; computer, card, kite có âm đầu /k/.\n🔤 A. computer /kəmpjuːtə/ · B. card /kɑːd/ · C. mother /mʌðə/ · D. kite /kaɪt/"
         },
         {
           "id": 76,
@@ -1062,13 +1062,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>ch</u>in",
-            "B. <u>v</u>illage",
-            "C. <u>v</u>iolin",
-            "D. <u>v</u>est"
+            "A. chin",
+            "B. village",
+            "C. violin",
+            "D. vest"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>ch</u>in\n👉 chin có âm đầu /tʃ/; <u>v</u>illage, <u>v</u>iolin, <u>v</u>est có âm đầu /v/.\n🔤 A. chin /tʃɪn/ · B. village /vɪlɪdʒ/ · C. violin /vaɪəlɪn/ · D. vest /vest/"
+          "hint": "✅ A. chin\n👉 chin có âm đầu /tʃ/; village, violin, vest có âm đầu /v/.\n🔤 A. chin /tʃɪn/ · B. village /vɪlɪdʒ/ · C. violin /vaɪəlɪn/ · D. vest /vest/"
         },
         {
           "id": 77,
@@ -1076,13 +1076,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>t</u>iger",
-            "B. <u>t</u>wo",
-            "C. <u>c</u>rayon",
-            "D. <u>t</u>oy"
+            "A. tiger",
+            "B. two",
+            "C. crayon",
+            "D. toy"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>c</u>rayon\n👉 crayon có âm đầu /k/; <u>t</u>iger, <u>t</u>wo, <u>t</u>oy có âm đầu /t/.\n🔤 A. tiger /taɪgə/ · B. two /tuː/ · C. crayon /kreɪɒn/ · D. toy /tɔɪ/"
+          "hint": "✅ C. crayon\n👉 crayon có âm đầu /k/; tiger, two, toy có âm đầu /t/.\n🔤 A. tiger /taɪgə/ · B. two /tuː/ · C. crayon /kreɪɒn/ · D. toy /tɔɪ/"
         },
         {
           "id": 78,
@@ -1090,13 +1090,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>s</u>even",
-            "B. <u>w</u>alk",
-            "C. <u>w</u>ave",
-            "D. <u>w</u>atch"
+            "A. seven",
+            "B. walk",
+            "C. wave",
+            "D. watch"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>s</u>even\n👉 seven có âm đầu /s/; <u>w</u>alk, <u>w</u>ave, <u>w</u>atch có âm đầu /w/.\n🔤 A. seven /sevən/ · B. walk /wɔːk/ · C. wave /weɪv/ · D. watch /wɒtʃ/"
+          "hint": "✅ A. seven\n👉 seven có âm đầu /s/; walk, wave, watch có âm đầu /w/.\n🔤 A. seven /sevən/ · B. walk /wɔːk/ · C. wave /weɪv/ · D. watch /wɒtʃ/"
         },
         {
           "id": 79,
@@ -1104,13 +1104,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>r</u>iver",
-            "B. <u>r</u>ice",
-            "C. <u>o</u>range",
-            "D. <u>r</u>ed"
+            "A. river",
+            "B. rice",
+            "C. orange",
+            "D. red"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>o</u>range\n👉 orange có âm đầu /ɒ/; <u>r</u>iver, <u>r</u>ice, <u>r</u>ed có âm đầu /r/.\n🔤 A. river /rɪvə/ · B. rice /raɪs/ · C. orange /ɒrɪndʒ/ · D. red /red/"
+          "hint": "✅ C. orange\n👉 orange có âm đầu /ɒ/; river, rice, red có âm đầu /r/.\n🔤 A. river /rɪvə/ · B. rice /raɪs/ · C. orange /ɒrɪndʒ/ · D. red /red/"
         },
         {
           "id": 80,
@@ -1118,13 +1118,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>r</u>ice",
-            "B. <u>n</u>ose",
-            "C. <u>n</u>ut",
-            "D. <u>n</u>et"
+            "A. rice",
+            "B. nose",
+            "C. nut",
+            "D. net"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. <u>r</u>ice\n👉 rice có âm đầu /r/; <u>n</u>ose, <u>n</u>ut, <u>n</u>et có âm đầu /n/.\n🔤 A. rice /raɪs/ · B. nose /nəʊz/ · C. nut /nʌt/ · D. net /net/"
+          "hint": "✅ A. rice\n👉 rice có âm đầu /r/; nose, nut, net có âm đầu /n/.\n🔤 A. rice /raɪs/ · B. nose /nəʊz/ · C. nut /nʌt/ · D. net /net/"
         },
         {
           "id": 81,
@@ -1132,13 +1132,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>qu</u>estion",
-            "B. <u>qu</u>iz",
-            "C. <u>j</u>ar",
-            "D. <u>qu</u>iet"
+            "A. question",
+            "B. quiz",
+            "C. jar",
+            "D. quiet"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. <u>j</u>ar\n👉 jar có âm đầu /dʒ/; <u>qu</u>estion, <u>qu</u>iz, <u>qu</u>iet có âm đầu /kw/.\n🔤 A. question /kwestʃən/ · B. quiz /kwɪz/ · C. jar /dʒɑː/ · D. quiet /kwaɪət/"
+          "hint": "✅ C. jar\n👉 jar có âm đầu /dʒ/; question, quiz, quiet có âm đầu /kw/.\n🔤 A. question /kwestʃən/ · B. quiz /kwɪz/ · C. jar /dʒɑː/ · D. quiet /kwaɪət/"
         },
         {
           "id": 82,
@@ -1146,13 +1146,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>z</u>oo",
-            "B. <u>z</u>ebra",
-            "C. <u>z</u>ebu",
-            "D. <u>v</u>et"
+            "A. zoo",
+            "B. zebra",
+            "C. zebu",
+            "D. vet"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>v</u>et\n👉 vet có âm đầu /v/; <u>z</u>oo, <u>z</u>ebra, <u>z</u>ebu có âm đầu /z/.\n🔤 A. zoo /zuː/ · B. zebra /zebrə/ · C. zebu /zebuː/ · D. vet /vet/"
+          "hint": "✅ D. vet\n👉 vet có âm đầu /v/; zoo, zebra, zebu có âm đầu /z/.\n🔤 A. zoo /zuː/ · B. zebra /zebrə/ · C. zebu /zebuː/ · D. vet /vet/"
         },
         {
           "id": 83,
@@ -1160,13 +1160,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>t</u>able",
-            "B. <u>t</u>oy",
-            "C. <u>t</u>urtle",
-            "D. <u>u</u>mbrella"
+            "A. table",
+            "B. toy",
+            "C. turtle",
+            "D. umbrella"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. <u>u</u>mbrella\n👉 umbrella có âm đầu /ʌ/; <u>t</u>able, <u>t</u>oy, <u>t</u>urtle có âm đầu /t/.\n🔤 A. table /teɪbəl/ · B. toy /tɔɪ/ · C. turtle /tɜːtəl/ · D. umbrella /ʌmbrelə/"
+          "hint": "✅ D. umbrella\n👉 umbrella có âm đầu /ʌ/; table, toy, turtle có âm đầu /t/.\n🔤 A. table /teɪbəl/ · B. toy /tɔɪ/ · C. turtle /tɜːtəl/ · D. umbrella /ʌmbrelə/"
         },
         {
           "id": 84,
@@ -1174,13 +1174,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>v</u>olleyball",
-            "B. <u>s</u>ix",
-            "C. <u>v</u>an",
-            "D. <u>v</u>ase"
+            "A. volleyball",
+            "B. six",
+            "C. van",
+            "D. vase"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>s</u>ix\n👉 six có âm đầu /s/; <u>v</u>olleyball, <u>v</u>an, <u>v</u>ase có âm đầu /v/.\n🔤 A. volleyball /vɒlɪbɔːl/ · B. six /sɪks/ · C. van /væn/ · D. vase /vɑːz/"
+          "hint": "✅ B. six\n👉 six có âm đầu /s/; volleyball, van, vase có âm đầu /v/.\n🔤 A. volleyball /vɒlɪbɔːl/ · B. six /sɪks/ · C. van /væn/ · D. vase /vɑːz/"
         },
         {
           "id": 85,
@@ -1188,13 +1188,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. <u>s</u>ea",
-            "B. <u>ch</u>icken",
-            "C. <u>s</u>lide",
-            "D. <u>s</u>ock"
+            "A. sea",
+            "B. chicken",
+            "C. slide",
+            "D. sock"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. <u>ch</u>icken\n👉 chicken có âm đầu /tʃ/; <u>s</u>ea, <u>s</u>lide, <u>s</u>ock có âm đầu /s/.\n🔤 A. sea /siː/ · B. chicken /tʃɪkɪn/ · C. slide /slaɪd/ · D. sock /sɒk/"
+          "hint": "✅ B. chicken\n👉 chicken có âm đầu /tʃ/; sea, slide, sock có âm đầu /s/.\n🔤 A. sea /siː/ · B. chicken /tʃɪkɪn/ · C. slide /slaɪd/ · D. sock /sɒk/"
         },
         {
           "id": 86,
@@ -1202,13 +1202,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. sou<u>p</u>",
-            "B. lollipo<u>p</u>",
-            "C. to<u>p</u>",
-            "D. si<u>x</u>"
+            "A. soup",
+            "B. lollipop",
+            "C. top",
+            "D. six"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. si<u>x</u>\n👉 six có âm cuối /ks/; sou<u>p</u>, lollipo<u>p</u>, to<u>p</u> có âm cuối /p/.\n🔤 A. soup /suːp/ · B. lollipop /lɒlɪpɒp/ · C. top /tɒp/ · D. six /sɪks/"
+          "hint": "✅ D. six\n👉 six có âm cuối /ks/; soup, lollipop, top có âm cuối /p/.\n🔤 A. soup /suːp/ · B. lollipop /lɒlɪpɒp/ · C. top /tɒp/ · D. six /sɪks/"
         },
         {
           "id": 87,
@@ -1216,13 +1216,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. ma<u>p</u>",
-            "B. lollipo<u>p</u>",
-            "C. bo<u>x</u>",
-            "D. to<u>p</u>"
+            "A. map",
+            "B. lollipop",
+            "C. box",
+            "D. top"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. bo<u>x</u>\n👉 box có âm cuối /ks/; ma<u>p</u>, lollipo<u>p</u>, to<u>p</u> có âm cuối /p/.\n🔤 A. map /mæp/ · B. lollipop /lɒlɪpɒp/ · C. box /bɒks/ · D. top /tɒp/"
+          "hint": "✅ C. box\n👉 box có âm cuối /ks/; map, lollipop, top có âm cuối /p/.\n🔤 A. map /mæp/ · B. lollipop /lɒlɪpɒp/ · C. box /bɒks/ · D. top /tɒp/"
         },
         {
           "id": 88,
@@ -1230,13 +1230,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. ca<u>r</u>",
-            "B. pe<u>n</u>",
-            "C. pa<u>n</u>",
-            "D. su<u>n</u>"
+            "A. car",
+            "B. pen",
+            "C. pan",
+            "D. sun"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. ca<u>r</u>\n👉 car có âm cuối /r/; pe<u>n</u>, pa<u>n</u>, su<u>n</u> có âm cuối /n/.\n🔤 A. car /kɑː/ · B. pen /pen/ · C. pan /pæn/ · D. sun /sʌn/"
+          "hint": "✅ A. car\n👉 car có âm cuối /r/; pen, pan, sun có âm cuối /n/.\n🔤 A. car /kɑː/ · B. pen /pen/ · C. pan /pæn/ · D. sun /sʌn/"
         },
         {
           "id": 89,
@@ -1244,13 +1244,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. eye<u>s</u>",
-            "B. shoe<u>s</u>",
-            "C. bu<u>zz</u>",
-            "D. lollipo<u>p</u>"
+            "A. eyes",
+            "B. shoes",
+            "C. buzz",
+            "D. lollipop"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. lollipo<u>p</u>\n👉 lollipop có âm cuối /p/; eye<u>s</u>, shoe<u>s</u>, bu<u>zz</u> có âm cuối /z/.\n🔤 A. eyes /aɪz/ · B. shoes /ʃuːz/ · C. buzz /bʌz/ · D. lollipop /lɒlɪpɒp/"
+          "hint": "✅ D. lollipop\n👉 lollipop có âm cuối /p/; eyes, shoes, buzz có âm cuối /z/.\n🔤 A. eyes /aɪz/ · B. shoes /ʃuːz/ · C. buzz /bʌz/ · D. lollipop /lɒlɪpɒp/"
         },
         {
           "id": 90,
@@ -1258,13 +1258,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. fathe<u>r</u>",
-            "B. ca<u>r</u>",
-            "C. siste<u>r</u>",
-            "D. ye<u>s</u>"
+            "A. father",
+            "B. car",
+            "C. sister",
+            "D. yes"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. ye<u>s</u>\n👉 yes có âm cuối /s/; fathe<u>r</u>, ca<u>r</u>, siste<u>r</u> có âm cuối /r/.\n🔤 A. father /fɑːðə/ · B. car /kɑː/ · C. sister /sɪstə/ · D. yes /jes/"
+          "hint": "✅ D. yes\n👉 yes có âm cuối /s/; father, car, sister có âm cuối /r/.\n🔤 A. father /fɑːðə/ · B. car /kɑː/ · C. sister /sɪstə/ · D. yes /jes/"
         },
         {
           "id": 91,
@@ -1272,13 +1272,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. lio<u>n</u>",
-            "B. bu<u>zz</u>",
-            "C. shoe<u>s</u>",
-            "D. eye<u>s</u>"
+            "A. lion",
+            "B. buzz",
+            "C. shoes",
+            "D. eyes"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. lio<u>n</u>\n👉 lion có âm cuối /n/; bu<u>zz</u>, shoe<u>s</u>, eye<u>s</u> có âm cuối /z/.\n🔤 A. lion /laɪən/ · B. buzz /bʌz/ · C. shoes /ʃuːz/ · D. eyes /aɪz/"
+          "hint": "✅ A. lion\n👉 lion có âm cuối /n/; buzz, shoes, eyes có âm cuối /z/.\n🔤 A. lion /laɪən/ · B. buzz /bʌz/ · C. shoes /ʃuːz/ · D. eyes /aɪz/"
         },
         {
           "id": 92,
@@ -1286,13 +1286,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. ha<u>t</u>",
-            "B. ba<u>t</u>",
-            "C. ma<u>p</u>",
-            "D. ne<u>t</u>"
+            "A. hat",
+            "B. bat",
+            "C. map",
+            "D. net"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. ma<u>p</u>\n👉 map có âm cuối /p/; ha<u>t</u>, ba<u>t</u>, ne<u>t</u> có âm cuối /t/.\n🔤 A. hat /hæt/ · B. bat /bæt/ · C. map /mæp/ · D. net /net/"
+          "hint": "✅ C. map\n👉 map có âm cuối /p/; hat, bat, net có âm cuối /t/.\n🔤 A. hat /hæt/ · B. bat /bæt/ · C. map /mæp/ · D. net /net/"
         },
         {
           "id": 93,
@@ -1300,13 +1300,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. fo<u>x</u>",
-            "B. bo<u>x</u>",
-            "C. si<u>x</u>",
-            "D. ten<u>t</u>"
+            "A. fox",
+            "B. box",
+            "C. six",
+            "D. tent"
           ],
           "correctAnswerIndex": 3,
-          "hint": "✅ D. ten<u>t</u>\n👉 tent có âm cuối /t/; fo<u>x</u>, bo<u>x</u>, si<u>x</u> có âm cuối /ks/.\n🔤 A. fox /fɒks/ · B. box /bɒks/ · C. six /sɪks/ · D. tent /tent/"
+          "hint": "✅ D. tent\n👉 tent có âm cuối /t/; fox, box, six có âm cuối /ks/.\n🔤 A. fox /fɒks/ · B. box /bɒks/ · C. six /sɪks/ · D. tent /tent/"
         },
         {
           "id": 94,
@@ -1314,13 +1314,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. sou<u>p</u>",
-            "B. nu<u>t</u>",
-            "C. ma<u>p</u>",
-            "D. lollipo<u>p</u>"
+            "A. soup",
+            "B. nut",
+            "C. map",
+            "D. lollipop"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. nu<u>t</u>\n👉 nut có âm cuối /t/; sou<u>p</u>, ma<u>p</u>, lollipo<u>p</u> có âm cuối /p/.\n🔤 A. soup /suːp/ · B. nut /nʌt/ · C. map /mæp/ · D. lollipop /lɒlɪpɒp/"
+          "hint": "✅ B. nut\n👉 nut có âm cuối /t/; soup, map, lollipop có âm cuối /p/.\n🔤 A. soup /suːp/ · B. nut /nʌt/ · C. map /mæp/ · D. lollipop /lɒlɪpɒp/"
         },
         {
           "id": 95,
@@ -1328,13 +1328,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. lollipo<u>p</u>",
-            "B. ne<u>t</u>",
-            "C. ma<u>t</u>",
-            "D. ba<u>t</u>"
+            "A. lollipop",
+            "B. net",
+            "C. mat",
+            "D. bat"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. lollipo<u>p</u>\n👉 lollipop có âm cuối /p/; ne<u>t</u>, ma<u>t</u>, ba<u>t</u> có âm cuối /t/.\n🔤 A. lollipop /lɒlɪpɒp/ · B. net /net/ · C. mat /mæt/ · D. bat /bæt/"
+          "hint": "✅ A. lollipop\n👉 lollipop có âm cuối /p/; net, mat, bat có âm cuối /t/.\n🔤 A. lollipop /lɒlɪpɒp/ · B. net /net/ · C. mat /mæt/ · D. bat /bæt/"
         },
         {
           "id": 96,
@@ -1342,13 +1342,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. eye<u>s</u>",
-            "B. te<u>n</u>",
-            "C. seve<u>n</u>",
-            "D. quee<u>n</u>"
+            "A. eyes",
+            "B. ten",
+            "C. seven",
+            "D. queen"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. eye<u>s</u>\n👉 eyes có âm cuối /z/; te<u>n</u>, seve<u>n</u>, quee<u>n</u> có âm cuối /n/.\n🔤 A. eyes /aɪz/ · B. ten /ten/ · C. seven /sevən/ · D. queen /kwiːn/"
+          "hint": "✅ A. eyes\n👉 eyes có âm cuối /z/; ten, seven, queen có âm cuối /n/.\n🔤 A. eyes /aɪz/ · B. ten /ten/ · C. seven /sevən/ · D. queen /kwiːn/"
         },
         {
           "id": 97,
@@ -1356,13 +1356,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. bu<u>s</u>",
-            "B. to<u>p</u>",
-            "C. ye<u>s</u>",
-            "D. dre<u>ss</u>"
+            "A. bus",
+            "B. top",
+            "C. yes",
+            "D. dress"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. to<u>p</u>\n👉 top có âm cuối /p/; bu<u>s</u>, ye<u>s</u>, dre<u>ss</u> có âm cuối /s/.\n🔤 A. bus /bʌs/ · B. top /tɒp/ · C. yes /jes/ · D. dress /dres/"
+          "hint": "✅ B. top\n👉 top có âm cuối /p/; bus, yes, dress có âm cuối /s/.\n🔤 A. bus /bʌs/ · B. top /tɒp/ · C. yes /jes/ · D. dress /dres/"
         },
         {
           "id": 98,
@@ -1370,13 +1370,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. bu<u>s</u>",
-            "B. ye<u>s</u>",
-            "C. brothe<u>r</u>",
-            "D. dre<u>ss</u>"
+            "A. bus",
+            "B. yes",
+            "C. brother",
+            "D. dress"
           ],
           "correctAnswerIndex": 2,
-          "hint": "✅ C. brothe<u>r</u>\n👉 brother có âm cuối /r/; bu<u>s</u>, ye<u>s</u>, dre<u>ss</u> có âm cuối /s/.\n🔤 A. bus /bʌs/ · B. yes /jes/ · C. brother /brʌðə/ · D. dress /dres/"
+          "hint": "✅ C. brother\n👉 brother có âm cuối /r/; bus, yes, dress có âm cuối /s/.\n🔤 A. bus /bʌs/ · B. yes /jes/ · C. brother /brʌðə/ · D. dress /dres/"
         },
         {
           "id": 99,
@@ -1384,13 +1384,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. ye<u>s</u>",
-            "B. sta<u>r</u>",
-            "C. bu<u>s</u>",
-            "D. dre<u>ss</u>"
+            "A. yes",
+            "B. star",
+            "C. bus",
+            "D. dress"
           ],
           "correctAnswerIndex": 1,
-          "hint": "✅ B. sta<u>r</u>\n👉 star có âm cuối /r/; ye<u>s</u>, bu<u>s</u>, dre<u>ss</u> có âm cuối /s/.\n🔤 A. yes /jes/ · B. star /stɑː/ · C. bus /bʌs/ · D. dress /dres/"
+          "hint": "✅ B. star\n👉 star có âm cuối /r/; yes, bus, dress có âm cuối /s/.\n🔤 A. yes /jes/ · B. star /stɑː/ · C. bus /bʌs/ · D. dress /dres/"
         },
         {
           "id": 100,
@@ -1398,13 +1398,13 @@
           "questionImageUrl": "",
           "questionAudioUrl": "",
           "choices": [
-            "A. ca<u>r</u>",
-            "B. boa<u>t</u>",
-            "C. ha<u>t</u>",
-            "D. ba<u>t</u>"
+            "A. car",
+            "B. boat",
+            "C. hat",
+            "D. bat"
           ],
           "correctAnswerIndex": 0,
-          "hint": "✅ A. ca<u>r</u>\n👉 car có âm cuối /r/; boa<u>t</u>, ha<u>t</u>, ba<u>t</u> có âm cuối /t/.\n🔤 A. car /kɑː/ · B. boat /bəʊt/ · C. hat /hæt/ · D. bat /bæt/"
+          "hint": "✅ A. car\n👉 car có âm cuối /r/; boat, hat, bat có âm cuối /t/.\n🔤 A. car /kɑː/ · B. boat /bəʊt/ · C. hat /hæt/ · D. bat /bæt/"
         },
         {
           "id": 101,
