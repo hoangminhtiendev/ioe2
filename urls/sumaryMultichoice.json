@@ -1,1 +1,4559 @@
-[]
+[
+  {
+    "id": 1,
+    "text": "Maths",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 1,
+        "question": "What is 5 + 3?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 7",
+          "B. 8",
+          "C. 9",
+          "D. 6"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 8\n📝 Dịch: 5 + 3 bằng mấy?\n👉 5 + 3 = 8."
+      },
+      {
+        "id": 2,
+        "question": "What is 12 + 6?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 16",
+          "B. 17",
+          "C. 18",
+          "D. 19"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 18\n📝 Dịch: 12 + 6 bằng mấy?\n👉 12 + 6 = 18."
+      },
+      {
+        "id": 3,
+        "question": "What is 25 + 10?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 30",
+          "B. 45",
+          "C. 36",
+          "D. 35"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 35\n📝 Dịch: 25 + 10 bằng mấy?\n👉 25 + 10 = 35."
+      },
+      {
+        "id": 4,
+        "question": "What is 40 + 30?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 70",
+          "B. 60",
+          "C. 80",
+          "D. 43"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 70\n📝 Dịch: 40 + 30 bằng mấy?\n👉 40 + 30 = 70."
+      },
+      {
+        "id": 5,
+        "question": "What is 36 + 12?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 46",
+          "B. 48",
+          "C. 38",
+          "D. 47"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 48\n📝 Dịch: 36 + 12 bằng mấy?\n👉 36 + 12 = 48."
+      },
+      {
+        "id": 6,
+        "question": "What is 9 - 4?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 5",
+          "B. 4",
+          "C. 6",
+          "D. 13"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 5\n📝 Dịch: 9 - 4 bằng mấy?\n👉 9 - 4 = 5."
+      },
+      {
+        "id": 7,
+        "question": "What is 15 - 8?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 6",
+          "B. 8",
+          "C. 23",
+          "D. 7"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 7\n📝 Dịch: 15 - 8 bằng mấy?\n👉 15 - 8 = 7."
+      },
+      {
+        "id": 8,
+        "question": "What is 20 - 5?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 25",
+          "B. 14",
+          "C. 15",
+          "D. 16"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 15\n📝 Dịch: 20 - 5 bằng mấy?\n👉 20 - 5 = 15."
+      },
+      {
+        "id": 9,
+        "question": "What is 50 - 20?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 70",
+          "B. 30",
+          "C. 40",
+          "D. 20"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 30\n📝 Dịch: 50 - 20 bằng mấy?\n👉 50 - 20 = 30."
+      },
+      {
+        "id": 10,
+        "question": "What is 64 - 11?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 75",
+          "B. 54",
+          "C. 53",
+          "D. 52"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 53\n📝 Dịch: 64 - 11 bằng mấy?\n👉 64 - 11 = 53."
+      },
+      {
+        "id": 11,
+        "question": "What is 2 x 3?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 6",
+          "B. 5",
+          "C. 8",
+          "D. 9"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 6\n📝 Dịch: 2 x 3 bằng mấy?\n👉 2 x 3 = 6 (hai nhân ba)."
+      },
+      {
+        "id": 12,
+        "question": "What is 2 x 5?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 7",
+          "B. 12",
+          "C. 25",
+          "D. 10"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 10\n📝 Dịch: 2 x 5 bằng mấy?\n👉 2 x 5 = 10."
+      },
+      {
+        "id": 13,
+        "question": "What is 5 x 2?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 7",
+          "B. 52",
+          "C. 12",
+          "D. 10"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 10\n📝 Dịch: 5 x 2 bằng mấy?\n👉 5 x 2 = 10."
+      },
+      {
+        "id": 14,
+        "question": "What is 5 x 4?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 9",
+          "B. 25",
+          "C. 20",
+          "D. 15"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 20\n📝 Dịch: 5 x 4 bằng mấy?\n👉 5 x 4 = 20."
+      },
+      {
+        "id": 15,
+        "question": "What is 10 x 3?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 13",
+          "B. 30",
+          "C. 33",
+          "D. 20"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 30\n📝 Dịch: 10 x 3 bằng mấy?\n👉 10 x 3 = 30."
+      },
+      {
+        "id": 16,
+        "question": "What is 2 x 8?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 16",
+          "B. 10",
+          "C. 14",
+          "D. 18"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 16\n📝 Dịch: 2 x 8 bằng mấy?\n👉 2 x 8 = 16."
+      },
+      {
+        "id": 17,
+        "question": "What is 10 divided by 2?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 8",
+          "B. 12",
+          "C. 20",
+          "D. 5"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 5\n📝 Dịch: 10 chia 2 bằng mấy?\n👉 10 : 2 = 5."
+      },
+      {
+        "id": 18,
+        "question": "What is 12 divided by 3?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 9",
+          "B. 4",
+          "C. 15",
+          "D. 3"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 4\n📝 Dịch: 12 chia 3 bằng mấy?\n👉 12 : 3 = 4."
+      },
+      {
+        "id": 19,
+        "question": "What is 20 divided by 5?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 15",
+          "B. 25",
+          "C. 4",
+          "D. 5"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 4\n📝 Dịch: 20 chia 5 bằng mấy?\n👉 20 : 5 = 4."
+      },
+      {
+        "id": 20,
+        "question": "What is 8 divided by 2?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 4",
+          "B. 6",
+          "C. 16",
+          "D. 10"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 4\n📝 Dịch: 8 chia 2 bằng mấy?\n👉 8 : 2 = 4."
+      },
+      {
+        "id": 21,
+        "question": "Which number comes after 19?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 18",
+          "B. 20",
+          "C. 21",
+          "D. 10"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 20\n📝 Dịch: Số nào đứng sau số 19?\n👉 Sau 19 là 20."
+      },
+      {
+        "id": 22,
+        "question": "Which number comes before 40?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 39",
+          "B. 41",
+          "C. 30",
+          "D. 49"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 39\n📝 Dịch: Số nào đứng trước số 40?\n👉 Trước 40 là 39."
+      },
+      {
+        "id": 23,
+        "question": "What is the next number? 2, 4, 6, 8, ...",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 9",
+          "B. 12",
+          "C. 7",
+          "D. 10"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 10\n📝 Dịch: Số tiếp theo là số nào? 2, 4, 6, 8, ...\n👉 Dãy số tăng thêm 2, nên số tiếp theo là 10."
+      },
+      {
+        "id": 24,
+        "question": "What is the next number? 5, 10, 15, 20, ...",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 30",
+          "B. 21",
+          "C. 25",
+          "D. 35"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 25\n📝 Dịch: Số tiếp theo là số nào? 5, 10, 15, 20, ...\n👉 Dãy số tăng thêm 5, nên số tiếp theo là 25."
+      },
+      {
+        "id": 25,
+        "question": "What is the next number? 10, 20, 30, 40, ...",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 45",
+          "B. 60",
+          "C. 41",
+          "D. 50"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 50\n📝 Dịch: Số tiếp theo là số nào? 10, 20, 30, 40, ...\n👉 Dãy số tăng thêm 10, nên số tiếp theo là 50."
+      },
+      {
+        "id": 26,
+        "question": "What is the missing number? 1, 2, 3, __, 5",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 4",
+          "B. 6",
+          "C. 7",
+          "D. 0"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 4\n📝 Dịch: Số còn thiếu là số nào? 1, 2, 3, __, 5\n👉 Số còn thiếu là 4."
+      },
+      {
+        "id": 27,
+        "question": "What is the missing number? 10, 9, 8, __, 6",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 5",
+          "B. 9",
+          "C. 7",
+          "D. 4"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 7\n📝 Dịch: Số còn thiếu là số nào? 10, 9, 8, __, 6\n👉 Dãy số giảm dần, số còn thiếu là 7."
+      },
+      {
+        "id": 28,
+        "question": "Which number is bigger, 45 or 54?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 45",
+          "B. 54",
+          "C. 44",
+          "D. 50"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 54\n📝 Dịch: Số nào lớn hơn, 45 hay 54?\n👉 54 lớn hơn 45."
+      },
+      {
+        "id": 29,
+        "question": "Which number is smaller, 31 or 13?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 31",
+          "B. 13",
+          "C. 30",
+          "D. 33"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 13\n📝 Dịch: Số nào nhỏ hơn, 31 hay 13?\n👉 13 nhỏ hơn 31."
+      },
+      {
+        "id": 30,
+        "question": "Which sign is correct? 8 __ 5",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. >",
+          "B. <",
+          "C. =",
+          "D. +"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. >\n📝 Dịch: Dấu nào đúng? 8 __ 5\n👉 8 lớn hơn 5, nên dùng dấu >."
+      },
+      {
+        "id": 31,
+        "question": "Which sign is correct? 3 __ 9",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. >",
+          "B. =",
+          "C. <",
+          "D. -"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. <\n📝 Dịch: Dấu nào đúng? 3 __ 9\n👉 3 nhỏ hơn 9, nên dùng dấu <."
+      },
+      {
+        "id": 32,
+        "question": "Which number is even?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 7",
+          "B. 9",
+          "C. 5",
+          "D. 8"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 8\n📝 Dịch: Số nào là số chẵn?\n👉 8 là số chẵn (chia hết cho 2)."
+      },
+      {
+        "id": 33,
+        "question": "Which number is odd?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 6",
+          "B. 8",
+          "C. 10",
+          "D. 7"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. 7\n📝 Dịch: Số nào là số lẻ?\n👉 7 là số lẻ."
+      },
+      {
+        "id": 34,
+        "question": "What is the number after 'ninety-nine'?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ninety",
+          "B. One hundred",
+          "C. One thousand",
+          "D. Ninety-eight"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. One hundred\n📝 Dịch: Số nào đứng sau chín mươi chín?\n👉 Sau 99 là 100 (one hundred)."
+      },
+      {
+        "id": 35,
+        "question": "How do we say 42?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Forty-two",
+          "B. Fourteen",
+          "C. Twenty-four",
+          "D. Forty-four"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Forty-two\n📝 Dịch: Số 42 đọc thế nào?\n👉 42 đọc là forty-two."
+      },
+      {
+        "id": 36,
+        "question": "How do we say 15?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Fifty",
+          "B. Five",
+          "C. Fifteen",
+          "D. Fourteen"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Fifteen\n📝 Dịch: Số 15 đọc thế nào?\n👉 15 đọc là fifteen."
+      },
+      {
+        "id": 37,
+        "question": "What is the tens digit in 36?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 6",
+          "B. 9",
+          "C. 3",
+          "D. 2"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. 3\n📝 Dịch: Chữ số hàng chục của 36 là số nào?\n👉 36 có 3 chục và 6 đơn vị."
+      },
+      {
+        "id": 38,
+        "question": "In the line \"cat, dog, pig, hen\", which animal is 3rd?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Cat",
+          "B. Dog",
+          "C. Hen",
+          "D. Pig"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Pig\n📝 Dịch: Trong hàng \"cat, dog, pig, hen\", con nào đứng thứ 3?\n👉 Thứ nhất là cat, thứ hai là dog, thứ ba là pig."
+      },
+      {
+        "id": 39,
+        "question": "Tom has 4 apples. Mai gives him 3 more. How many apples does he have now?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 1",
+          "B. 7",
+          "C. 6",
+          "D. 8"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 7\n📝 Dịch: Tom có 4 quả táo. Mai cho thêm 3 quả. Bây giờ Tom có mấy quả?\n👉 4 + 3 = 7 quả táo."
+      },
+      {
+        "id": 40,
+        "question": "There are 10 birds. 4 fly away. How many birds are left?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 6",
+          "B. 14",
+          "C. 5",
+          "D. 4"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. 6\n📝 Dịch: Có 10 con chim. 4 con bay đi. Còn lại mấy con?\n👉 10 - 4 = 6 con."
+      },
+      {
+        "id": 41,
+        "question": "There are 5 bags. Each bag has 2 books. How many books are there?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. 7",
+          "B. 10",
+          "C. 52",
+          "D. 3"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. 10\n📝 Dịch: Có 5 cái cặp. Mỗi cặp có 2 quyển sách. Có tất cả mấy quyển?\n👉 5 x 2 = 10 quyển sách."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Shapes",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 42,
+        "question": "How many sides does a triangle have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Four",
+          "B. Five",
+          "C. Two",
+          "D. Three"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Three\n📝 Dịch: Hình tam giác có mấy cạnh?\n👉 Hình tam giác có 3 cạnh."
+      },
+      {
+        "id": 43,
+        "question": "How many sides does a square have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Three",
+          "B. Five",
+          "C. Four",
+          "D. Six"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Four\n📝 Dịch: Hình vuông có mấy cạnh?\n👉 Hình vuông có 4 cạnh."
+      },
+      {
+        "id": 44,
+        "question": "How many sides does a rectangle have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Four",
+          "B. Three",
+          "C. Five",
+          "D. Two"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Four\n📝 Dịch: Hình chữ nhật có mấy cạnh?\n👉 Hình chữ nhật có 4 cạnh."
+      },
+      {
+        "id": 45,
+        "question": "How many sides does a circle have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. One",
+          "B. Two",
+          "C. None",
+          "D. Four"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. None\n📝 Dịch: Hình tròn có mấy cạnh?\n👉 Hình tròn không có cạnh nào."
+      },
+      {
+        "id": 46,
+        "question": "How many sides does a pentagon have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Five",
+          "B. Four",
+          "C. Six",
+          "D. Three"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Five\n📝 Dịch: Hình ngũ giác có mấy cạnh?\n👉 Ngũ giác (pentagon) có 5 cạnh."
+      },
+      {
+        "id": 47,
+        "question": "How many sides does a hexagon have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Five",
+          "B. Seven",
+          "C. Eight",
+          "D. Six"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Six\n📝 Dịch: Hình lục giác có mấy cạnh?\n👉 Lục giác (hexagon) có 6 cạnh."
+      },
+      {
+        "id": 48,
+        "question": "How many corners does a triangle have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Four",
+          "B. Three",
+          "C. Two",
+          "D. Five"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Three\n📝 Dịch: Hình tam giác có mấy góc?\n👉 Hình tam giác có 3 góc."
+      },
+      {
+        "id": 49,
+        "question": "How many corners does a square have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Three",
+          "B. Four",
+          "C. Zero",
+          "D. Five"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Four\n📝 Dịch: Hình vuông có mấy góc?\n👉 Hình vuông có 4 góc."
+      },
+      {
+        "id": 50,
+        "question": "Which shape has no corners?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A triangle",
+          "C. A circle",
+          "D. A rectangle"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A circle\n📝 Dịch: Hình nào không có góc?\n👉 Hình tròn không có góc."
+      },
+      {
+        "id": 51,
+        "question": "Which shape has four equal sides?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A rectangle",
+          "C. A triangle",
+          "D. A circle"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A square\n📝 Dịch: Hình nào có 4 cạnh bằng nhau?\n👉 Hình vuông có 4 cạnh bằng nhau."
+      },
+      {
+        "id": 52,
+        "question": "Which shape has three sides?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A circle",
+          "C. An oval",
+          "D. A triangle"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A triangle\n📝 Dịch: Hình nào có 3 cạnh?\n👉 Hình tam giác có 3 cạnh."
+      },
+      {
+        "id": 53,
+        "question": "Which shape looks like a door?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A circle",
+          "B. A rectangle",
+          "C. A triangle",
+          "D. A star"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A rectangle\n📝 Dịch: Hình nào giống cánh cửa?\n👉 Cánh cửa có hình chữ nhật."
+      },
+      {
+        "id": 54,
+        "question": "Which shape looks like a pizza slice?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A circle",
+          "C. A heart",
+          "D. A triangle"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A triangle\n📝 Dịch: Hình nào giống miếng pizza?\n👉 Miếng pizza có hình tam giác."
+      },
+      {
+        "id": 55,
+        "question": "Which shape looks like a clock?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A circle",
+          "B. A square",
+          "C. A triangle",
+          "D. A rectangle"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A circle\n📝 Dịch: Hình nào giống cái đồng hồ treo tường?\n👉 Đồng hồ treo tường thường có hình tròn."
+      },
+      {
+        "id": 56,
+        "question": "Which shape looks like an egg?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A triangle",
+          "C. An oval",
+          "D. A star"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. An oval\n📝 Dịch: Hình nào giống quả trứng?\n👉 Quả trứng có hình bầu dục (oval)."
+      },
+      {
+        "id": 57,
+        "question": "Which shape looks like a window?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A circle",
+          "C. A heart",
+          "D. A star"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A square\n📝 Dịch: Hình nào giống cửa sổ?\n👉 Cửa sổ thường có hình vuông."
+      },
+      {
+        "id": 58,
+        "question": "Which shape has two long sides and two short sides?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A circle",
+          "C. A rectangle",
+          "D. A triangle"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A rectangle\n📝 Dịch: Hình nào có 2 cạnh dài và 2 cạnh ngắn?\n👉 Hình chữ nhật có 2 cạnh dài, 2 cạnh ngắn."
+      },
+      {
+        "id": 59,
+        "question": "Which shape has a round, flat face and is like a coin?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A circle",
+          "C. A triangle",
+          "D. A cube"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A circle\n📝 Dịch: Hình nào tròn và dẹt như đồng xu?\n👉 Đồng xu có hình tròn."
+      },
+      {
+        "id": 60,
+        "question": "What shape is a ball?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cube",
+          "B. A cone",
+          "C. A triangle",
+          "D. A sphere"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A sphere\n📝 Dịch: Quả bóng có dạng hình gì?\n👉 Quả bóng có dạng hình cầu (sphere)."
+      },
+      {
+        "id": 61,
+        "question": "What shape is a dice?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cube",
+          "B. A sphere",
+          "C. A cone",
+          "D. A circle"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A cube\n📝 Dịch: Con xúc xắc có dạng hình gì?\n👉 Con xúc xắc có dạng hình lập phương (cube)."
+      },
+      {
+        "id": 62,
+        "question": "What shape is an ice cream cone?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cube",
+          "B. A sphere",
+          "C. A square",
+          "D. A cone"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A cone\n📝 Dịch: Cây kem ốc quế có dạng hình gì?\n👉 Ốc quế có dạng hình nón (cone)."
+      },
+      {
+        "id": 63,
+        "question": "What shape is a can of cola?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cube",
+          "B. A cone",
+          "C. A cylinder",
+          "D. A sphere"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A cylinder\n📝 Dịch: Lon nước ngọt có dạng hình gì?\n👉 Lon nước có dạng hình trụ (cylinder)."
+      },
+      {
+        "id": 64,
+        "question": "Which solid shape can roll and has no flat face?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cube",
+          "B. A sphere",
+          "C. A box",
+          "D. A pyramid"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A sphere\n📝 Dịch: Hình khối nào lăn được và không có mặt phẳng?\n👉 Hình cầu lăn được và không có mặt phẳng."
+      },
+      {
+        "id": 65,
+        "question": "How many faces does a cube have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Four",
+          "B. Eight",
+          "C. Six",
+          "D. Two"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Six\n📝 Dịch: Hình lập phương có mấy mặt?\n👉 Hình lập phương có 6 mặt."
+      },
+      {
+        "id": 66,
+        "question": "Which one is a flat shape?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cube",
+          "B. A square",
+          "C. A sphere",
+          "D. A cone"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A square\n📝 Dịch: Hình nào là hình phẳng?\n👉 Hình vuông là hình phẳng."
+      },
+      {
+        "id": 67,
+        "question": "Which one is a solid shape?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A square",
+          "B. A circle",
+          "C. A triangle",
+          "D. A cube"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A cube\n📝 Dịch: Hình nào là hình khối?\n👉 Hình lập phương là hình khối."
+      },
+      {
+        "id": 68,
+        "question": "What shape is a box of tissues?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cuboid",
+          "B. A sphere",
+          "C. A cone",
+          "D. A circle"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A cuboid\n📝 Dịch: Hộp khăn giấy có dạng hình gì?\n👉 Hộp khăn giấy có dạng hình hộp chữ nhật (cuboid)."
+      },
+      {
+        "id": 69,
+        "question": "What shape is the top of a table in the classroom?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A rectangle",
+          "B. A circle",
+          "C. A triangle",
+          "D. A star"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A rectangle\n📝 Dịch: Mặt bàn học thường có hình gì?\n👉 Mặt bàn học thường là hình chữ nhật."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Nature",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 70,
+        "question": "Where do fish live?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. On a tree",
+          "B. In the sky",
+          "C. In water",
+          "D. Under the ground"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. In water\n📝 Dịch: Cá sống ở đâu?\n👉 Cá sống dưới nước."
+      },
+      {
+        "id": 71,
+        "question": "Where do birds make their nests?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In the sea",
+          "B. In the ground",
+          "C. In a river",
+          "D. In trees"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. In trees\n📝 Dịch: Chim làm tổ ở đâu?\n👉 Chim làm tổ trên cây."
+      },
+      {
+        "id": 72,
+        "question": "Where does a rabbit live?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In a nest",
+          "B. In a burrow",
+          "C. In the sea",
+          "D. In a tree"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. In a burrow\n📝 Dịch: Thỏ sống ở đâu?\n👉 Thỏ sống trong hang."
+      },
+      {
+        "id": 73,
+        "question": "Where do bees live?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In a nest",
+          "B. In a pond",
+          "C. In a hive",
+          "D. In a cave"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. In a hive\n📝 Dịch: Ong sống ở đâu?\n👉 Ong sống trong tổ ong (hive)."
+      },
+      {
+        "id": 74,
+        "question": "Where does a monkey live?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In the sea",
+          "B. In a forest",
+          "C. In a desert",
+          "D. In a pond"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. In a forest\n📝 Dịch: Khỉ sống ở đâu?\n👉 Khỉ sống trong rừng."
+      },
+      {
+        "id": 75,
+        "question": "Where does a camel live?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In the ocean",
+          "B. In a pond",
+          "C. In the Arctic",
+          "D. In a desert"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. In a desert\n📝 Dịch: Lạc đà sống ở đâu?\n👉 Lạc đà sống ở sa mạc."
+      },
+      {
+        "id": 76,
+        "question": "Where does a polar bear live?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In the Arctic",
+          "B. In a desert",
+          "C. In a jungle",
+          "D. In a farm"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. In the Arctic\n📝 Dịch: Gấu Bắc cực sống ở đâu?\n👉 Gấu Bắc cực sống ở vùng Bắc Cực lạnh giá."
+      },
+      {
+        "id": 77,
+        "question": "Where does a cow live on a farm?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In a nest",
+          "B. In a pond",
+          "C. In a cave",
+          "D. In a barn"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. In a barn\n📝 Dịch: Bò ở trong trang trại sống ở đâu?\n👉 Bò sống trong chuồng (barn)."
+      },
+      {
+        "id": 78,
+        "question": "Where do frogs lay their eggs?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In water",
+          "B. On a tree",
+          "C. In the sand",
+          "D. In a nest"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. In water\n📝 Dịch: Ếch đẻ trứng ở đâu?\n👉 Ếch đẻ trứng trong nước."
+      },
+      {
+        "id": 79,
+        "question": "Which animal can fly?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A fish",
+          "B. A bird",
+          "C. A cow",
+          "D. A dog"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A bird\n📝 Dịch: Con vật nào bay được?\n👉 Chim biết bay."
+      },
+      {
+        "id": 80,
+        "question": "Which animal lives in the sea?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cat",
+          "B. A horse",
+          "C. A whale",
+          "D. A chicken"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A whale\n📝 Dịch: Con vật nào sống ở biển?\n👉 Cá voi sống ở biển."
+      },
+      {
+        "id": 81,
+        "question": "Which animal gives us milk?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pig",
+          "B. A cow",
+          "C. A duck",
+          "D. A fish"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A cow\n📝 Dịch: Con vật nào cho chúng ta sữa?\n👉 Bò cho chúng ta sữa."
+      },
+      {
+        "id": 82,
+        "question": "Which animal gives us eggs?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cow",
+          "B. A dog",
+          "C. A hen",
+          "D. A cat"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A hen\n📝 Dịch: Con vật nào cho chúng ta trứng?\n👉 Gà mái đẻ trứng."
+      },
+      {
+        "id": 83,
+        "question": "What do plants need to grow?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Water and sunlight",
+          "B. Plastic and paper",
+          "C. Milk and juice",
+          "D. Stones and sand"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Water and sunlight\n📝 Dịch: Cây cần gì để lớn lên?\n👉 Cây cần nước và ánh nắng mặt trời."
+      },
+      {
+        "id": 84,
+        "question": "Which part of a plant is usually under the ground?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Leaves",
+          "B. Flowers",
+          "C. Fruit",
+          "D. Roots"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Roots\n📝 Dịch: Bộ phận nào của cây thường ở dưới đất?\n👉 Rễ cây ở dưới đất."
+      },
+      {
+        "id": 85,
+        "question": "Which part of a plant holds it up?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The root",
+          "B. The stem",
+          "C. The seed",
+          "D. The fruit"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. The stem\n📝 Dịch: Bộ phận nào giữ cho cây đứng thẳng?\n👉 Thân cây giữ cho cây đứng vững."
+      },
+      {
+        "id": 86,
+        "question": "Which part of a plant takes in water from the soil?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The leaves",
+          "B. The flower",
+          "C. The roots",
+          "D. The fruit"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. The roots\n📝 Dịch: Bộ phận nào của cây hút nước từ đất?\n👉 Rễ cây hút nước từ đất."
+      },
+      {
+        "id": 87,
+        "question": "Which part of a plant makes food from sunlight?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The leaves",
+          "B. The roots",
+          "C. The seeds",
+          "D. The stem"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. The leaves\n📝 Dịch: Bộ phận nào của cây tạo thức ăn nhờ ánh sáng?\n👉 Lá cây tạo thức ăn từ ánh sáng mặt trời."
+      },
+      {
+        "id": 88,
+        "question": "Which part of a plant is often colourful and smells nice?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The root",
+          "B. The stem",
+          "C. The soil",
+          "D. The flower"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. The flower\n📝 Dịch: Bộ phận nào của cây thường nhiều màu và thơm?\n👉 Hoa thường nhiều màu và có mùi thơm."
+      },
+      {
+        "id": 89,
+        "question": "What grows from a seed?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A rock",
+          "B. A toy",
+          "C. A plant",
+          "D. A cloud"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A plant\n📝 Dịch: Từ hạt giống mọc ra cái gì?\n👉 Từ hạt giống mọc ra cây."
+      },
+      {
+        "id": 90,
+        "question": "What does a seed need to grow?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Plastic",
+          "B. Water",
+          "C. Sugar",
+          "D. Paper"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Water\n📝 Dịch: Hạt giống cần gì để nảy mầm?\n👉 Hạt giống cần nước, đất và ánh nắng."
+      },
+      {
+        "id": 91,
+        "question": "What comes out of an egg?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A puppy",
+          "B. A kitten",
+          "C. A calf",
+          "D. A chick"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A chick\n📝 Dịch: Từ quả trứng gà nở ra con gì?\n👉 Từ trứng gà nở ra gà con (chick)."
+      },
+      {
+        "id": 92,
+        "question": "What does a caterpillar become?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A butterfly",
+          "B. A bee",
+          "C. A bird",
+          "D. A frog"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A butterfly\n📝 Dịch: Sâu bướm trở thành con gì?\n👉 Sâu bướm biến thành bướm."
+      },
+      {
+        "id": 93,
+        "question": "What does a tadpole become?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A fish",
+          "B. A snake",
+          "C. A bird",
+          "D. A frog"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A frog\n📝 Dịch: Nòng nọc trở thành con gì?\n👉 Nòng nọc lớn lên thành ếch."
+      },
+      {
+        "id": 94,
+        "question": "What is a baby dog called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A kitten",
+          "B. A puppy",
+          "C. A chick",
+          "D. A calf"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A puppy\n📝 Dịch: Con của chó gọi là gì?\n👉 Chó con là puppy."
+      },
+      {
+        "id": 95,
+        "question": "What is a baby cat called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A puppy",
+          "B. A duckling",
+          "C. A kitten",
+          "D. A lamb"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A kitten\n📝 Dịch: Con của mèo gọi là gì?\n👉 Mèo con là kitten."
+      },
+      {
+        "id": 96,
+        "question": "What is a baby cow called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A calf",
+          "B. A lamb",
+          "C. A kid",
+          "D. A cub"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A calf\n📝 Dịch: Con của bò gọi là gì?\n👉 Bê con là calf."
+      },
+      {
+        "id": 97,
+        "question": "What is a baby duck called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A chick",
+          "B. A puppy",
+          "C. A duckling",
+          "D. A cub"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A duckling\n📝 Dịch: Con của vịt gọi là gì?\n👉 Vịt con là duckling."
+      },
+      {
+        "id": 98,
+        "question": "Which season is the hottest?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Summer",
+          "B. Winter",
+          "C. Spring",
+          "D. Autumn"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Summer\n📝 Dịch: Mùa nào nóng nhất?\n👉 Mùa hè (summer) nóng nhất."
+      },
+      {
+        "id": 99,
+        "question": "Which season is the coldest?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Summer",
+          "B. Spring",
+          "C. Autumn",
+          "D. Winter"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Winter\n📝 Dịch: Mùa nào lạnh nhất?\n👉 Mùa đông (winter) lạnh nhất."
+      },
+      {
+        "id": 100,
+        "question": "In which season do flowers bloom?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Winter",
+          "B. Spring",
+          "C. Summer",
+          "D. Autumn"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Spring\n📝 Dịch: Hoa nở nhiều vào mùa nào?\n👉 Hoa nở nhiều vào mùa xuân (spring)."
+      },
+      {
+        "id": 101,
+        "question": "What falls from the clouds when it is rainy?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Snow",
+          "B. Sand",
+          "C. Leaves",
+          "D. Rain"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Rain\n📝 Dịch: Khi trời mưa, từ mây rơi xuống cái gì?\n👉 Mưa rơi từ mây xuống."
+      },
+      {
+        "id": 102,
+        "question": "What do we wear on a rainy day?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A raincoat",
+          "B. A swimsuit",
+          "C. A scarf",
+          "D. Shorts"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A raincoat\n📝 Dịch: Ngày mưa chúng ta mặc gì?\n👉 Ngày mưa chúng ta mặc áo mưa (raincoat)."
+      },
+      {
+        "id": 103,
+        "question": "What do we use when it is sunny?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A heater",
+          "B. A blanket",
+          "C. A hat",
+          "D. Boots"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A hat\n📝 Dịch: Ngày nắng chúng ta dùng gì?\n👉 Ngày nắng chúng ta đội mũ."
+      },
+      {
+        "id": 104,
+        "question": "How can we help the environment?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Throw rubbish on the street",
+          "B. Put rubbish in the bin",
+          "C. Waste water",
+          "D. Cut down all trees"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Put rubbish in the bin\n📝 Dịch: Làm sao để bảo vệ môi trường?\n👉 Bỏ rác vào thùng rác để giữ môi trường sạch."
+      },
+      {
+        "id": 105,
+        "question": "What should we do to save water?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Leave the tap on",
+          "B. Play with water",
+          "C. Turn off the tap",
+          "D. Wash the street"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Turn off the tap\n📝 Dịch: Chúng ta nên làm gì để tiết kiệm nước?\n👉 Tắt vòi nước khi không dùng."
+      },
+      {
+        "id": 106,
+        "question": "What should we do with old paper and bottles?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Burn them",
+          "B. Recycle them",
+          "C. Throw them in the river",
+          "D. Bury them in the park"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Recycle them\n📝 Dịch: Chúng ta nên làm gì với giấy và chai cũ?\n👉 Chúng ta nên tái chế (recycle) chúng."
+      },
+      {
+        "id": 107,
+        "question": "What do trees give us?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Shade and fresh air",
+          "B. Plastic",
+          "C. Smoke",
+          "D. Noise"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Shade and fresh air\n📝 Dịch: Cây xanh cho chúng ta điều gì?\n👉 Cây cho bóng mát và không khí trong lành."
+      },
+      {
+        "id": 108,
+        "question": "Which animal lives on a farm?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A lion",
+          "B. A shark",
+          "C. A penguin",
+          "D. A pig"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A pig\n📝 Dịch: Con vật nào sống ở trang trại?\n👉 Lợn sống ở trang trại."
+      },
+      {
+        "id": 109,
+        "question": "Which animal lives in the jungle?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A tiger",
+          "B. A cow",
+          "C. A hen",
+          "D. A goldfish"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A tiger\n📝 Dịch: Con vật nào sống trong rừng rậm?\n👉 Hổ sống trong rừng."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "text": "Body",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 110,
+        "question": "What do we use to see?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ears",
+          "B. Nose",
+          "C. Hands",
+          "D. Eyes"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Eyes\n📝 Dịch: Chúng ta dùng gì để nhìn?\n👉 Chúng ta nhìn bằng mắt."
+      },
+      {
+        "id": 111,
+        "question": "What do we use to hear?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Eyes",
+          "B. Ears",
+          "C. Nose",
+          "D. Mouth"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Ears\n📝 Dịch: Chúng ta dùng gì để nghe?\n👉 Chúng ta nghe bằng tai."
+      },
+      {
+        "id": 112,
+        "question": "What do we use to smell?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Eyes",
+          "B. Ears",
+          "C. Nose",
+          "D. Hands"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Nose\n📝 Dịch: Chúng ta dùng gì để ngửi?\n👉 Chúng ta ngửi bằng mũi."
+      },
+      {
+        "id": 113,
+        "question": "What do we use to taste food?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Tongue",
+          "B. Ears",
+          "C. Eyes",
+          "D. Hands"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Tongue\n📝 Dịch: Chúng ta dùng gì để nếm thức ăn?\n👉 Chúng ta nếm bằng lưỡi."
+      },
+      {
+        "id": 114,
+        "question": "What do we use to touch things?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ears",
+          "B. Eyes",
+          "C. Nose",
+          "D. Hands"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Hands\n📝 Dịch: Chúng ta dùng gì để chạm vào đồ vật?\n👉 Chúng ta chạm bằng tay (da)."
+      },
+      {
+        "id": 115,
+        "question": "What do we use to walk?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Arms",
+          "B. Ears",
+          "C. Legs",
+          "D. Eyes"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Legs\n📝 Dịch: Chúng ta dùng gì để đi bộ?\n👉 Chúng ta đi bằng chân."
+      },
+      {
+        "id": 116,
+        "question": "What do we use to eat?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ears",
+          "B. Mouth",
+          "C. Nose",
+          "D. Elbows"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Mouth\n📝 Dịch: Chúng ta dùng gì để ăn?\n👉 Chúng ta ăn bằng miệng."
+      },
+      {
+        "id": 117,
+        "question": "What do we use to write?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Feet",
+          "B. Ears",
+          "C. Hands",
+          "D. Knees"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Hands\n📝 Dịch: Chúng ta dùng gì để viết?\n👉 Chúng ta viết bằng tay."
+      },
+      {
+        "id": 118,
+        "question": "What do we use to kick a ball?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Hands",
+          "B. Ears",
+          "C. Eyes",
+          "D. Feet"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Feet\n📝 Dịch: Chúng ta dùng gì để đá bóng?\n👉 Chúng ta đá bóng bằng chân."
+      },
+      {
+        "id": 119,
+        "question": "What do we use to chew food?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Teeth",
+          "B. Nails",
+          "C. Hair",
+          "D. Ears"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Teeth\n📝 Dịch: Chúng ta dùng gì để nhai thức ăn?\n👉 Chúng ta nhai thức ăn bằng răng."
+      },
+      {
+        "id": 120,
+        "question": "What is on the top of your head?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Toes",
+          "B. Hair",
+          "C. Knees",
+          "D. Elbows"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Hair\n📝 Dịch: Trên đỉnh đầu bạn có gì?\n👉 Trên đầu có tóc."
+      },
+      {
+        "id": 121,
+        "question": "Which part of the body helps us think?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Brain",
+          "B. Knee",
+          "C. Nose",
+          "D. Finger"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Brain\n📝 Dịch: Bộ phận nào giúp chúng ta suy nghĩ?\n👉 Não giúp chúng ta suy nghĩ."
+      },
+      {
+        "id": 122,
+        "question": "Which part of the body pumps blood?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Brain",
+          "B. Heart",
+          "C. Tooth",
+          "D. Hand"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Heart\n📝 Dịch: Bộ phận nào bơm máu đi khắp cơ thể?\n👉 Tim bơm máu đi khắp cơ thể."
+      },
+      {
+        "id": 123,
+        "question": "Which part of the body helps us breathe?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Knees",
+          "B. Hair",
+          "C. Lungs",
+          "D. Fingers"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Lungs\n📝 Dịch: Bộ phận nào giúp chúng ta thở?\n👉 Phổi giúp chúng ta thở."
+      },
+      {
+        "id": 124,
+        "question": "How many fingers are there on one hand?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Four",
+          "B. Six",
+          "C. Ten",
+          "D. Five"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Five\n📝 Dịch: Một bàn tay có mấy ngón?\n👉 Mỗi bàn tay có 5 ngón."
+      },
+      {
+        "id": 125,
+        "question": "How many toes do you have on two feet?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Five",
+          "B. Eight",
+          "C. Twenty",
+          "D. Ten"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Ten\n📝 Dịch: Hai bàn chân có tất cả mấy ngón?\n👉 Mỗi chân có 5 ngón, hai chân có 10 ngón."
+      },
+      {
+        "id": 126,
+        "question": "How many eyes do we have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Two",
+          "B. One",
+          "C. Three",
+          "D. Four"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Two\n📝 Dịch: Chúng ta có mấy con mắt?\n👉 Chúng ta có 2 mắt."
+      },
+      {
+        "id": 127,
+        "question": "How many ears do we have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. One",
+          "B. Three",
+          "C. Two",
+          "D. Four"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Two\n📝 Dịch: Chúng ta có mấy cái tai?\n👉 Chúng ta có 2 tai."
+      },
+      {
+        "id": 128,
+        "question": "Which part of the body is between your hand and your arm?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Knee",
+          "B. Wrist",
+          "C. Neck",
+          "D. Ankle"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Wrist\n📝 Dịch: Bộ phận nào nằm giữa bàn tay và cánh tay?\n👉 Cổ tay (wrist)."
+      },
+      {
+        "id": 129,
+        "question": "Which part of the body bends in the middle of your leg?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Knee",
+          "B. Elbow",
+          "C. Wrist",
+          "D. Neck"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Knee\n📝 Dịch: Bộ phận nào uốn cong ở giữa chân?\n👉 Đầu gối (knee)."
+      },
+      {
+        "id": 130,
+        "question": "Which part of the body bends in the middle of your arm?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Knee",
+          "B. Elbow",
+          "C. Ankle",
+          "D. Neck"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Elbow\n📝 Dịch: Bộ phận nào uốn cong ở giữa tay?\n👉 Khuỷu tay (elbow)."
+      },
+      {
+        "id": 131,
+        "question": "Which part of the body joins your head and your body?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Knee",
+          "B. Elbow",
+          "C. Ankle",
+          "D. Neck"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Neck\n📝 Dịch: Bộ phận nào nối đầu với thân?\n👉 Cổ nối đầu với thân."
+      },
+      {
+        "id": 132,
+        "question": "What covers our whole body?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Hair",
+          "B. Shoes",
+          "C. Skin",
+          "D. Nails"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Skin\n📝 Dịch: Cái gì bao phủ toàn bộ cơ thể?\n👉 Da bao phủ toàn bộ cơ thể."
+      },
+      {
+        "id": 133,
+        "question": "What do bones do?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. They help us see",
+          "B. They help us hear",
+          "C. They make us sleepy",
+          "D. They hold our body up"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. They hold our body up\n📝 Dịch: Xương có tác dụng gì?\n👉 Xương giúp nâng đỡ cơ thể."
+      },
+      {
+        "id": 134,
+        "question": "What should we do to keep our teeth healthy?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Brush them twice a day",
+          "B. Eat many sweets",
+          "C. Never brush them",
+          "D. Drink soda all day"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Brush them twice a day\n📝 Dịch: Làm gì để răng khỏe?\n👉 Đánh răng hai lần mỗi ngày."
+      },
+      {
+        "id": 135,
+        "question": "What should we do before we eat?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Run fast",
+          "B. Jump high",
+          "C. Wash our hands",
+          "D. Sing loudly"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Wash our hands\n📝 Dịch: Chúng ta nên làm gì trước khi ăn?\n👉 Rửa tay trước khi ăn."
+      },
+      {
+        "id": 136,
+        "question": "What should we do to stay healthy?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Eat only sweets",
+          "B. Eat fruit and vegetables",
+          "C. Stay up all night",
+          "D. Never exercise"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Eat fruit and vegetables\n📝 Dịch: Làm gì để giữ cơ thể khỏe mạnh?\n👉 Ăn nhiều rau và trái cây."
+      },
+      {
+        "id": 137,
+        "question": "How many hours should a child sleep at night?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. About two hours",
+          "B. About four hours",
+          "C. About ten hours",
+          "D. About one hour"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. About ten hours\n📝 Dịch: Trẻ em nên ngủ khoảng bao nhiêu giờ mỗi đêm?\n👉 Trẻ em nên ngủ khoảng 9–10 tiếng mỗi đêm."
+      },
+      {
+        "id": 138,
+        "question": "What do our eyes close to protect us from?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Sound",
+          "B. Water",
+          "C. Food",
+          "D. Dust"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Dust\n📝 Dịch: Mắt nhắm lại để bảo vệ khỏi cái gì?\n👉 Mắt nhắm lại để tránh bụi bẩn."
+      },
+      {
+        "id": 139,
+        "question": "Which sense do we use with our nose?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Sight",
+          "B. Smell",
+          "C. Hearing",
+          "D. Taste"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Smell\n📝 Dịch: Mũi giúp chúng ta có giác quan nào?\n👉 Mũi giúp chúng ta ngửi (smell)."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "text": "Time",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 140,
+        "question": "How many days are there in a week?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Seven",
+          "B. Five",
+          "C. Six",
+          "D. Eight"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Seven\n📝 Dịch: Một tuần có mấy ngày?\n👉 Một tuần có 7 ngày."
+      },
+      {
+        "id": 141,
+        "question": "How many months are there in a year?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ten",
+          "B. Twelve",
+          "C. Eleven",
+          "D. Thirteen"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Twelve\n📝 Dịch: Một năm có mấy tháng?\n👉 Một năm có 12 tháng."
+      },
+      {
+        "id": 142,
+        "question": "How many hours are there in a day?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Twelve",
+          "B. Sixty",
+          "C. Twenty-four",
+          "D. Seven"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Twenty-four\n📝 Dịch: Một ngày có mấy giờ?\n👉 Một ngày có 24 giờ."
+      },
+      {
+        "id": 143,
+        "question": "How many minutes are there in an hour?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Twenty",
+          "B. Thirty",
+          "C. One hundred",
+          "D. Sixty"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Sixty\n📝 Dịch: Một giờ có mấy phút?\n👉 Một giờ có 60 phút."
+      },
+      {
+        "id": 144,
+        "question": "How many days are there in a weekend?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Two",
+          "B. One",
+          "C. Three",
+          "D. Seven"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Two\n📝 Dịch: Cuối tuần có mấy ngày?\n👉 Cuối tuần có 2 ngày: thứ Bảy và Chủ nhật."
+      },
+      {
+        "id": 145,
+        "question": "What do we use to tell the time?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A ruler",
+          "B. A thermometer",
+          "C. A map",
+          "D. A clock"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A clock\n📝 Dịch: Chúng ta dùng gì để xem giờ?\n👉 Chúng ta xem giờ bằng đồng hồ."
+      },
+      {
+        "id": 146,
+        "question": "What do we use to see the days and months?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A calendar",
+          "B. A clock",
+          "C. A ruler",
+          "D. A compass"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A calendar\n📝 Dịch: Chúng ta dùng gì để xem ngày tháng?\n👉 Chúng ta xem ngày tháng trên lịch (calendar)."
+      },
+      {
+        "id": 147,
+        "question": "Which day comes after Monday?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Sunday",
+          "B. Tuesday",
+          "C. Wednesday",
+          "D. Friday"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Tuesday\n📝 Dịch: Thứ mấy đứng sau thứ Hai?\n👉 Sau thứ Hai là thứ Ba."
+      },
+      {
+        "id": 148,
+        "question": "Which day comes before Friday?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Saturday",
+          "B. Wednesday",
+          "C. Thursday",
+          "D. Sunday"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Thursday\n📝 Dịch: Thứ mấy đứng trước thứ Sáu?\n👉 Trước thứ Sáu là thứ Năm."
+      },
+      {
+        "id": 149,
+        "question": "Which day comes after Saturday?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Friday",
+          "B. Monday",
+          "C. Sunday",
+          "D. Tuesday"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Sunday\n📝 Dịch: Thứ mấy đứng sau thứ Bảy?\n👉 Sau thứ Bảy là Chủ nhật."
+      },
+      {
+        "id": 150,
+        "question": "Which is the first day of the week?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Monday",
+          "B. Friday",
+          "C. Wednesday",
+          "D. Saturday"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Monday\n📝 Dịch: Ngày nào là ngày đầu tuần?\n👉 Thứ Hai (Monday) là ngày đầu tuần."
+      },
+      {
+        "id": 151,
+        "question": "Which month comes after March?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. February",
+          "B. April",
+          "C. May",
+          "D. June"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. April\n📝 Dịch: Tháng nào đứng sau tháng Ba?\n👉 Sau March là April (tháng Tư)."
+      },
+      {
+        "id": 152,
+        "question": "Which month comes before December?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. January",
+          "B. October",
+          "C. September",
+          "D. November"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. November\n📝 Dịch: Tháng nào đứng trước tháng Mười Hai?\n👉 Trước December là November."
+      },
+      {
+        "id": 153,
+        "question": "What is the first month of the year?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. March",
+          "B. December",
+          "C. June",
+          "D. January"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. January\n📝 Dịch: Tháng đầu tiên của năm là tháng nào?\n👉 Tháng đầu năm là January (tháng Một)."
+      },
+      {
+        "id": 154,
+        "question": "What is the last month of the year?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. December",
+          "B. January",
+          "C. November",
+          "D. October"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. December\n📝 Dịch: Tháng cuối cùng của năm là tháng nào?\n👉 Tháng cuối năm là December (tháng Mười Hai)."
+      },
+      {
+        "id": 155,
+        "question": "Which month has the fewest days?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. January",
+          "B. February",
+          "C. March",
+          "D. April"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. February\n📝 Dịch: Tháng nào có ít ngày nhất?\n👉 Tháng Hai (February) có ít ngày nhất."
+      },
+      {
+        "id": 156,
+        "question": "Which meal do we have in the morning?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Dinner",
+          "B. Lunch",
+          "C. Breakfast",
+          "D. Supper"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Breakfast\n📝 Dịch: Chúng ta ăn bữa nào vào buổi sáng?\n👉 Bữa sáng (breakfast)."
+      },
+      {
+        "id": 157,
+        "question": "Which meal do we have at noon?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Breakfast",
+          "B. Dinner",
+          "C. A midnight snack",
+          "D. Lunch"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Lunch\n📝 Dịch: Chúng ta ăn bữa nào vào buổi trưa?\n👉 Bữa trưa (lunch)."
+      },
+      {
+        "id": 158,
+        "question": "Which meal do we have in the evening?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Dinner",
+          "B. Breakfast",
+          "C. Lunch",
+          "D. A snack"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Dinner\n📝 Dịch: Chúng ta ăn bữa nào vào buổi tối?\n👉 Bữa tối (dinner)."
+      },
+      {
+        "id": 159,
+        "question": "When do we usually go to bed?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In the morning",
+          "B. At night",
+          "C. At noon",
+          "D. In the afternoon"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. At night\n📝 Dịch: Chúng ta thường đi ngủ lúc nào?\n👉 Chúng ta đi ngủ vào buổi tối."
+      },
+      {
+        "id": 160,
+        "question": "When do we usually go to school?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. At midnight",
+          "B. At night",
+          "C. In the morning",
+          "D. At 3 a.m."
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. In the morning\n📝 Dịch: Chúng ta thường đến trường lúc nào?\n👉 Chúng ta thường đến trường vào buổi sáng."
+      },
+      {
+        "id": 161,
+        "question": "When can we see the sun?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. At night",
+          "B. At midnight",
+          "C. In the day",
+          "D. At bedtime"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. In the day\n📝 Dịch: Khi nào chúng ta thấy mặt trời?\n👉 Chúng ta thấy mặt trời vào ban ngày."
+      },
+      {
+        "id": 162,
+        "question": "When can we see the moon and stars?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. At noon",
+          "B. In the morning",
+          "C. In the afternoon",
+          "D. At night"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. At night\n📝 Dịch: Khi nào chúng ta thấy trăng và sao?\n👉 Chúng ta thấy trăng sao vào ban đêm."
+      },
+      {
+        "id": 163,
+        "question": "What time is it? The short hand is on 3 and the long hand is on 12.",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. It is three o'clock.",
+          "B. It is twelve o'clock.",
+          "C. It is half past three.",
+          "D. It is six o'clock."
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. It is three o'clock.\n📝 Dịch: Mấy giờ rồi? Kim ngắn chỉ số 3, kim dài chỉ số 12.\n👉 Đồng hồ chỉ 3 giờ đúng (three o'clock)."
+      },
+      {
+        "id": 164,
+        "question": "What time is it? The short hand is on 7 and the long hand is on 12.",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. It is twelve o'clock.",
+          "B. It is seven o'clock.",
+          "C. It is half past seven.",
+          "D. It is five o'clock."
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. It is seven o'clock.\n📝 Dịch: Mấy giờ rồi? Kim ngắn chỉ số 7, kim dài chỉ số 12.\n👉 Đồng hồ chỉ 7 giờ đúng (seven o'clock)."
+      },
+      {
+        "id": 165,
+        "question": "What time is it? The short hand is on 6 and the long hand is on 6.",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. It is half past six.",
+          "B. It is six o'clock.",
+          "C. It is half past twelve.",
+          "D. It is seven o'clock."
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. It is half past six.\n📝 Dịch: Mấy giờ rồi? Kim ngắn chỉ số 6, kim dài chỉ số 6.\n👉 Kim dài chỉ số 6 là rưỡi, nên đây là 6 giờ rưỡi (half past six)."
+      },
+      {
+        "id": 166,
+        "question": "Which clock hand is longer?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The hour hand",
+          "B. The minute hand",
+          "C. The second hand",
+          "D. The alarm hand"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. The minute hand\n📝 Dịch: Kim nào dài hơn?\n👉 Kim phút dài hơn kim giờ."
+      },
+      {
+        "id": 167,
+        "question": "If today is Wednesday, what day is tomorrow?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Tuesday",
+          "B. Friday",
+          "C. Thursday",
+          "D. Monday"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Thursday\n📝 Dịch: Nếu hôm nay là thứ Tư thì ngày mai là thứ mấy?\n👉 Sau thứ Tư là thứ Năm (Thursday)."
+      },
+      {
+        "id": 168,
+        "question": "What do we do first in the morning?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Go to bed",
+          "B. Have dinner",
+          "C. Watch the stars",
+          "D. Wake up"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Wake up\n📝 Dịch: Buổi sáng chúng ta làm gì đầu tiên?\n👉 Buổi sáng chúng ta thức dậy trước tiên."
+      },
+      {
+        "id": 169,
+        "question": "What do we usually do after school?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Go to bed",
+          "B. Do homework",
+          "C. Have breakfast",
+          "D. Wake up"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Do homework\n📝 Dịch: Sau giờ học chúng ta thường làm gì?\n👉 Sau giờ học chúng ta làm bài tập."
+      },
+      {
+        "id": 170,
+        "question": "Which season comes after spring?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Winter",
+          "B. Autumn",
+          "C. Summer",
+          "D. Spring"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Summer\n📝 Dịch: Mùa nào đến sau mùa xuân?\n👉 Sau mùa xuân là mùa hè."
+      },
+      {
+        "id": 171,
+        "question": "Which season comes after autumn?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Winter",
+          "B. Spring",
+          "C. Summer",
+          "D. Autumn"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Winter\n📝 Dịch: Mùa nào đến sau mùa thu?\n👉 Sau mùa thu là mùa đông."
+      },
+      {
+        "id": 172,
+        "question": "How many seasons are there in a year?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Two",
+          "B. Three",
+          "C. Five",
+          "D. Four"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Four\n📝 Dịch: Một năm có mấy mùa?\n👉 Một năm có 4 mùa: xuân, hè, thu, đông."
+      },
+      {
+        "id": 173,
+        "question": "What day is it? It is the day before Sunday.",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Monday",
+          "B. Friday",
+          "C. Tuesday",
+          "D. Saturday"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Saturday\n📝 Dịch: Hôm nay là thứ mấy? Đó là ngày trước Chủ nhật.\n👉 Ngày trước Chủ nhật là thứ Bảy."
+      },
+      {
+        "id": 174,
+        "question": "Which is longer?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A day",
+          "B. An hour",
+          "C. A week",
+          "D. A minute"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A week\n📝 Dịch: Cái nào dài hơn?\n👉 Một tuần (7 ngày) dài hơn một ngày, một giờ, một phút."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "text": "Geography",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 175,
+        "question": "What gives us light and heat in the day?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The sun",
+          "B. The moon",
+          "C. A star",
+          "D. A cloud"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. The sun\n📝 Dịch: Cái gì cho ta ánh sáng và sức nóng ban ngày?\n👉 Mặt trời cho ta ánh sáng và sức nóng."
+      },
+      {
+        "id": 176,
+        "question": "What do we see in the sky at night?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The sun",
+          "B. The moon and stars",
+          "C. A rainbow",
+          "D. A kite"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. The moon and stars\n📝 Dịch: Ban đêm chúng ta thấy gì trên trời?\n👉 Ban đêm chúng ta thấy mặt trăng và các vì sao."
+      },
+      {
+        "id": 177,
+        "question": "What is a very tall piece of land called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A mountain",
+          "B. A river",
+          "C. A lake",
+          "D. A beach"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A mountain\n📝 Dịch: Phần đất rất cao gọi là gì?\n👉 Núi (mountain) là phần đất rất cao."
+      },
+      {
+        "id": 178,
+        "question": "What is a long stream of water that flows to the sea?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A mountain",
+          "B. A desert",
+          "C. An island",
+          "D. A river"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A river\n📝 Dịch: Dòng nước dài chảy ra biển gọi là gì?\n👉 Sông (river) chảy ra biển."
+      },
+      {
+        "id": 179,
+        "question": "What is a very large area of salt water?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pond",
+          "B. A river",
+          "C. An ocean",
+          "D. A puddle"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. An ocean\n📝 Dịch: Vùng nước mặn rất rộng lớn gọi là gì?\n👉 Đại dương (ocean) là vùng nước mặn rất lớn."
+      },
+      {
+        "id": 180,
+        "question": "What is land with water all around it called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A mountain",
+          "B. An island",
+          "C. A desert",
+          "D. A forest"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. An island\n📝 Dịch: Vùng đất có nước bao quanh gọi là gì?\n👉 Đảo (island) có nước biển bao quanh."
+      },
+      {
+        "id": 181,
+        "question": "What is sandy land next to the sea called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A hill",
+          "B. A beach",
+          "C. A forest",
+          "D. A farm"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A beach\n📝 Dịch: Vùng cát cạnh biển gọi là gì?\n👉 Bãi biển (beach) là vùng cát cạnh biển."
+      },
+      {
+        "id": 182,
+        "question": "What is a large area with many trees called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A desert",
+          "B. A beach",
+          "C. A forest",
+          "D. A lake"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A forest\n📝 Dịch: Khu vực rộng có nhiều cây gọi là gì?\n👉 Rừng (forest) có rất nhiều cây."
+      },
+      {
+        "id": 183,
+        "question": "What is a very dry place with lots of sand called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A desert",
+          "B. A forest",
+          "C. A river",
+          "D. An ocean"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A desert\n📝 Dịch: Nơi rất khô, nhiều cát gọi là gì?\n👉 Sa mạc (desert) rất khô và nhiều cát."
+      },
+      {
+        "id": 184,
+        "question": "What is a small hill called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A river",
+          "B. An ocean",
+          "C. A lake",
+          "D. A hill"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A hill\n📝 Dịch: Ngọn đồi nhỏ gọi là gì?\n👉 Đồi (hill) thấp hơn núi."
+      },
+      {
+        "id": 185,
+        "question": "What is a big area of water with land all around it called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A mountain",
+          "B. A hill",
+          "C. A lake",
+          "D. A desert"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A lake\n📝 Dịch: Vùng nước lớn có đất bao quanh gọi là gì?\n👉 Hồ (lake) có đất bao quanh."
+      },
+      {
+        "id": 186,
+        "question": "Which one is the biggest?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. An ocean",
+          "B. A pond",
+          "C. A river",
+          "D. A puddle"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. An ocean\n📝 Dịch: Cái nào lớn nhất?\n👉 Đại dương lớn nhất."
+      },
+      {
+        "id": 187,
+        "question": "Which one is the highest?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A hill",
+          "B. A mountain",
+          "C. A house",
+          "D. A tree"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A mountain\n📝 Dịch: Cái nào cao nhất?\n👉 Núi cao nhất trong các lựa chọn."
+      },
+      {
+        "id": 188,
+        "question": "Which planet do we live on?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Mars",
+          "B. The Moon",
+          "C. The Sun",
+          "D. Earth"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Earth\n📝 Dịch: Chúng ta sống trên hành tinh nào?\n👉 Chúng ta sống trên Trái Đất (Earth)."
+      },
+      {
+        "id": 189,
+        "question": "What is the shape of the Earth?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Like a box",
+          "B. Like a triangle",
+          "C. Like a ball",
+          "D. Like a flat square"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Like a ball\n📝 Dịch: Trái Đất có hình dạng thế nào?\n👉 Trái Đất có hình cầu như quả bóng."
+      },
+      {
+        "id": 190,
+        "question": "What do we call the star that gives Earth light and heat?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The Moon",
+          "B. Mars",
+          "C. Venus",
+          "D. The Sun"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. The Sun\n📝 Dịch: Ngôi sao cho Trái Đất ánh sáng và nhiệt gọi là gì?\n👉 Đó là Mặt Trời (the Sun)."
+      },
+      {
+        "id": 191,
+        "question": "What goes around the Earth?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The Moon",
+          "B. The Sun",
+          "C. A cloud",
+          "D. A kite"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. The Moon\n📝 Dịch: Cái gì quay quanh Trái Đất?\n👉 Mặt Trăng quay quanh Trái Đất."
+      },
+      {
+        "id": 192,
+        "question": "Which one is a continent?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Hanoi",
+          "B. Asia",
+          "C. Mekong",
+          "D. Pacific"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Asia\n📝 Dịch: Cái nào là một châu lục?\n👉 Asia (châu Á) là một châu lục."
+      },
+      {
+        "id": 193,
+        "question": "Which continent is Viet Nam in?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Africa",
+          "B. Europe",
+          "C. Asia",
+          "D. Australia"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Asia\n📝 Dịch: Việt Nam nằm ở châu lục nào?\n👉 Việt Nam nằm ở châu Á (Asia)."
+      },
+      {
+        "id": 194,
+        "question": "Which continent has the biggest desert, the Sahara?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Asia",
+          "B. Europe",
+          "C. Antarctica",
+          "D. Africa"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Africa\n📝 Dịch: Châu lục nào có sa mạc Sahara lớn nhất?\n👉 Sa mạc Sahara ở châu Phi (Africa)."
+      },
+      {
+        "id": 195,
+        "question": "Which continent is very cold and covered with ice?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Africa",
+          "B. Antarctica",
+          "C. Asia",
+          "D. Australia"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Antarctica\n📝 Dịch: Châu lục nào rất lạnh và phủ đầy băng?\n👉 Châu Nam Cực (Antarctica) phủ đầy băng."
+      },
+      {
+        "id": 196,
+        "question": "How many oceans are there on Earth?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Five",
+          "B. Two",
+          "C. Three",
+          "D. Ten"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Five\n📝 Dịch: Trái Đất có mấy đại dương?\n👉 Có 5 đại dương trên Trái Đất."
+      },
+      {
+        "id": 197,
+        "question": "What is the capital city of Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ho Chi Minh City",
+          "B. Da Nang",
+          "C. Hue",
+          "D. Ha Noi"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Ha Noi\n📝 Dịch: Thủ đô của Việt Nam là thành phố nào?\n👉 Thủ đô của Việt Nam là Hà Nội."
+      },
+      {
+        "id": 198,
+        "question": "Which is the biggest city in Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Hue",
+          "B. Da Lat",
+          "C. Ho Chi Minh City",
+          "D. Ha Long"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Ho Chi Minh City\n📝 Dịch: Thành phố nào lớn nhất Việt Nam?\n👉 Thành phố Hồ Chí Minh là thành phố lớn nhất."
+      },
+      {
+        "id": 199,
+        "question": "Which river is in the south of Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The Thames",
+          "B. The Mekong River",
+          "C. The Nile",
+          "D. The Amazon"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. The Mekong River\n📝 Dịch: Con sông nào ở miền Nam Việt Nam?\n👉 Sông Mê Kông (Mekong) ở miền Nam."
+      },
+      {
+        "id": 200,
+        "question": "Which bay in Viet Nam is famous for its many rocky islands?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ha Long Bay",
+          "B. Cam Ranh Bay",
+          "C. Lang Co Bay",
+          "D. Nha Trang Bay"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Ha Long Bay\n📝 Dịch: Vịnh nào ở Việt Nam nổi tiếng với nhiều đảo đá?\n👉 Vịnh Hạ Long nổi tiếng với nhiều đảo đá."
+      },
+      {
+        "id": 201,
+        "question": "What is the weather like in a desert?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Cold and wet",
+          "B. Hot and dry",
+          "C. Snowy",
+          "D. Rainy all year"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Hot and dry\n📝 Dịch: Thời tiết ở sa mạc thế nào?\n👉 Sa mạc nóng và khô."
+      },
+      {
+        "id": 202,
+        "question": "What is the weather like near the North Pole?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Very hot",
+          "B. Warm",
+          "C. Dry and sandy",
+          "D. Very cold"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Very cold\n📝 Dịch: Thời tiết gần Bắc Cực thế nào?\n👉 Gần Bắc Cực rất lạnh."
+      },
+      {
+        "id": 203,
+        "question": "Which one is salty?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. River water",
+          "B. Rain water",
+          "C. Sea water",
+          "D. Milk"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Sea water\n📝 Dịch: Nước nào có vị mặn?\n👉 Nước biển có vị mặn."
+      },
+      {
+        "id": 204,
+        "question": "Which one is in the sky?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cloud",
+          "B. A fish",
+          "C. A rock",
+          "D. A sand dune"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A cloud\n📝 Dịch: Cái nào ở trên bầu trời?\n👉 Mây ở trên bầu trời."
+      },
+      {
+        "id": 205,
+        "question": "What can we use to find places?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A ruler",
+          "B. A clock",
+          "C. A map",
+          "D. A calendar"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A map\n📝 Dịch: Chúng ta dùng gì để tìm đường đến nơi nào đó?\n👉 Chúng ta dùng bản đồ (map)."
+      },
+      {
+        "id": 206,
+        "question": "Where does the sun come up in the morning?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. In the east",
+          "B. In the west",
+          "C. In the south",
+          "D. In the north"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. In the east\n📝 Dịch: Mặt trời mọc ở hướng nào?\n👉 Mặt trời mọc ở hướng Đông."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "text": "Science",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 207,
+        "question": "Which one is hot?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Ice",
+          "B. Snow",
+          "C. Ice cream",
+          "D. Fire"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Fire\n📝 Dịch: Cái nào nóng?\n👉 Lửa nóng."
+      },
+      {
+        "id": 208,
+        "question": "Which one is cold?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Fire",
+          "B. Ice",
+          "C. The sun",
+          "D. Hot soup"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Ice\n📝 Dịch: Cái nào lạnh?\n👉 Đá lạnh."
+      },
+      {
+        "id": 209,
+        "question": "Which one is a living thing?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A chair",
+          "B. A cat",
+          "C. A ball",
+          "D. A book"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A cat\n📝 Dịch: Cái nào là sinh vật sống?\n👉 Con mèo là sinh vật sống."
+      },
+      {
+        "id": 210,
+        "question": "Which one is a non-living thing?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A dog",
+          "B. A tree",
+          "C. A bird",
+          "D. A stone"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A stone\n📝 Dịch: Cái nào không phải sinh vật sống?\n👉 Hòn đá không sống."
+      },
+      {
+        "id": 211,
+        "question": "What do all living things need?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Toys",
+          "B. Paper",
+          "C. Food and water",
+          "D. Plastic"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Food and water\n📝 Dịch: Mọi sinh vật sống cần gì?\n👉 Sinh vật sống cần thức ăn và nước."
+      },
+      {
+        "id": 212,
+        "question": "What do we use our eyes for?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Seeing",
+          "B. Hearing",
+          "C. Smelling",
+          "D. Tasting"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Seeing\n📝 Dịch: Chúng ta dùng mắt để làm gì?\n👉 Mắt dùng để nhìn."
+      },
+      {
+        "id": 213,
+        "question": "Which sense do we use with our ears?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Seeing",
+          "B. Hearing",
+          "C. Smelling",
+          "D. Touching"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Hearing\n📝 Dịch: Tai giúp chúng ta có giác quan nào?\n👉 Tai giúp chúng ta nghe."
+      },
+      {
+        "id": 214,
+        "question": "Which sense do we use with our tongue?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Taste",
+          "B. Sight",
+          "C. Hearing",
+          "D. Smell"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Taste\n📝 Dịch: Lưỡi giúp chúng ta có giác quan nào?\n👉 Lưỡi giúp chúng ta nếm."
+      },
+      {
+        "id": 215,
+        "question": "Which sense do we use with our skin?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Sight",
+          "B. Hearing",
+          "C. Taste",
+          "D. Touch"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Touch\n📝 Dịch: Da giúp chúng ta có giác quan nào?\n👉 Da giúp chúng ta cảm nhận khi chạm."
+      },
+      {
+        "id": 216,
+        "question": "How many senses do we have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Three",
+          "B. Four",
+          "C. Five",
+          "D. Seven"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Five\n📝 Dịch: Chúng ta có mấy giác quan?\n👉 Chúng ta có 5 giác quan."
+      },
+      {
+        "id": 217,
+        "question": "Which one is soft?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A stone",
+          "B. A pillow",
+          "C. A table",
+          "D. A coin"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A pillow\n📝 Dịch: Cái nào mềm?\n👉 Cái gối mềm."
+      },
+      {
+        "id": 218,
+        "question": "Which one is hard?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A stone",
+          "B. A pillow",
+          "C. A sponge",
+          "D. A cotton ball"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A stone\n📝 Dịch: Cái nào cứng?\n👉 Hòn đá cứng."
+      },
+      {
+        "id": 219,
+        "question": "Which one is rough?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Silk",
+          "B. A cotton ball",
+          "C. A feather",
+          "D. Sandpaper"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Sandpaper\n📝 Dịch: Cái nào thô ráp?\n👉 Giấy nhám thô ráp."
+      },
+      {
+        "id": 220,
+        "question": "Which one is smooth?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Sandpaper",
+          "B. A rock",
+          "C. Glass",
+          "D. A brush"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Glass\n📝 Dịch: Cái nào nhẵn?\n👉 Kính nhẵn."
+      },
+      {
+        "id": 221,
+        "question": "What is a window made of?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Wood",
+          "B. Cotton",
+          "C. Paper",
+          "D. Glass"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Glass\n📝 Dịch: Cửa sổ làm bằng chất liệu gì?\n👉 Cửa sổ làm bằng kính."
+      },
+      {
+        "id": 222,
+        "question": "What is a pencil made of?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Wood",
+          "B. Glass",
+          "C. Metal",
+          "D. Wool"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Wood\n📝 Dịch: Cây bút chì làm bằng chất liệu gì?\n👉 Bút chì làm bằng gỗ."
+      },
+      {
+        "id": 223,
+        "question": "What is a spoon usually made of?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Paper",
+          "B. Cotton",
+          "C. Metal",
+          "D. Wool"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Metal\n📝 Dịch: Cái thìa thường làm bằng gì?\n👉 Thìa thường làm bằng kim loại."
+      },
+      {
+        "id": 224,
+        "question": "What is a shirt usually made of?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Glass",
+          "B. Cloth",
+          "C. Stone",
+          "D. Metal"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Cloth\n📝 Dịch: Cái áo thường làm bằng gì?\n👉 Áo làm bằng vải."
+      },
+      {
+        "id": 225,
+        "question": "What is a book made of?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Glass",
+          "B. Paper",
+          "C. Metal",
+          "D. Stone"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Paper\n📝 Dịch: Quyển sách làm bằng gì?\n👉 Sách làm bằng giấy."
+      },
+      {
+        "id": 226,
+        "question": "Which material can float on water?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A stone",
+          "B. A coin",
+          "C. Wood",
+          "D. A key"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Wood\n📝 Dịch: Vật liệu nào nổi trên nước?\n👉 Gỗ nổi trên nước."
+      },
+      {
+        "id": 227,
+        "question": "Which one sinks in water?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A leaf",
+          "B. A feather",
+          "C. A piece of wood",
+          "D. A stone"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A stone\n📝 Dịch: Cái nào chìm trong nước?\n👉 Hòn đá chìm trong nước."
+      },
+      {
+        "id": 228,
+        "question": "What happens to ice when it gets hot?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. It melts",
+          "B. It grows",
+          "C. It freezes",
+          "D. It disappears forever"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. It melts\n📝 Dịch: Điều gì xảy ra với đá khi gặp nóng?\n👉 Đá tan chảy (melt) thành nước."
+      },
+      {
+        "id": 229,
+        "question": "What happens to water when it gets very cold?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. It boils",
+          "B. It melts",
+          "C. It freezes",
+          "D. It disappears"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. It freezes\n📝 Dịch: Điều gì xảy ra với nước khi rất lạnh?\n👉 Nước đóng băng (freeze) khi rất lạnh."
+      },
+      {
+        "id": 230,
+        "question": "What do we need to see in the dark?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Water",
+          "B. Light",
+          "C. Sound",
+          "D. Wind"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Light\n📝 Dịch: Chúng ta cần gì để nhìn trong bóng tối?\n👉 Chúng ta cần ánh sáng."
+      },
+      {
+        "id": 231,
+        "question": "What does a magnet pick up?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Paper",
+          "B. Wood",
+          "C. Plastic",
+          "D. Iron things"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Iron things\n📝 Dịch: Nam châm hút được vật nào?\n👉 Nam châm hút các vật bằng sắt."
+      },
+      {
+        "id": 232,
+        "question": "Which one makes a loud sound?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A drum",
+          "B. A feather",
+          "C. A cloud",
+          "D. A leaf"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A drum\n📝 Dịch: Cái nào phát ra tiếng to?\n👉 Cái trống phát ra tiếng to."
+      },
+      {
+        "id": 233,
+        "question": "Which animal has feathers?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A bird",
+          "B. A fish",
+          "C. A dog",
+          "D. A frog"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A bird\n📝 Dịch: Con vật nào có lông vũ?\n👉 Chim có lông vũ."
+      },
+      {
+        "id": 234,
+        "question": "Which animal has fur?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A fish",
+          "B. A cat",
+          "C. A bird",
+          "D. A snake"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A cat\n📝 Dịch: Con vật nào có lông mao?\n👉 Mèo có lông mao."
+      },
+      {
+        "id": 235,
+        "question": "Which animal has scales?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A dog",
+          "B. A cat",
+          "C. A rabbit",
+          "D. A fish"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A fish\n📝 Dịch: Con vật nào có vảy?\n👉 Cá có vảy."
+      },
+      {
+        "id": 236,
+        "question": "Which animal has a shell?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A dog",
+          "B. A bird",
+          "C. A turtle",
+          "D. A cow"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A turtle\n📝 Dịch: Con vật nào có mai (vỏ)?\n👉 Rùa có mai."
+      },
+      {
+        "id": 237,
+        "question": "Which animal has six legs?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A dog",
+          "B. A bird",
+          "C. A spider",
+          "D. An ant"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. An ant\n📝 Dịch: Con vật nào có sáu chân?\n👉 Kiến có 6 chân."
+      },
+      {
+        "id": 238,
+        "question": "Which animal has eight legs?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A spider",
+          "B. An ant",
+          "C. A cat",
+          "D. A bird"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A spider\n📝 Dịch: Con vật nào có tám chân?\n👉 Nhện có 8 chân."
+      },
+      {
+        "id": 239,
+        "question": "Which animal lays eggs?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cat",
+          "B. A dog",
+          "C. A hen",
+          "D. A cow"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A hen\n📝 Dịch: Con vật nào đẻ trứng?\n👉 Gà mái đẻ trứng."
+      },
+      {
+        "id": 240,
+        "question": "Which animal eats only plants?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A lion",
+          "B. A cow",
+          "C. A tiger",
+          "D. A shark"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A cow\n📝 Dịch: Con vật nào chỉ ăn thực vật?\n👉 Bò chỉ ăn cỏ và thực vật."
+      },
+      {
+        "id": 241,
+        "question": "Which animal eats meat?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A rabbit",
+          "B. A lion",
+          "C. A cow",
+          "D. A deer"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A lion\n📝 Dịch: Con vật nào ăn thịt?\n👉 Sư tử ăn thịt."
+      },
+      {
+        "id": 242,
+        "question": "Which animal can swim and breathe with gills?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A dog",
+          "B. A bird",
+          "C. A horse",
+          "D. A fish"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A fish\n📝 Dịch: Con vật nào bơi và thở bằng mang?\n👉 Cá thở bằng mang."
+      },
+      {
+        "id": 243,
+        "question": "Which animal is a mammal?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A dolphin",
+          "B. A shark",
+          "C. A goldfish",
+          "D. A frog"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A dolphin\n📝 Dịch: Con vật nào là động vật có vú?\n👉 Cá heo là động vật có vú."
+      },
+      {
+        "id": 244,
+        "question": "Which one is a source of light?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A stone",
+          "B. A book",
+          "C. The sun",
+          "D. A chair"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. The sun\n📝 Dịch: Cái nào là nguồn sáng?\n👉 Mặt trời là nguồn sáng."
+      },
+      {
+        "id": 245,
+        "question": "What do we call water falling from the sky?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Wind",
+          "B. Rain",
+          "C. Snow",
+          "D. Fog"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Rain\n📝 Dịch: Nước rơi từ trên trời xuống gọi là gì?\n👉 Đó là mưa (rain)."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Social Studies",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 246,
+        "question": "Who helps us when we are sick?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A farmer",
+          "B. A driver",
+          "C. A doctor",
+          "D. A singer"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A doctor\n📝 Dịch: Ai giúp chúng ta khi bị ốm?\n👉 Bác sĩ giúp chúng ta khi ốm."
+      },
+      {
+        "id": 247,
+        "question": "Who teaches us at school?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A doctor",
+          "B. A pilot",
+          "C. A baker",
+          "D. A teacher"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A teacher\n📝 Dịch: Ai dạy chúng ta ở trường?\n👉 Giáo viên dạy chúng ta ở trường."
+      },
+      {
+        "id": 248,
+        "question": "Who puts out fires?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A firefighter",
+          "B. A singer",
+          "C. A cook",
+          "D. A pilot"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A firefighter\n📝 Dịch: Ai dập tắt đám cháy?\n👉 Lính cứu hỏa dập tắt đám cháy."
+      },
+      {
+        "id": 249,
+        "question": "Who keeps us safe on the road?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A singer",
+          "B. A police officer",
+          "C. A cook",
+          "D. A farmer"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A police officer\n📝 Dịch: Ai giữ an toàn cho chúng ta trên đường?\n👉 Chú công an giao thông giữ an toàn trên đường."
+      },
+      {
+        "id": 250,
+        "question": "Who grows rice and vegetables?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A teacher",
+          "B. A pilot",
+          "C. A nurse",
+          "D. A farmer"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A farmer\n📝 Dịch: Ai trồng lúa và rau?\n👉 Nông dân trồng lúa và rau."
+      },
+      {
+        "id": 251,
+        "question": "Who makes bread and cakes?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pilot",
+          "B. A doctor",
+          "C. A baker",
+          "D. A driver"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A baker\n📝 Dịch: Ai làm bánh mì và bánh ngọt?\n👉 Thợ làm bánh."
+      },
+      {
+        "id": 252,
+        "question": "Who cooks food in a restaurant?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A cook",
+          "B. A pilot",
+          "C. A farmer",
+          "D. A dentist"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A cook\n📝 Dịch: Ai nấu ăn trong nhà hàng?\n👉 Đầu bếp (cook) nấu ăn."
+      },
+      {
+        "id": 253,
+        "question": "Who flies an aeroplane?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pilot",
+          "B. A driver",
+          "C. A farmer",
+          "D. A teacher"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A pilot\n📝 Dịch: Ai lái máy bay?\n👉 Phi công (pilot) lái máy bay."
+      },
+      {
+        "id": 254,
+        "question": "Who drives a bus?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pilot",
+          "B. A bus driver",
+          "C. A sailor",
+          "D. A baker"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A bus driver\n📝 Dịch: Ai lái xe buýt?\n👉 Tài xế xe buýt."
+      },
+      {
+        "id": 255,
+        "question": "Who looks after our teeth?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A teacher",
+          "B. A farmer",
+          "C. A dentist",
+          "D. A driver"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A dentist\n📝 Dịch: Ai chăm sóc răng của chúng ta?\n👉 Nha sĩ (dentist) chăm sóc răng."
+      },
+      {
+        "id": 256,
+        "question": "Who helps the doctor look after sick people?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pilot",
+          "B. A baker",
+          "C. A singer",
+          "D. A nurse"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A nurse\n📝 Dịch: Ai giúp bác sĩ chăm sóc người bệnh?\n👉 Y tá (nurse) giúp bác sĩ."
+      },
+      {
+        "id": 257,
+        "question": "Who builds houses?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A singer",
+          "B. A builder",
+          "C. A teacher",
+          "D. A dentist"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A builder\n📝 Dịch: Ai xây nhà?\n👉 Thợ xây (builder) xây nhà."
+      },
+      {
+        "id": 258,
+        "question": "Who catches fish at sea?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A teacher",
+          "B. A pilot",
+          "C. A baker",
+          "D. A fisherman"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A fisherman\n📝 Dịch: Ai đánh cá ở biển?\n👉 Ngư dân (fisherman) đánh cá."
+      },
+      {
+        "id": 259,
+        "question": "Who delivers letters and parcels?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pilot",
+          "B. A doctor",
+          "C. A postman",
+          "D. A singer"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A postman\n📝 Dịch: Ai chuyển thư và bưu kiện?\n👉 Bưu tá (postman) chuyển thư."
+      },
+      {
+        "id": 260,
+        "question": "Who works in a shop and sells things?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A shop assistant",
+          "B. A pilot",
+          "C. A farmer",
+          "D. A dentist"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A shop assistant\n📝 Dịch: Ai làm trong cửa hàng và bán đồ?\n👉 Nhân viên bán hàng."
+      },
+      {
+        "id": 261,
+        "question": "Who looks after books in a library?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A baker",
+          "B. A driver",
+          "C. A librarian",
+          "D. A farmer"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A librarian\n📝 Dịch: Ai trông coi sách trong thư viện?\n👉 Thủ thư (librarian)."
+      },
+      {
+        "id": 262,
+        "question": "Which transport goes on water?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A boat",
+          "B. A bus",
+          "C. A train",
+          "D. A bike"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A boat\n📝 Dịch: Phương tiện nào đi trên nước?\n👉 Thuyền (boat) đi trên nước."
+      },
+      {
+        "id": 263,
+        "question": "Which transport goes in the sky?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A boat",
+          "B. A plane",
+          "C. A car",
+          "D. A bike"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A plane\n📝 Dịch: Phương tiện nào bay trên trời?\n👉 Máy bay (plane) bay trên trời."
+      },
+      {
+        "id": 264,
+        "question": "Which transport goes on rails?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A bus",
+          "B. A bike",
+          "C. A boat",
+          "D. A train"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A train\n📝 Dịch: Phương tiện nào chạy trên đường ray?\n👉 Tàu hỏa (train) chạy trên đường ray."
+      },
+      {
+        "id": 265,
+        "question": "Which transport has two wheels and pedals?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A car",
+          "B. A bus",
+          "C. A bicycle",
+          "D. A train"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A bicycle\n📝 Dịch: Phương tiện nào có hai bánh và có bàn đạp?\n👉 Xe đạp (bicycle)."
+      },
+      {
+        "id": 266,
+        "question": "Which transport carries many people in the city?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A bus",
+          "B. A bike",
+          "C. A boat",
+          "D. A scooter"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A bus\n📝 Dịch: Phương tiện nào chở nhiều người trong thành phố?\n👉 Xe buýt chở nhiều người."
+      },
+      {
+        "id": 267,
+        "question": "How do we travel to another country quickly?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. By bike",
+          "B. On foot",
+          "C. By boat only",
+          "D. By plane"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. By plane\n📝 Dịch: Chúng ta đi sang nước khác nhanh nhất bằng gì?\n👉 Đi bằng máy bay là nhanh nhất."
+      },
+      {
+        "id": 268,
+        "question": "What colour means 'stop' on a traffic light?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Green",
+          "B. Red",
+          "C. Yellow",
+          "D. Blue"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Red\n📝 Dịch: Đèn giao thông màu nào nghĩa là dừng lại?\n👉 Đèn đỏ nghĩa là dừng lại."
+      },
+      {
+        "id": 269,
+        "question": "What colour means 'go' on a traffic light?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Red",
+          "B. Green",
+          "C. Yellow",
+          "D. Blue"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Green\n📝 Dịch: Đèn giao thông màu nào nghĩa là đi?\n👉 Đèn xanh nghĩa là được đi."
+      },
+      {
+        "id": 270,
+        "question": "What should you do when the traffic light is red?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Run",
+          "B. Go fast",
+          "C. Stop",
+          "D. Play"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Stop\n📝 Dịch: Khi đèn đỏ bạn nên làm gì?\n👉 Khi đèn đỏ, chúng ta dừng lại."
+      },
+      {
+        "id": 271,
+        "question": "Where should we cross the road?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. At the zebra crossing",
+          "B. Anywhere",
+          "C. Between cars",
+          "D. On the bridge rail"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. At the zebra crossing\n📝 Dịch: Chúng ta nên qua đường ở đâu?\n👉 Chúng ta qua đường ở vạch kẻ đường dành cho người đi bộ."
+      },
+      {
+        "id": 272,
+        "question": "What should we wear when we ride a motorbike or a bike?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A hat",
+          "B. Sunglasses",
+          "C. A scarf",
+          "D. A helmet"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A helmet\n📝 Dịch: Chúng ta nên đội gì khi đi xe máy hoặc xe đạp?\n👉 Chúng ta nên đội mũ bảo hiểm (helmet)."
+      },
+      {
+        "id": 273,
+        "question": "What should we do in the car?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Wear a seat belt",
+          "B. Stand up",
+          "C. Open the window and shout",
+          "D. Sleep on the floor"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Wear a seat belt\n📝 Dịch: Chúng ta nên làm gì khi ngồi trên ô tô?\n👉 Chúng ta nên thắt dây an toàn."
+      },
+      {
+        "id": 274,
+        "question": "What should we do in the library?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Shout",
+          "B. Run",
+          "C. Sing loudly",
+          "D. Be quiet"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Be quiet\n📝 Dịch: Chúng ta nên làm gì ở thư viện?\n👉 Ở thư viện chúng ta giữ yên lặng."
+      },
+      {
+        "id": 275,
+        "question": "What should we do with rubbish in a park?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Throw it on the grass",
+          "B. Put it in the bin",
+          "C. Hide it under a bench",
+          "D. Throw it in the lake"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Put it in the bin\n📝 Dịch: Chúng ta nên làm gì với rác ở công viên?\n👉 Bỏ rác vào thùng rác."
+      },
+      {
+        "id": 276,
+        "question": "What should we do when we line up at the school canteen?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Push others",
+          "B. Run to the front",
+          "C. Wait for our turn",
+          "D. Shout"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Wait for our turn\n📝 Dịch: Khi xếp hàng ở căng tin ta nên làm gì?\n👉 Chờ đến lượt mình."
+      },
+      {
+        "id": 277,
+        "question": "What should we say when someone helps us?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Go away",
+          "B. I don't care",
+          "C. Hurry up",
+          "D. Thank you"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Thank you\n📝 Dịch: Khi ai đó giúp mình ta nên nói gì?\n👉 Chúng ta nói \"Thank you\" (cảm ơn)."
+      },
+      {
+        "id": 278,
+        "question": "What do we say when we want to ask for something politely?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Please",
+          "B. Give me",
+          "C. Hurry",
+          "D. Now"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Please\n📝 Dịch: Khi muốn xin điều gì một cách lịch sự ta nói gì?\n👉 Chúng ta nói \"Please\" (làm ơn)."
+      },
+      {
+        "id": 279,
+        "question": "What should we do when we see an old person on a bus?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Sit and play games",
+          "B. Push them",
+          "C. Give up our seat",
+          "D. Ignore them"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Give up our seat\n📝 Dịch: Khi thấy người già trên xe buýt ta nên làm gì?\n👉 Chúng ta nhường chỗ ngồi."
+      },
+      {
+        "id": 280,
+        "question": "Who are the members of a family?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Only friends",
+          "B. Mum, dad and children",
+          "C. Only teachers",
+          "D. Only neighbours"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Mum, dad and children\n📝 Dịch: Các thành viên trong gia đình là ai?\n👉 Gia đình gồm bố, mẹ và các con."
+      },
+      {
+        "id": 281,
+        "question": "What is your mother's mother called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Aunt",
+          "B. Sister",
+          "C. Grandmother",
+          "D. Cousin"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Grandmother\n📝 Dịch: Mẹ của mẹ bạn gọi là gì?\n👉 Đó là bà ngoại (grandmother)."
+      },
+      {
+        "id": 282,
+        "question": "What is your father's brother called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Uncle",
+          "B. Cousin",
+          "C. Brother",
+          "D. Grandfather"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Uncle\n📝 Dịch: Anh em trai của bố bạn gọi là gì?\n👉 Đó là chú/bác (uncle)."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "text": "General Knowledge",
+    "imageUrl": "",
+    "scenes": [
+      {
+        "id": 283,
+        "question": "What colour is the flag of Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Blue with a white star",
+          "B. Red with a yellow star",
+          "C. Green with a red circle",
+          "D. Yellow with a red star"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Red with a yellow star\n📝 Dịch: Quốc kỳ Việt Nam có màu gì?\n👉 Quốc kỳ Việt Nam nền đỏ, sao vàng năm cánh."
+      },
+      {
+        "id": 284,
+        "question": "How many points does the star on the Viet Nam flag have?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Four",
+          "B. Six",
+          "C. Three",
+          "D. Five"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Five\n📝 Dịch: Ngôi sao trên quốc kỳ Việt Nam có mấy cánh?\n👉 Sao vàng trên quốc kỳ có 5 cánh."
+      },
+      {
+        "id": 285,
+        "question": "What is the background colour of the Viet Nam flag?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Blue",
+          "B. Yellow",
+          "C. Green",
+          "D. Red"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Red\n📝 Dịch: Nền quốc kỳ Việt Nam có màu gì?\n👉 Nền quốc kỳ Việt Nam màu đỏ."
+      },
+      {
+        "id": 286,
+        "question": "What is the capital of Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Hue",
+          "B. Ha Noi",
+          "C. Da Nang",
+          "D. Hai Phong"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Ha Noi\n📝 Dịch: Thủ đô của Việt Nam là gì?\n👉 Thủ đô của Việt Nam là Hà Nội."
+      },
+      {
+        "id": 287,
+        "question": "What is Viet Nam's National Day?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. January 1st",
+          "B. June 1st",
+          "C. September 2nd",
+          "D. December 25th"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. September 2nd\n📝 Dịch: Quốc khánh Việt Nam là ngày nào?\n👉 Quốc khánh Việt Nam là ngày 2 tháng 9."
+      },
+      {
+        "id": 288,
+        "question": "Which festival do Vietnamese children enjoy with lanterns and mooncakes?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Mid-Autumn Festival",
+          "B. Christmas",
+          "C. Halloween",
+          "D. Easter"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Mid-Autumn Festival\n📝 Dịch: Lễ hội nào trẻ em Việt Nam rước đèn và ăn bánh trung thu?\n👉 Đó là Tết Trung thu (Mid-Autumn Festival)."
+      },
+      {
+        "id": 289,
+        "question": "What is the Vietnamese New Year called?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Halloween",
+          "B. Easter",
+          "C. Tet",
+          "D. Thanksgiving"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Tet\n📝 Dịch: Năm mới của người Việt gọi là gì?\n👉 Đó là Tết (Tet)."
+      },
+      {
+        "id": 290,
+        "question": "What do people often give children at Tet?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Pumpkins",
+          "B. Lucky money",
+          "C. Easter eggs",
+          "D. Candy canes"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Lucky money\n📝 Dịch: Dịp Tết người lớn thường cho trẻ em gì?\n👉 Trẻ em được lì xì (lucky money)."
+      },
+      {
+        "id": 291,
+        "question": "Which flowers are popular at Tet in the south of Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Yellow apricot blossoms",
+          "B. Sunflowers",
+          "C. Roses only",
+          "D. Tulips"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Yellow apricot blossoms\n📝 Dịch: Hoa nào phổ biến dịp Tết ở miền Nam?\n👉 Hoa mai vàng nở dịp Tết ở miền Nam."
+      },
+      {
+        "id": 292,
+        "question": "Which flowers are popular at Tet in the north of Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Tulips",
+          "B. Sunflowers",
+          "C. Lotus only",
+          "D. Peach blossoms"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Peach blossoms\n📝 Dịch: Hoa nào phổ biến dịp Tết ở miền Bắc?\n👉 Hoa đào nở dịp Tết ở miền Bắc."
+      },
+      {
+        "id": 293,
+        "question": "What is a traditional Tet cake?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Pizza",
+          "B. Hamburger",
+          "C. Cupcake",
+          "D. Chung cake"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Chung cake\n📝 Dịch: Bánh truyền thống ngày Tết là gì?\n👉 Bánh chưng là món truyền thống dịp Tết."
+      },
+      {
+        "id": 294,
+        "question": "What is the national flower of Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Lotus",
+          "B. Rose",
+          "C. Sunflower",
+          "D. Tulip"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Lotus\n📝 Dịch: Quốc hoa của Việt Nam là hoa gì?\n👉 Hoa sen là quốc hoa của Việt Nam."
+      },
+      {
+        "id": 295,
+        "question": "What is the traditional dress of Vietnamese women?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Kimono",
+          "B. Ao dai",
+          "C. Sari",
+          "D. Hanbok"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Ao dai\n📝 Dịch: Trang phục truyền thống của phụ nữ Việt Nam là gì?\n👉 Đó là áo dài."
+      },
+      {
+        "id": 296,
+        "question": "What is a famous Vietnamese noodle soup?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Spaghetti",
+          "B. Ramen",
+          "C. Pho",
+          "D. Sushi"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Pho\n📝 Dịch: Món phở nổi tiếng của Việt Nam là gì?\n👉 Phở là món súp mì nổi tiếng của Việt Nam."
+      },
+      {
+        "id": 297,
+        "question": "What do people do at Christmas?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Fly kites at the beach",
+          "B. Carve pumpkins",
+          "C. Hunt for eggs",
+          "D. Decorate a Christmas tree"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Decorate a Christmas tree\n📝 Dịch: Vào dịp Giáng sinh mọi người làm gì?\n👉 Mọi người trang trí cây thông Noel."
+      },
+      {
+        "id": 298,
+        "question": "Who brings presents at Christmas?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. The Easter Bunny",
+          "B. Santa Claus",
+          "C. A pumpkin",
+          "D. A snowman"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Santa Claus\n📝 Dịch: Ai mang quà vào dịp Giáng sinh?\n👉 Ông già Noel (Santa Claus)."
+      },
+      {
+        "id": 299,
+        "question": "What is the date of Christmas Day?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. January 1st",
+          "B. October 31st",
+          "C. December 25th",
+          "D. September 2nd"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. December 25th\n📝 Dịch: Giáng sinh là ngày nào?\n👉 Giáng sinh là ngày 25 tháng 12."
+      },
+      {
+        "id": 300,
+        "question": "What do we sing at a birthday party?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Happy Birthday",
+          "B. Jingle Bells",
+          "C. Row Row Row Your Boat",
+          "D. Old MacDonald"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Happy Birthday\n📝 Dịch: Chúng ta hát bài gì trong tiệc sinh nhật?\n👉 Chúng ta hát bài \"Happy Birthday\"."
+      },
+      {
+        "id": 301,
+        "question": "What do we blow out on a birthday cake?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Lamps",
+          "B. Flags",
+          "C. Balloons",
+          "D. Candles"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Candles\n📝 Dịch: Chúng ta thổi gì trên bánh sinh nhật?\n👉 Chúng ta thổi nến (candles)."
+      },
+      {
+        "id": 302,
+        "question": "What is June 1st in Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Teachers' Day",
+          "B. Women's Day",
+          "C. Children's Day",
+          "D. New Year's Day"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. Children's Day\n📝 Dịch: Ngày 1 tháng 6 ở Việt Nam là ngày gì?\n👉 Ngày 1/6 là Quốc tế Thiếu nhi (Children's Day)."
+      },
+      {
+        "id": 303,
+        "question": "What is November 20th in Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Teachers' Day",
+          "B. Children's Day",
+          "C. National Day",
+          "D. Mother's Day"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Teachers' Day\n📝 Dịch: Ngày 20 tháng 11 ở Việt Nam là ngày gì?\n👉 Ngày 20/11 là Ngày Nhà giáo Việt Nam (Teachers' Day)."
+      },
+      {
+        "id": 304,
+        "question": "What do students often give teachers on Teachers' Day?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Pumpkins",
+          "B. Flowers",
+          "C. Presents for Santa",
+          "D. Fireworks"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Flowers\n📝 Dịch: Học sinh thường tặng thầy cô gì vào Ngày Nhà giáo?\n👉 Học sinh thường tặng hoa."
+      },
+      {
+        "id": 305,
+        "question": "What is March 8th?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Children's Day",
+          "B. Teachers' Day",
+          "C. International Women's Day",
+          "D. Tet"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. International Women's Day\n📝 Dịch: Ngày 8 tháng 3 là ngày gì?\n👉 Ngày 8/3 là Quốc tế Phụ nữ."
+      },
+      {
+        "id": 306,
+        "question": "What do people eat at Mid-Autumn Festival?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Mooncakes",
+          "B. Pizza",
+          "C. Hot dogs",
+          "D. Chocolate eggs"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Mooncakes\n📝 Dịch: Mọi người ăn gì dịp Trung thu?\n👉 Mọi người ăn bánh trung thu (mooncakes)."
+      },
+      {
+        "id": 307,
+        "question": "What shape is a mooncake usually?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Triangle",
+          "B. Star",
+          "C. Heart",
+          "D. Round or square"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Round or square\n📝 Dịch: Bánh trung thu thường có hình gì?\n👉 Bánh trung thu thường tròn hoặc vuông."
+      },
+      {
+        "id": 308,
+        "question": "Which lantern is popular at Mid-Autumn Festival?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A pumpkin lantern",
+          "B. A star lantern",
+          "C. A snowman lantern",
+          "D. A Christmas tree lantern"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A star lantern\n📝 Dịch: Đèn lồng nào quen thuộc dịp Trung thu?\n👉 Đèn ông sao là đèn lồng quen thuộc dịp Trung thu."
+      },
+      {
+        "id": 309,
+        "question": "What do we use to eat noodles and rice in Viet Nam?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Only knives",
+          "B. Chopsticks",
+          "C. Only forks",
+          "D. Only hands"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Chopsticks\n📝 Dịch: Ở Việt Nam chúng ta dùng gì để ăn cơm và mì?\n👉 Chúng ta dùng đũa (chopsticks)."
+      },
+      {
+        "id": 310,
+        "question": "Which food is made from rice?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Cheese",
+          "B. Butter",
+          "C. Yogurt",
+          "D. Rice noodles"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Rice noodles\n📝 Dịch: Món nào làm từ gạo?\n👉 Bún, phở làm từ gạo."
+      },
+      {
+        "id": 311,
+        "question": "Which fruit is yellow and long?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. An apple",
+          "B. A grape",
+          "C. A banana",
+          "D. A watermelon"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A banana\n📝 Dịch: Quả nào màu vàng và dài?\n👉 Chuối có màu vàng và dài."
+      },
+      {
+        "id": 312,
+        "question": "Which fruit is red and round?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. An apple",
+          "B. A banana",
+          "C. A lemon",
+          "D. A pear"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. An apple\n📝 Dịch: Quả nào màu đỏ và tròn?\n👉 Quả táo đỏ và tròn."
+      },
+      {
+        "id": 313,
+        "question": "Which one is a vegetable?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A banana",
+          "B. An orange",
+          "C. A carrot",
+          "D. A grape"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A carrot\n📝 Dịch: Cái nào là rau củ?\n👉 Cà rốt là rau củ."
+      },
+      {
+        "id": 314,
+        "question": "Which drink is good for our bones?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Cola",
+          "B. Coffee",
+          "C. Energy drink",
+          "D. Milk"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. Milk\n📝 Dịch: Thức uống nào tốt cho xương?\n👉 Sữa tốt cho xương."
+      },
+      {
+        "id": 315,
+        "question": "Which food is healthy?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Candy",
+          "B. Fruit",
+          "C. Chips",
+          "D. Soda"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. Fruit\n📝 Dịch: Thức ăn nào tốt cho sức khỏe?\n👉 Trái cây tốt cho sức khỏe."
+      },
+      {
+        "id": 316,
+        "question": "What is a sport we play with a round ball and our feet?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. Football",
+          "B. Swimming",
+          "C. Chess",
+          "D. Badminton"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. Football\n📝 Dịch: Môn thể thao nào chơi bằng bóng tròn và chân?\n👉 Bóng đá (football)."
+      },
+      {
+        "id": 317,
+        "question": "What do we use to play badminton?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A racket and a shuttlecock",
+          "B. A bat and a ball",
+          "C. A net and fish",
+          "D. A bike"
+        ],
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. A racket and a shuttlecock\n📝 Dịch: Chúng ta dùng gì để chơi cầu lông?\n👉 Vợt và quả cầu (shuttlecock)."
+      },
+      {
+        "id": 318,
+        "question": "Which instrument do we play by hitting it?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A guitar",
+          "B. A flute",
+          "C. A violin",
+          "D. A drum"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A drum\n📝 Dịch: Nhạc cụ nào chơi bằng cách gõ?\n👉 Trống (drum) được chơi bằng cách gõ."
+      },
+      {
+        "id": 319,
+        "question": "Which place do we go to read many books?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A hospital",
+          "B. A library",
+          "C. A market",
+          "D. A cinema"
+        ],
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. A library\n📝 Dịch: Chúng ta đến nơi nào để đọc nhiều sách?\n👉 Chúng ta đến thư viện (library)."
+      },
+      {
+        "id": 320,
+        "question": "Where do we go to buy fresh fruit and vegetables?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A hospital",
+          "B. A school",
+          "C. A market",
+          "D. A cinema"
+        ],
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. A market\n📝 Dịch: Chúng ta đến đâu để mua rau củ quả tươi?\n👉 Chúng ta đến chợ (market)."
+      },
+      {
+        "id": 321,
+        "question": "Which one is a pet?",
+        "questionImageUrl": "",
+        "questionAudioUrl": "",
+        "choices": [
+          "A. A tiger",
+          "B. A shark",
+          "C. A crocodile",
+          "D. A dog"
+        ],
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. A dog\n📝 Dịch: Con vật nào có thể nuôi làm thú cưng?\n👉 Chó là thú cưng phổ biến."
+      }
+    ]
+  }
+]
