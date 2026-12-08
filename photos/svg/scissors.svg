@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<g transform="translate(512 520) rotate(-16)">
+<g filter="url(#paper)"><path d="M-26 25 L-12 -400 L24 -20 L26 25Z" fill="#cfd8e3" stroke="#cfd8e3" stroke-width="10" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M0 0 L0 200" fill="none" stroke="#e8383d" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="285" rx="55" ry="80" fill="none" stroke="#e8383d" stroke-width="38"/></g>
+</g>
+<g transform="translate(512 520) rotate(16)">
+<g filter="url(#paper)"><path d="M26 25 L12 -400 L-24 -20 L-26 25Z" fill="#e4eaf2" stroke="#e4eaf2" stroke-width="10" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M0 0 L0 200" fill="none" stroke="#c92b34" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="285" rx="55" ry="80" fill="none" stroke="#c92b34" stroke-width="38"/></g>
+</g>
+<g filter="url(#paper)"><circle cx="512" cy="520" r="26" fill="#f2b632"/></g>
+<circle cx="505" cy="513" r="7" fill="#fff3c4"/>
+</svg>

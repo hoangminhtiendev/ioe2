@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<g filter="url(#paper)"><ellipse cx="512" cy="830" rx="400" ry="75" fill="#f2b84b"/></g>
+<g filter="url(#paper)"><ellipse cx="512" cy="830" rx="320" ry="52" fill="#f6d27a"/></g>
+
+<!-- lamp -->
+<g filter="url(#paper)"><rect x="90" y="520" width="16" height="280" rx="8" fill="#6b4a3a"/></g>
+<g filter="url(#paper)"><ellipse cx="98" cy="805" rx="48" ry="14" fill="#6b4a3a"/></g>
+<g filter="url(#paper)"><path d="M45 530 L68 410 L128 410 L151 530Z" fill="#ffd966"/></g>
+
+<!-- TV stand -->
+<g filter="url(#paper)"><rect x="620" y="620" width="340" height="150" rx="18" fill="#8a5a44"/></g>
+<g filter="url(#paper)"><rect x="640" y="645" width="130" height="100" rx="10" fill="#6b4233"/></g>
+<g filter="url(#paper)"><rect x="790" y="645" width="150" height="100" rx="10" fill="#6b4233"/></g>
+<g filter="url(#paper)"><rect x="640" y="765" width="30" height="40" rx="8" fill="#6b4233"/></g>
+<g filter="url(#paper)"><rect x="910" y="765" width="30" height="40" rx="8" fill="#6b4233"/></g>
+<!-- TV -->
+<g filter="url(#paper)"><rect x="835" y="605" width="50" height="20" rx="6" fill="#2b2f3a"/></g>
+<g filter="url(#paper)"><rect x="650" y="370" width="300" height="240" rx="22" fill="#2b2f3a"/></g>
+<g filter="url(#paper)"><rect x="668" y="388" width="264" height="204" rx="12" fill="#5ec2e8"/></g>
+<path d="M690 560 Q760 440 820 520 Q870 450 915 540 L915 575 L690 575Z" fill="#8fdc8a"/>
+<circle cx="880" cy="425" r="20" fill="#ffe27a"/>
+
+<!-- sofa -->
+<g filter="url(#paper)"><rect x="150" y="500" width="440" height="190" rx="50" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="130" y="580" width="90" height="160" rx="40" fill="#cf4a38"/></g>
+<g filter="url(#paper)"><rect x="520" y="580" width="90" height="160" rx="40" fill="#cf4a38"/></g>
+<g filter="url(#paper)"><rect x="205" y="610" width="160" height="110" rx="26" fill="#f07a66"/></g>
+<g filter="url(#paper)"><rect x="375" y="610" width="160" height="110" rx="26" fill="#f07a66"/></g>
+<g filter="url(#paper)"><rect x="175" y="725" width="30" height="40" rx="8" fill="#6b4233"/></g>
+<g filter="url(#paper)"><rect x="535" y="725" width="30" height="40" rx="8" fill="#6b4233"/></g>
+<g filter="url(#paper)"><rect x="235" y="540" width="80" height="80" rx="20" fill="#ffd966" transform="rotate(-10 275 580)"/></g>
+
+<!-- coffee table -->
+<g filter="url(#paper)"><rect x="340" y="860" width="24" height="60" rx="8" fill="#8a5a44"/></g>
+<g filter="url(#paper)"><rect x="660" y="860" width="24" height="60" rx="8" fill="#8a5a44"/></g>
+<g filter="url(#paper)"><path d="M330 800 L690 800 L730 860 L290 860Z" fill="#a8704f"/></g>
+<g filter="url(#paper)"><rect x="290" y="858" width="440" height="26" rx="10" fill="#8a5a44"/></g>
+<g filter="url(#paper)"><rect x="560" y="770" width="70" height="30" rx="8" fill="#4a9fd8"/></g>
+</svg>

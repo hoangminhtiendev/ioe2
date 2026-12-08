@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<!-- wheels -->
+<g filter="url(#paper)"><circle cx="230" cy="770" r="115" fill="#2d2d38"/></g>
+<g filter="url(#paper)"><circle cx="230" cy="770" r="55" fill="#cfd8e0"/></g>
+<g filter="url(#paper)"><circle cx="794" cy="770" r="115" fill="#2d2d38"/></g>
+<g filter="url(#paper)"><circle cx="794" cy="770" r="55" fill="#cfd8e0"/></g>
+<!-- front fork -->
+<g filter="url(#paper)"><path d="M794 770 L720 520" fill="none" stroke="#9aa5b1" stroke-width="22" stroke-linecap="round"/></g>
+<!-- body -->
+<g filter="url(#paper)"><path d="M300 560 Q420 520 560 560 L700 600 Q720 700 640 730 L330 730 Q260 700 300 560Z" fill="#e8604c"/></g>
+<!-- engine -->
+<g filter="url(#paper)"><rect x="400" y="690" width="190" height="80" rx="25" fill="#4a5568"/></g>
+<!-- seat -->
+<g filter="url(#paper)"><path d="M270 560 Q400 500 560 545 L575 590 L280 600Z" fill="#2f3a4a"/></g>
+<!-- headlight -->
+<g filter="url(#paper)"><path d="M690 520 Q740 500 780 540 Q760 600 700 600Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><circle cx="775" cy="560" r="30" fill="#ffd95a"/></g>
+<!-- handlebar -->
+<g filter="url(#paper)"><path d="M720 520 L700 450 L760 430" fill="none" stroke="#2d2d38" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+<!-- girl -->
+<!-- legs -->
+<g filter="url(#paper)"><path d="M400 540 L520 640 L500 740" fill="none" stroke="#3b6fb0" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><ellipse cx="520" cy="755" rx="45" ry="24" fill="#f4c542"/></g>
+<!-- torso -->
+<g filter="url(#paper)"><path d="M340 560 Q330 380 400 330 Q470 320 500 350 Q540 450 480 560Z" fill="#f2a0c0"/></g>
+<!-- neck -->
+<g filter="url(#paper)"><rect x="405" y="270" width="44" height="70" rx="20" fill="#f6c29a"/></g>
+<!-- back arm to handlebar -->
+<g filter="url(#paper)"><path d="M470 370 Q580 400 700 450" fill="none" stroke="#f6c29a" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M470 370 L500 380" fill="none" stroke="#f2a0c0" stroke-width="52" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="710" cy="450" r="27" fill="#f6c29a"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><circle cx="318" cy="210" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="540" cy="210" r="28" fill="#f6c29a"/></g>
+<!-- pigtails behind -->
+<g filter="url(#paper)"><circle cx="290" cy="270" r="40" fill="#5a3426"/></g>
+<g filter="url(#paper)"><circle cx="568" cy="270" r="40" fill="#5a3426"/></g>
+<!-- head -->
+<g filter="url(#paper)"><circle cx="429" cy="200" r="115" fill="#f6c29a"/></g>
+<!-- hair -->
+<g filter="url(#paper)"><path d="M311 200 C290 70 400 40 440 70 Q480 40 530 90 C560 120 550 170 547 200 Q525 170 520 140 Q440 150 390 110 Q370 160 330 165 Q320 185 311 200Z" fill="#5a3426"/></g>
+<!-- face -->
+<ellipse cx="450" cy="210" rx="13" ry="18" fill="#3b2c35"/><circle cx="454" cy="203" r="5" fill="#fff"/>
+<ellipse cx="520" cy="210" rx="13" ry="18" fill="#3b2c35"/><circle cx="524" cy="203" r="5" fill="#fff"/>
+<ellipse cx="430" cy="245" rx="20" ry="12" fill="#f08a80" opacity=".65"/>
+<ellipse cx="540" cy="245" rx="20" ry="12" fill="#f08a80" opacity=".65"/>
+<path d="M455 248 Q487 295 520 248Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+</svg>

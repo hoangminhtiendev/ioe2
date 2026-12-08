@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><rect x="120" y="760" width="784" height="130" rx="24" fill="#fffdf5"/></g>
+<g filter="url(#paper)"><path d="M120 760 L904 760 L904 790 L120 790Z" fill="#e9e3d0"/></g>
+<g filter="url(#paper)"><path d="M330 745 Q330 700 420 700 Q500 700 520 735 Q540 760 500 775 Q420 790 350 775 Q325 765 330 745Z" fill="#ffffff" stroke="#d9d9e8" stroke-width="4"/></g>
+<g filter="url(#paper)"><path d="M370 700 Q400 650 430 700Z" fill="#ffffff"/></g>
+<g transform="rotate(-25 650 500)">
+<g filter="url(#paper)"><path d="M580 250 L720 250 L740 640 Q740 680 700 680 L600 680 Q560 680 560 640Z" fill="#4a90e2"/></g>
+<g filter="url(#paper)"><path d="M575 400 L725 400 L732 600 L568 600Z" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><circle cx="650" cy="500" r="45" fill="#ffd34d"/></g>
+<g filter="url(#paper)"><path d="M595 250 L605 195 L695 195 L705 250Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M620 195 L625 150 Q650 125 675 150 L680 195Z" fill="#ffffff"/></g>
+</g>
+<g filter="url(#paper)"><rect x="765" y="560" width="150" height="110" rx="30" fill="#e8604c" transform="rotate(-25 840 615)" opacity="0"/></g>
+<g filter="url(#paper)"><path d="M770 800 Q780 740 830 730 Q890 725 905 790 Q900 835 840 840 Q780 845 770 800Z" fill="#ffffff" stroke="#d9d9e8" stroke-width="4"/></g>
+<g filter="url(#paper)"><path d="M770 800 Q780 740 830 730 Q890 725 905 790 Q900 835 840 840 Q780 845 770 800Z" fill="#ffffff" stroke="#d9d9e8" stroke-width="4"/></g>
+</svg>

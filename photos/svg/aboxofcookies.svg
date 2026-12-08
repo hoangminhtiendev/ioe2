@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><path d="M180 520 L844 520 L820 890 L204 890Z" fill="#e8a24c"/></g>
+<g filter="url(#paper)"><circle cx="330" cy="500" r="95" fill="#c98a4b"/></g>
+<circle cx="295" cy="470" r="14" fill="#5a3326"/><circle cx="355" cy="520" r="14" fill="#5a3326"/><circle cx="320" cy="545" r="10" fill="#5a3326"/><circle cx="360" cy="460" r="10" fill="#5a3326"/>
+<g filter="url(#paper)"><circle cx="520" cy="470" r="110" fill="#d49555"/></g>
+<circle cx="480" cy="430" r="16" fill="#5a3326"/><circle cx="550" cy="490" r="16" fill="#5a3326"/><circle cx="500" cy="520" r="11" fill="#5a3326"/><circle cx="560" cy="420" r="11" fill="#5a3326"/>
+<g filter="url(#paper)"><circle cx="705" cy="500" r="95" fill="#c98a4b"/></g>
+<circle cx="670" cy="470" r="14" fill="#5a3326"/><circle cx="735" cy="520" r="14" fill="#5a3326"/><circle cx="700" cy="440" r="10" fill="#5a3326"/><circle cx="680" cy="545" r="10" fill="#5a3326"/>
+<g filter="url(#paper)"><path d="M180 520 L844 520 L830 640 L194 640Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M150 600 L874 600 Q890 600 888 625 L880 700 L144 700 L136 625 Q134 600 150 600Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M204 700 L820 700 L810 890 L214 890Z" fill="#f2b84c"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="795" r="55" fill="#fff6e6"/></g>
+<path d="M485 795 Q512 830 539 795" fill="none" stroke="#e8604c" stroke-width="10" stroke-linecap="round"/>
+<circle cx="495" cy="780" r="7" fill="#3b2c35"/><circle cx="529" cy="780" r="7" fill="#3b2c35"/>
+</svg>

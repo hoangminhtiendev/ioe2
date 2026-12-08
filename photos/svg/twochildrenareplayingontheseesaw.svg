@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<g filter="url(#paper)"><path d="M512 725 L425 865 L599 865 Z" fill="#f2b84b"/></g>
+<g transform="rotate(-8 512 720)">
+<g filter="url(#paper)"><rect x="132" y="705" width="760" height="32" rx="16" fill="#e8604c"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="721" r="20" fill="#8a5a3c"/></g>
+
+<g transform="translate(250 705)">
+<g filter="url(#paper)"><path d="M115 0 L115 -95 M88 -95 L142 -95" fill="none" stroke="#6b6b7a" stroke-width="12" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M0 -30 L85 -30 L100 30" fill="none" stroke="#2f5d8c" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><ellipse cx="108" cy="42" rx="30" ry="16" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><rect x="-48" y="-175" width="96" height="160" rx="42" fill="#f4a3b8"/></g>
+<g filter="url(#paper)"><path d="M20 -140 L100 -95" fill="none" stroke="#f6c29a" stroke-width="28" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="105" cy="-95" r="18" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="-75" cy="-255" r="34" fill="#4a2f27"/></g>
+<g filter="url(#paper)"><circle cx="75" cy="-255" r="34" fill="#4a2f27"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-250" r="85" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M-88 -250 C-95 -345 95 -345 88 -250 Q60 -300 0 -300 Q-60 -300 -88 -250Z" fill="#4a2f27"/></g>
+<ellipse cx="-30" cy="-245" rx="10" ry="14" fill="#3b2c35"/><circle cx="-27" cy="-250" r="4" fill="#fff"/>
+<ellipse cx="30" cy="-245" rx="10" ry="14" fill="#3b2c35"/><circle cx="33" cy="-250" r="4" fill="#fff"/>
+<ellipse cx="-52" cy="-218" rx="15" ry="9" fill="#f08a80" opacity=".65"/><ellipse cx="52" cy="-218" rx="15" ry="9" fill="#f08a80" opacity=".65"/>
+<path d="M-26 -218 Q0 -180 26 -218Z" fill="#a8394a" stroke="#3b2c35" stroke-width="4" stroke-linejoin="round"/>
+</g>
+
+<g transform="translate(774 705) scale(-1 1)">
+<g filter="url(#paper)"><path d="M115 0 L115 -95 M88 -95 L142 -95" fill="none" stroke="#6b6b7a" stroke-width="12" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M0 -30 L85 -30 L100 30" fill="none" stroke="#6b3f50" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><ellipse cx="108" cy="42" rx="30" ry="16" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><rect x="-48" y="-175" width="96" height="160" rx="42" fill="#4aa8c8"/></g>
+<g filter="url(#paper)"><path d="M20 -140 L100 -95" fill="none" stroke="#e9b087" stroke-width="28" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="105" cy="-95" r="18" fill="#e9b087"/></g>
+<g filter="url(#paper)"><circle cx="-85" cy="-250" r="20" fill="#e9b087"/></g>
+<g filter="url(#paper)"><circle cx="85" cy="-250" r="20" fill="#e9b087"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-250" r="85" fill="#e9b087"/></g>
+<g filter="url(#paper)"><path d="M-88 -250 C-100 -350 80 -350 88 -265 Q60 -300 20 -290 Q-30 -280 -60 -295 Q-80 -280 -88 -250Z" fill="#e0a43a"/></g>
+<ellipse cx="-30" cy="-245" rx="10" ry="14" fill="#3b2c35"/><circle cx="-27" cy="-250" r="4" fill="#fff"/>
+<ellipse cx="30" cy="-245" rx="10" ry="14" fill="#3b2c35"/><circle cx="33" cy="-250" r="4" fill="#fff"/>
+<ellipse cx="-52" cy="-218" rx="15" ry="9" fill="#f08a80" opacity=".65"/><ellipse cx="52" cy="-218" rx="15" ry="9" fill="#f08a80" opacity=".65"/>
+<path d="M-26 -218 Q0 -180 26 -218Z" fill="#a8394a" stroke="#3b2c35" stroke-width="4" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

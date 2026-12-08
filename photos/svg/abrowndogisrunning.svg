@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><path d="M760 560 Q840 500 830 420" fill="none" stroke="#8b4a22" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M330 700 L220 800" fill="none" stroke="#6e3818" stroke-width="48" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M400 710 L330 830" fill="none" stroke="#8b4a22" stroke-width="48" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M640 710 L760 790" fill="none" stroke="#6e3818" stroke-width="48" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M580 710 L690 840" fill="none" stroke="#8b4a22" stroke-width="48" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><ellipse cx="530" cy="620" rx="250" ry="130" fill="#a65a2a"/></g>
+<g filter="url(#paper)"><ellipse cx="560" cy="680" rx="150" ry="55" fill="#d9a066"/></g>
+<g filter="url(#paper)"><path d="M300 520 L330 420 L270 380 L230 480Z" fill="#6e3818"/></g>
+<g filter="url(#paper)"><circle cx="300" cy="520" r="115" fill="#a65a2a"/></g>
+<g filter="url(#paper)"><path d="M370 440 Q440 380 430 520 Q400 540 370 500Z" fill="#6e3818"/></g>
+<g filter="url(#paper)"><ellipse cx="230" cy="570" rx="75" ry="55" fill="#d9a066"/></g>
+<g filter="url(#paper)"><ellipse cx="180" cy="545" rx="26" ry="19" fill="#3b2c35"/></g>
+<ellipse cx="290" cy="495" rx="14" ry="19" fill="#3b2c35"/><circle cx="294" cy="488" r="5" fill="#fff"/>
+<ellipse cx="350" cy="500" rx="12" ry="17" fill="#3b2c35"/><circle cx="354" cy="493" r="4" fill="#fff"/>
+<path d="M200 595 Q240 640 290 590Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+<path d="M245 610 Q255 650 275 610Z" fill="#f08a80"/>
+</svg>

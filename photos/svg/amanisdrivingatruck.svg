@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<!-- wheels -->
+<g filter="url(#paper)"><circle cx="270" cy="820" r="85" fill="#3b2c35"/></g>
+<circle cx="270" cy="820" r="35" fill="#cfd6dc"/>
+<g filter="url(#paper)"><circle cx="760" cy="820" r="85" fill="#3b2c35"/></g>
+<circle cx="760" cy="820" r="35" fill="#cfd6dc"/>
+<!-- truck body -->
+<g filter="url(#paper)"><rect x="60" y="330" width="500" height="430" rx="30" fill="#f2a93b"/></g>
+<g filter="url(#paper)"><path d="M580 760 L580 400 Q580 370 610 370 L800 370 Q830 370 850 400 L960 560 Q984 590 984 630 L984 760Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="60" y="720" width="924" height="60" rx="20" fill="#2f5d8c"/></g>
+<!-- wheels front overlap -->
+<g filter="url(#paper)"><circle cx="270" cy="820" r="85" fill="#3b2c35"/></g>
+<circle cx="270" cy="820" r="35" fill="#cfd6dc"/>
+<g filter="url(#paper)"><circle cx="760" cy="820" r="85" fill="#3b2c35"/></g>
+<circle cx="760" cy="820" r="35" fill="#cfd6dc"/>
+<!-- window -->
+<g filter="url(#paper)"><path d="M630 420 L790 420 Q810 420 822 440 L900 560 L630 560Z" fill="#bfe6f5"/></g>
+<!-- man in cab -->
+<g filter="url(#paper)"><path d="M640 560 Q640 500 700 500 Q760 500 760 560Z" fill="#2f5d8c"/></g>
+<g filter="url(#paper)"><circle cx="700" cy="440" r="75" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M625 440 C615 350 700 340 730 365 C775 380 785 420 772 450 Q750 420 740 405 Q690 420 650 405 Q635 430 625 440Z" fill="#4a2f27"/></g>
+<ellipse cx="725" cy="445" rx="9" ry="13" fill="#3b2c35"/>
+<circle cx="728" cy="440" r="4" fill="#fff"/>
+<ellipse cx="765" cy="445" rx="9" ry="13" fill="#3b2c35"/>
+<circle cx="768" cy="440" r="4" fill="#fff"/>
+<ellipse cx="710" cy="478" rx="14" ry="9" fill="#f08a80" opacity=".65"/>
+<path d="M728 478 Q748 500 770 478Z" fill="#a8394a" stroke="#3b2c35" stroke-width="4" stroke-linejoin="round"/>
+<!-- steering wheel and arm -->
+<g filter="url(#paper)"><path d="M670 550 Q720 590 800 590" fill="none" stroke="#2f5d8c" stroke-width="34" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M810 540 L850 650" fill="none" stroke="#3b2c35" stroke-width="16" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><ellipse cx="800" cy="545" rx="22" ry="48" transform="rotate(20 800 545)" fill="none" stroke="#3b2c35" stroke-width="14"/></g>
+<g filter="url(#paper)"><circle cx="805" cy="585" r="20" fill="#f6c29a"/></g>
+<!-- headlight and bumper -->
+<g filter="url(#paper)"><circle cx="955" cy="670" r="22" fill="#fff6a8"/></g>
+<g filter="url(#paper)"><rect x="880" y="590" width="70" height="14" rx="7" fill="#2f5d8c"/></g>
+</svg>

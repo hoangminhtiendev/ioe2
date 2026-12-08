@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<defs>
+<path id="e" d="M0 -72 C40 -72 56 -10 54 18 C52 55 28 72 0 72 C-28 72 -52 55 -54 18 C-56 -10 -40 -72 0 -72Z"/>
+<g id="h"><path d="M-30 -10 Q-28 -40 -10 -52" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".7"/></g>
+</defs>
+<g filter="url(#paper)"><rect x="90" y="430" width="844" height="300" rx="30" fill="#a9733f"/></g>
+<g filter="url(#paper)"><use href="#e" transform="translate(187 525)" fill="#fff3dc"/></g><use href="#h" transform="translate(187 525)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(317 525)" fill="#e9b98a"/></g><use href="#h" transform="translate(317 525)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(447 525)" fill="#fff3dc"/></g><use href="#h" transform="translate(447 525)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(577 525)" fill="#e9b98a"/></g><use href="#h" transform="translate(577 525)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(707 525)" fill="#fff3dc"/></g><use href="#h" transform="translate(707 525)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(837 525)" fill="#e9b98a"/></g><use href="#h" transform="translate(837 525)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(187 645)" fill="#e9b98a"/></g><use href="#h" transform="translate(187 645)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(317 645)" fill="#fff3dc"/></g><use href="#h" transform="translate(317 645)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(447 645)" fill="#e9b98a"/></g><use href="#h" transform="translate(447 645)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(577 645)" fill="#fff3dc"/></g><use href="#h" transform="translate(577 645)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(707 645)" fill="#e9b98a"/></g><use href="#h" transform="translate(707 645)"/>
+<g filter="url(#paper)"><use href="#e" transform="translate(837 645)" fill="#fff3dc"/></g><use href="#h" transform="translate(837 645)"/>
+<g filter="url(#paper)"><path d="M70 705 L954 705 L924 890 L100 890Z" fill="#c98b4d" stroke-linejoin="round"/></g>
+<rect x="120" y="740" width="784" height="14" rx="7" fill="#a9733f" opacity=".5"/>
+</svg>

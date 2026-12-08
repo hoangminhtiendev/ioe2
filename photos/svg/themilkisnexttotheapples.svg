@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<!-- milk carton on left -->
+<g filter="url(#paper)"><path d="M180 480 L400 480 L400 890 L180 890Z" fill="#ffffff"/></g>
+<g filter="url(#paper)"><path d="M180 480 L240 380 L340 380 L400 480Z" fill="#4a90d9"/></g>
+<g filter="url(#paper)"><path d="M240 380 L340 380 L340 330 L240 330Z" fill="#e8f0fa"/></g>
+<g filter="url(#paper)"><rect x="180" y="560" width="220" height="200" fill="#4a90d9"/></g>
+<g filter="url(#paper)"><circle cx="290" cy="660" r="55" fill="#ffffff"/></g>
+<ellipse cx="270" cy="650" rx="9" ry="13" fill="#3b2c35"/>
+<ellipse cx="312" cy="650" rx="9" ry="13" fill="#3b2c35"/>
+<path d="M268 678 Q290 700 314 678" fill="none" stroke="#3b2c35" stroke-width="6" stroke-linecap="round"/>
+<!-- apples on right -->
+<g filter="url(#paper)"><path d="M720 540 Q640 500 590 570 Q550 650 600 760 Q650 800 720 770 Q790 800 840 760 Q890 650 850 570 Q800 500 720 540Z" fill="#e8403c"/></g>
+<g filter="url(#paper)"><path d="M720 540 Q725 500 750 470" fill="none" stroke="#6b4a2f" stroke-width="16" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M745 490 Q800 440 840 480 Q800 520 745 490Z" fill="#5fb85a"/></g>
+<g filter="url(#paper)"><path d="M860 700 Q800 670 770 730 Q745 790 780 860 Q820 895 870 880 Q920 895 960 860 Q990 790 960 730 Q920 670 860 700Z" fill="#f2c230" transform="translate(0 0)"/></g>
+<g filter="url(#paper)"><path d="M865 700 Q868 670 885 650" fill="none" stroke="#6b4a2f" stroke-width="14" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M880 665 Q925 625 955 660 Q925 690 880 665Z" fill="#5fb85a"/></g>
+<ellipse cx="640" cy="600" rx="14" ry="22" fill="#fff" opacity=".35"/>
+</svg>

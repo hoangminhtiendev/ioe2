@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<g filter="url(#paper)"><rect x="70" y="440" width="880" height="360" rx="70" fill="#f7b92e"/></g>
+<g filter="url(#paper)"><path d="M70 700 H950 V740 Q950 800 890 800 H130 Q70 800 70 740Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="110" y="490" width="170" height="130" rx="22" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><rect x="300" y="490" width="170" height="130" rx="22" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><rect x="490" y="490" width="170" height="130" rx="22" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><path d="M700 490 H880 Q910 490 910 520 V690 H700Z" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><rect x="770" y="520" width="8" height="170" fill="#f7b92e"/></g>
+<g filter="url(#paper)"><rect x="915" y="650" width="35" height="40" rx="12" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><circle cx="260" cy="800" r="72" fill="#3b2c35"/></g>
+<circle cx="260" cy="800" r="30" fill="#c9d3da"/>
+<g filter="url(#paper)"><circle cx="760" cy="800" r="72" fill="#3b2c35"/></g>
+<circle cx="760" cy="800" r="30" fill="#c9d3da"/>
+<g filter="url(#paper)"><rect x="60" y="640" width="30" height="40" rx="12" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M40 860 H190" stroke="#fff6e6" stroke-width="14" stroke-linecap="round" fill="none"/></g>
+<g filter="url(#paper)"><path d="M70 900 H150" stroke="#fff6e6" stroke-width="14" stroke-linecap="round" fill="none"/></g>
+<path d="M180 400 Q512 360 850 400" fill="none" stroke="none"/>
+</svg>

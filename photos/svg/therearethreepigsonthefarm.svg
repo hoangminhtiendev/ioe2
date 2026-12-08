@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<g filter="url(#paper)"><rect x="40" y="610" width="944" y2="0" height="34" rx="12" fill="#c98a54"/></g>
+<g filter="url(#paper)"><rect x="40" y="710" width="944" height="34" rx="12" fill="#c98a54"/></g>
+<g filter="url(#paper)"><rect x="80" y="570" width="46" height="250" rx="16" fill="#b0743f"/></g>
+<g filter="url(#paper)"><rect x="370" y="570" width="46" height="250" rx="16" fill="#b0743f"/></g>
+<g filter="url(#paper)"><rect x="610" y="570" width="46" height="250" rx="16" fill="#b0743f"/></g>
+<g filter="url(#paper)"><rect x="900" y="570" width="46" height="250" rx="16" fill="#b0743f"/></g>
+
+<g transform="translate(200 890) scale(0.88)">
+<g filter="url(#paper)"><rect x="-75" y="-60" width="50" height="60" rx="18" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><rect x="25" y="-60" width="50" height="60" rx="18" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-110" rx="115" ry="95" fill="#f9a8bd"/></g>
+<g filter="url(#paper)"><path d="M-70 -265 L-100 -340 L-28 -295Z" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><path d="M70 -265 L100 -340 L28 -295Z" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-210" r="90" fill="#f9a8bd"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-185" rx="42" ry="30" fill="#f27f9f"/></g>
+<ellipse cx="-14" cy="-185" rx="7" ry="11" fill="#a8394a"/><ellipse cx="14" cy="-185" rx="7" ry="11" fill="#a8394a"/>
+<ellipse cx="-40" cy="-235" rx="10" ry="14" fill="#3b2c35"/><circle cx="-37" cy="-240" r="4" fill="#fff"/>
+<ellipse cx="40" cy="-235" rx="10" ry="14" fill="#3b2c35"/><circle cx="43" cy="-240" r="4" fill="#fff"/>
+<ellipse cx="-65" cy="-195" rx="14" ry="9" fill="#f08a80" opacity=".6"/><ellipse cx="65" cy="-195" rx="14" ry="9" fill="#f08a80" opacity=".6"/>
+<path d="M-20 -148 Q0 -132 20 -148" fill="none" stroke="#3b2c35" stroke-width="5" stroke-linecap="round"/>
+</g>
+
+<g transform="translate(824 890) scale(0.88)">
+<g filter="url(#paper)"><rect x="-75" y="-60" width="50" height="60" rx="18" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><rect x="25" y="-60" width="50" height="60" rx="18" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-110" rx="115" ry="95" fill="#f9a8bd"/></g>
+<g filter="url(#paper)"><path d="M-70 -265 L-100 -340 L-28 -295Z" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><path d="M70 -265 L100 -340 L28 -295Z" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-210" r="90" fill="#f9a8bd"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-185" rx="42" ry="30" fill="#f27f9f"/></g>
+<ellipse cx="-14" cy="-185" rx="7" ry="11" fill="#a8394a"/><ellipse cx="14" cy="-185" rx="7" ry="11" fill="#a8394a"/>
+<ellipse cx="-40" cy="-235" rx="10" ry="14" fill="#3b2c35"/><circle cx="-37" cy="-240" r="4" fill="#fff"/>
+<ellipse cx="40" cy="-235" rx="10" ry="14" fill="#3b2c35"/><circle cx="43" cy="-240" r="4" fill="#fff"/>
+<ellipse cx="-65" cy="-195" rx="14" ry="9" fill="#f08a80" opacity=".6"/><ellipse cx="65" cy="-195" rx="14" ry="9" fill="#f08a80" opacity=".6"/>
+<path d="M-20 -148 Q0 -132 20 -148" fill="none" stroke="#3b2c35" stroke-width="5" stroke-linecap="round"/>
+</g>
+
+<g transform="translate(512 890) scale(1.05)">
+<g filter="url(#paper)"><rect x="-75" y="-60" width="50" height="60" rx="18" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><rect x="25" y="-60" width="50" height="60" rx="18" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-110" rx="115" ry="95" fill="#fbb3c4"/></g>
+<g filter="url(#paper)"><path d="M-70 -265 L-100 -340 L-28 -295Z" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><path d="M70 -265 L100 -340 L28 -295Z" fill="#e98aa2"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-210" r="90" fill="#fbb3c4"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-185" rx="42" ry="30" fill="#f27f9f"/></g>
+<ellipse cx="-14" cy="-185" rx="7" ry="11" fill="#a8394a"/><ellipse cx="14" cy="-185" rx="7" ry="11" fill="#a8394a"/>
+<ellipse cx="-40" cy="-235" rx="10" ry="14" fill="#3b2c35"/><circle cx="-37" cy="-240" r="4" fill="#fff"/>
+<ellipse cx="40" cy="-235" rx="10" ry="14" fill="#3b2c35"/><circle cx="43" cy="-240" r="4" fill="#fff"/>
+<ellipse cx="-65" cy="-195" rx="14" ry="9" fill="#f08a80" opacity=".6"/><ellipse cx="65" cy="-195" rx="14" ry="9" fill="#f08a80" opacity=".6"/>
+<path d="M-20 -148 Q0 -132 20 -148" fill="none" stroke="#3b2c35" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>

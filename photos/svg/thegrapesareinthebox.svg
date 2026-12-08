@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<!-- box back interior -->
+<g filter="url(#paper)"><path d="M180 520 L844 520 L844 880 Q844 890 834 890 L190 890 Q180 890 180 880Z" fill="#c98a4b"/></g>
+<!-- grapes cluster -->
+<g filter="url(#paper)"><path d="M512 250 Q520 200 560 170" fill="none" stroke="#6b4a2f" stroke-width="22" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M520 215 Q600 170 650 215 Q600 275 520 235Z" fill="#5fb85a"/></g>
+<g filter="url(#paper)"><g fill="#8a4fbf">
+<circle cx="400" cy="400" r="48"/><circle cx="500" cy="395" r="48"/><circle cx="600" cy="400" r="48"/><circle cx="650" cy="470" r="46"/>
+<circle cx="350" cy="470" r="46"/><circle cx="450" cy="470" r="48"/><circle cx="550" cy="470" r="48"/>
+<circle cx="400" cy="540" r="48"/><circle cx="500" cy="540" r="48"/><circle cx="600" cy="540" r="48"/>
+<circle cx="450" cy="300" r="46"/><circle cx="550" cy="305" r="46"/><circle cx="500" cy="320" r="46"/>
+</g></g>
+<g fill="#b98be0" opacity=".7"><circle cx="385" cy="385" r="12"/><circle cx="485" cy="380" r="12"/><circle cx="585" cy="385" r="12"/><circle cx="435" cy="455" r="12"/><circle cx="535" cy="455" r="12"/><circle cx="485" cy="525" r="12"/><circle cx="385" cy="525" r="12"/><circle cx="585" cy="525" r="12"/><circle cx="435" cy="285" r="11"/><circle cx="535" cy="290" r="11"/></g>
+<!-- more grapes on left -->
+<g filter="url(#paper)"><g fill="#7a42b0">
+<circle cx="270" cy="560" r="44"/><circle cx="330" cy="610" r="0"/><circle cx="700" cy="560" r="44"/>
+</g></g>
+<!-- box front -->
+<g filter="url(#paper)"><path d="M150 600 L874 600 L860 890 Q859 900 849 900 L175 900 Q165 900 164 890Z" fill="#e0a45e"/></g>
+<g filter="url(#paper)"><rect x="130" y="580" width="764" height="60" rx="22" fill="#eab76f"/></g>
+<g filter="url(#paper)"><rect x="440" y="680" width="144" height="40" rx="20" fill="#a8672f"/></g>
+</svg>

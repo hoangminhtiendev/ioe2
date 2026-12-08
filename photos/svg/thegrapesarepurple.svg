@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<g filter="url(#paper)"><path d="M512 190 Q500 130 470 100" fill="none" stroke="#7a5230" stroke-width="30" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M520 200 Q600 90 720 130 Q700 230 580 240 Q540 235 520 200Z" fill="#5fb85a"/></g>
+<g filter="url(#paper)"><circle cx="360" cy="330" r="82" fill="#8a4fc4"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="310" r="82" fill="#8a4fc4"/></g>
+<g filter="url(#paper)"><circle cx="664" cy="330" r="82" fill="#8a4fc4"/></g>
+<g filter="url(#paper)"><circle cx="425" cy="470" r="82" fill="#7a42b5"/></g>
+<g filter="url(#paper)"><circle cx="599" cy="470" r="82" fill="#7a42b5"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="480" r="82" fill="#8a4fc4"/></g>
+<g filter="url(#paper)"><circle cx="465" cy="625" r="82" fill="#8a4fc4"/></g>
+<g filter="url(#paper)"><circle cx="560" cy="625" r="82" fill="#7a42b5"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="760" r="82" fill="#8a4fc4"/></g>
+<ellipse cx="335" cy="300" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 335 300)"/>
+<ellipse cx="487" cy="280" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 487 280)"/>
+<ellipse cx="639" cy="300" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 639 300)"/>
+<ellipse cx="400" cy="440" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 400 440)"/>
+<ellipse cx="574" cy="440" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 574 440)"/>
+<ellipse cx="487" cy="450" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 487 450)"/>
+<ellipse cx="440" cy="595" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 440 595)"/>
+<ellipse cx="487" cy="730" rx="22" ry="14" fill="#fff" opacity=".45" transform="rotate(-35 487 730)"/>
+</svg>

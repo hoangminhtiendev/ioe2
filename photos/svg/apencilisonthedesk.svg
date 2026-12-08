@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<!-- desk legs -->
+<g filter="url(#paper)"><rect x="170" y="680" width="80" height="210" rx="20" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="774" y="680" width="80" height="210" rx="20" fill="#a8683a"/></g>
+<!-- desk top -->
+<g filter="url(#paper)"><rect x="100" y="590" width="824" height="110" rx="35" fill="#d98e4f"/></g>
+<!-- pencil lying on desk -->
+<g transform="rotate(-8 512 560)">
+<g filter="url(#paper)"><rect x="270" y="520" width="380" height="64" rx="10" fill="#f5c931"/></g>
+<g filter="url(#paper)"><rect x="270" y="520" width="380" height="20" rx="10" fill="#f7dc6a"/></g>
+<g filter="url(#paper)"><rect x="620" y="520" width="50" height="64" rx="8" fill="#9aa5b1"/></g>
+<g filter="url(#paper)"><rect x="236" y="520" width="50" height="64" rx="14" fill="#ef6f8a"/></g>
+<g filter="url(#paper)"><path d="M650 520 L760 552 L650 584Z" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M735 545 L760 552 L735 559Z" fill="#3b2c35"/></g>
+</g>
+</svg>

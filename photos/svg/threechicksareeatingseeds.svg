@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<defs>
+<g id="chick">
+<g filter="url(#paper)"><path d="M-30 -10 L-30 50 M30 -10 L30 50" stroke="#f08a2c" stroke-width="14" stroke-linecap="round" fill="none"/></g>
+<g filter="url(#paper)"><path d="M-55 50 L-30 50 L-5 50 M5 50 L30 50 L55 50" stroke="#f08a2c" stroke-width="12" stroke-linecap="round" fill="none"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-90" rx="105" ry="95" fill="#ffd84a"/></g>
+<g filter="url(#paper)"><path d="M-95 -95 Q-140 -60 -105 -30 Q-80 -50 -80 -80Z" fill="#f5c52e"/></g>
+<g filter="url(#paper)"><path d="M95 -95 Q140 -60 105 -30 Q80 -50 80 -80Z" fill="#f5c52e"/></g>
+</g>
+</defs>
+
+<!-- seeds on floor -->
+<g filter="url(#paper)"><ellipse cx="512" cy="880" rx="300" ry="22" fill="#d9a35c"/></g>
+<g filter="url(#paper)"><ellipse cx="400" cy="868" rx="16" ry="8" fill="#8a5a2b"/></g>
+<g filter="url(#paper)"><ellipse cx="520" cy="875" rx="16" ry="8" fill="#8a5a2b"/></g>
+<g filter="url(#paper)"><ellipse cx="640" cy="868" rx="16" ry="8" fill="#8a5a2b"/></g>
+<g filter="url(#paper)"><ellipse cx="300" cy="880" rx="16" ry="8" fill="#8a5a2b"/></g>
+<g filter="url(#paper)"><ellipse cx="730" cy="880" rx="16" ry="8" fill="#8a5a2b"/></g>
+
+<!-- chick 1 left -->
+<g transform="translate(230 820) scale(1.1) rotate(8 0 -90)">
+<use href="#chick"/>
+<g filter="url(#paper)"><path d="M40 -80 L95 -45 L45 -35Z" fill="#f08a2c"/></g>
+<ellipse cx="10" cy="-100" rx="11" ry="15" fill="#3b2c35"/><circle cx="14" cy="-106" r="4" fill="#fff"/>
+<ellipse cx="-30" cy="-70" rx="16" ry="10" fill="#f08a80" opacity=".6"/>
+</g>
+
+<!-- chick 2 center, bigger -->
+<g transform="translate(512 825) scale(1.35) rotate(10 0 -90)">
+<use href="#chick"/>
+<g filter="url(#paper)"><path d="M40 -80 L95 -45 L45 -35Z" fill="#f08a2c"/></g>
+<ellipse cx="10" cy="-100" rx="11" ry="15" fill="#3b2c35"/><circle cx="14" cy="-106" r="4" fill="#fff"/>
+<ellipse cx="-30" cy="-70" rx="16" ry="10" fill="#f08a80" opacity=".6"/>
+<g filter="url(#paper)"><path d="M-5 -190 Q10 -230 30 -195" fill="none" stroke="#f5c52e" stroke-width="12" stroke-linecap="round"/></g>
+</g>
+
+<!-- chick 3 right -->
+<g transform="translate(800 820) scale(1.1) rotate(8 0 -90)">
+<use href="#chick"/>
+<g filter="url(#paper)"><path d="M40 -80 L95 -45 L45 -35Z" fill="#f08a2c"/></g>
+<ellipse cx="10" cy="-100" rx="11" ry="15" fill="#3b2c35"/><circle cx="14" cy="-106" r="4" fill="#fff"/>
+<ellipse cx="-30" cy="-70" rx="16" ry="10" fill="#f08a80" opacity=".6"/>
+</g>
+</svg>

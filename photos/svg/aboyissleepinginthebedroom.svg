@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<!-- bed frame -->
+<g filter="url(#paper)"><rect x="70" y="640" width="884" height="60" rx="20" fill="#a56a43"/></g>
+<g filter="url(#paper)"><rect x="90" y="690" width="50" height="200" rx="16" fill="#8a532f"/></g>
+<g filter="url(#paper)"><rect x="884" y="690" width="50" height="200" rx="16" fill="#8a532f"/></g>
+<g filter="url(#paper)"><rect x="70" y="470" width="60" height="230" rx="24" fill="#8a532f"/></g>
+<!-- mattress -->
+<g filter="url(#paper)"><rect x="110" y="600" width="810" height="70" rx="30" fill="#fff6e6"/></g>
+<!-- pillow -->
+<g filter="url(#paper)"><rect x="140" y="520" width="240" height="100" rx="45" fill="#9fd4f0"/></g>
+<!-- body under blanket -->
+<!-- head -->
+<g filter="url(#paper)"><circle cx="268" cy="500" r="105" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M163 500 C140 380 250 370 285 410 Q330 385 365 450 Q372 480 365 500 Q335 470 320 450 Q250 460 215 440 Q185 470 163 500Z" fill="#4a2f27"/></g>
+<!-- closed eyes -->
+<path d="M215 510 Q232 525 250 510" fill="none" stroke="#3b2c35" stroke-width="6" stroke-linecap="round"/>
+<path d="M290 510 Q308 525 326 510" fill="none" stroke="#3b2c35" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="205" cy="545" rx="18" ry="11" fill="#f08a80" opacity=".65"/>
+<ellipse cx="338" cy="545" rx="18" ry="11" fill="#f08a80" opacity=".65"/>
+<ellipse cx="272" cy="552" rx="14" ry="10" fill="#a8394a" stroke="#3b2c35" stroke-width="4"/>
+<!-- blanket -->
+<g filter="url(#paper)"><path d="M330 600 Q330 560 400 560 L850 560 Q930 560 930 630 L930 690 Q930 710 900 710 L360 710 Q330 710 330 680Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M330 600 Q330 560 400 560 L430 560 L430 710 L360 710 Q330 710 330 680Z" fill="#ff8f7a"/></g>
+<circle cx="540" cy="635" r="18" fill="#fff6e6" opacity=".8"/>
+<circle cx="660" cy="620" r="18" fill="#fff6e6" opacity=".8"/>
+<circle cx="780" cy="645" r="18" fill="#fff6e6" opacity=".8"/>
+<circle cx="600" cy="680" r="14" fill="#fff6e6" opacity=".8"/>
+<circle cx="720" cy="680" r="14" fill="#fff6e6" opacity=".8"/>
+<!-- Zzz as shapes (no letters): moon and stars -->
+<g filter="url(#paper)"><path d="M700 220 A90 90 0 1 0 800 340 A70 70 0 1 1 700 220Z" fill="#ffd95a"/></g>
+<g filter="url(#paper)"><path d="M880 200 L895 235 L932 238 L904 262 L913 298 L880 278 L847 298 L856 262 L828 238 L865 235Z" fill="#ffd95a"/></g>
+<g filter="url(#paper)"><path d="M560 140 L570 165 L596 167 L576 184 L582 210 L560 196 L538 210 L544 184 L524 167 L550 165Z" fill="#ffd95a"/></g>
+</svg>

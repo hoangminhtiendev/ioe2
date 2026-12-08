@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<!-- shower pipe and head -->
+<g filter="url(#paper)"><rect x="770" y="120" width="30" height="520" rx="12" fill="#9aa7b4"/></g>
+<g filter="url(#paper)"><path d="M785 130 L560 130" fill="none" stroke="#9aa7b4" stroke-width="30" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M470 140 Q560 110 650 140 L620 190 L500 190Z" fill="#c9d3dc"/></g>
+<!-- water drops -->
+<g fill="#5bb8e8">
+<path d="M500 215 q-10 22 0 30 q10 -8 0 -30z"/><path d="M540 235 q-10 22 0 30 q10 -8 0 -30z"/><path d="M580 215 q-10 22 0 30 q10 -8 0 -30z"/><path d="M620 235 q-10 22 0 30 q10 -8 0 -30z"/>
+<path d="M520 300 q-10 22 0 30 q10 -8 0 -30z"/><path d="M600 310 q-10 22 0 30 q10 -8 0 -30z"/>
+<path d="M360 330 q-10 22 0 30 q10 -8 0 -30z"/><path d="M680 340 q-10 22 0 30 q10 -8 0 -30z"/>
+<path d="M370 520 q-10 22 0 30 q10 -8 0 -30z"/><path d="M670 560 q-10 22 0 30 q10 -8 0 -30z"/>
+<path d="M350 700 q-10 22 0 30 q10 -8 0 -30z"/><path d="M690 720 q-10 22 0 30 q10 -8 0 -30z"/>
+</g>
+<g transform="translate(560 890) scale(1.1)">
+<!-- legs -->
+<g filter="url(#paper)"><path d="M-40 -190 L-45 -45" fill="none" stroke="#f6c29a" stroke-width="56" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M40 -190 L45 -45" fill="none" stroke="#f6c29a" stroke-width="56" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-87 -8 Q-85 -58 -45 -58 Q-5 -58 -3 -8Z" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M3 -8 Q5 -58 45 -58 Q85 -58 87 -8Z" fill="#f6c29a"/></g>
+<!-- towel around waist -->
+<g filter="url(#paper)"><path d="M-85 -270 L85 -270 L80 -140 Q0 -120 -80 -140Z" fill="#4fb3a9"/></g>
+<!-- torso -->
+<g filter="url(#paper)"><path d="M-55 -390 Q0 -365 55 -390 Q90 -375 90 -330 L82 -265 Q0 -250 -82 -265 L-90 -330 Q-90 -375 -55 -390Z" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><rect x="-24" y="-420" width="48" height="60" rx="20" fill="#f6c29a"/></g>
+<!-- arms raised, washing hair -->
+<g filter="url(#paper)"><path d="M-72 -345 Q-150 -380 -105 -520" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M72 -345 Q150 -380 105 -520" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></g>
+<!-- head -->
+<g filter="url(#paper)"><circle cx="-112" cy="-490" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="112" cy="-490" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-505" r="115" fill="#f6c29a"/></g>
+<!-- wet hair with soap foam -->
+<g filter="url(#paper)"><path d="M-118 -505 C-140 -640 -40 -665 15 -635 Q40 -668 70 -632 C125 -615 135 -560 118 -505 Q95 -540 90 -565 Q20 -540 -30 -575 Q-60 -540 -95 -548 Q-100 -520 -118 -505Z" fill="#4a2f27"/></g>
+<g filter="url(#paper)"><circle cx="-60" cy="-635" r="30" fill="#fff"/><circle cx="-15" cy="-665" r="36" fill="#fff"/><circle cx="40" cy="-650" r="32" fill="#fff"/><circle cx="85" cy="-620" r="26" fill="#fff"/></g>
+<!-- hands on head -->
+<g filter="url(#paper)"><circle cx="-105" cy="-520" r="27" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="105" cy="-520" r="27" fill="#f6c29a"/></g>
+<!-- face: closed happy eyes -->
+<path d="M-60 -488 Q-42 -510 -24 -488" fill="none" stroke="#3b2c35" stroke-width="7" stroke-linecap="round"/>
+<path d="M24 -488 Q42 -510 60 -488" fill="none" stroke="#3b2c35" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="-68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<ellipse cx="68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<path d="M-34 -452 Q0 -405 34 -452Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<!-- bubbles -->
+<g fill="#fff" stroke="#5bb8e8" stroke-width="4"><circle cx="330" cy="600" r="18"/><circle cx="715" cy="450" r="14"/><circle cx="300" cy="460" r="12"/></g>
+</svg>

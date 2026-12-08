@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<!-- small pile on right -->
+<g filter="url(#paper)"><rect x="640" y="760" width="130" height="130" rx="16" fill="#4fb3d9"/></g>
+<g filter="url(#paper)"><rect x="780" y="770" width="120" height="120" rx="16" fill="#f2c94c"/></g>
+<g filter="url(#paper)"><rect x="700" y="640" width="130" height="120" rx="16" fill="#8bc34a" transform="rotate(-8 765 700)"/></g>
+<circle cx="705" cy="825" r="26" fill="#fff" opacity=".8"/>
+<path d="M820 830 L860 830 L840 800Z" fill="#fff" opacity=".8"/>
+<rect x="735" y="670" width="60" height="60" rx="10" fill="#fff" opacity=".8" transform="rotate(-8 765 700)"/>
+<!-- main block -->
+<g filter="url(#paper)"><path d="M150 450 L260 360 L560 360 L450 450Z" fill="#f0b97a"/></g>
+<g filter="url(#paper)"><path d="M450 450 L560 360 L560 700 L450 890Z" fill="#c98a4b"/></g>
+<g filter="url(#paper)"><rect x="150" y="450" width="300" height="440" rx="22" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="190" y="490" width="220" height="220" rx="30" fill="#ffd34d"/></g>
+<circle cx="300" cy="600" r="62" fill="#e8604c"/>
+<path d="M300 760 L360 840 L240 840Z" fill="#ffd34d"/>
+<ellipse cx="180" cy="520" rx="8" ry="40" fill="#fff" opacity=".35"/>
+</svg>

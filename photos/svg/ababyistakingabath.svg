@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<g filter="url(#paper)"><rect x="470" y="540" width="84" height="80" rx="30" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M400 720 Q400 590 512 590 Q624 590 624 720Z" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M440 640 Q380 600 350 540" fill="none" stroke="#f6c29a" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><rect x="285" y="440" width="110" height="80" rx="30" fill="#ffd54a" transform="rotate(-15 340 480)"/></g>
+<circle cx="315" cy="470" r="6" fill="#e0a800"/><circle cx="350" cy="490" r="7" fill="#e0a800"/><circle cx="330" cy="505" r="5" fill="#e0a800"/>
+<g filter="url(#paper)"><circle cx="350" cy="535" r="30" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M584 640 Q650 620 690 575" fill="none" stroke="#f6c29a" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><circle cx="705" cy="500" r="48" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><circle cx="735" cy="440" r="32" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><path d="M757 438 L800 448 L757 460Z" fill="#f2792f"/></g>
+<circle cx="740" cy="433" r="5" fill="#3b2c35"/>
+<g filter="url(#paper)"><circle cx="695" cy="575" r="30" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="388" cy="455" r="26" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="636" cy="455" r="26" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="440" r="125" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M440 345 Q470 300 512 330 Q555 300 585 345 Q512 370 440 345Z" fill="#8a4b2f"/></g>
+<g filter="url(#paper)"><circle cx="470" cy="325" r="30" fill="#fff"/></g>
+<g filter="url(#paper)"><circle cx="520" cy="305" r="38" fill="#fff"/></g>
+<g filter="url(#paper)"><circle cx="570" cy="330" r="28" fill="#fff"/></g>
+<ellipse cx="468" cy="445" rx="14" ry="19" fill="#3b2c35"/><circle cx="473" cy="438" r="5" fill="#fff"/>
+<ellipse cx="556" cy="445" rx="14" ry="19" fill="#3b2c35"/><circle cx="561" cy="438" r="5" fill="#fff"/>
+<ellipse cx="430" cy="485" rx="22" ry="13" fill="#f08a80" opacity=".7"/>
+<ellipse cx="594" cy="485" rx="22" ry="13" fill="#f08a80" opacity=".7"/>
+<path d="M486 490 Q512 530 538 490Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+<g filter="url(#paper)"><rect x="230" y="850" width="70" height="40" rx="18" fill="#f2a93b"/></g>
+<g filter="url(#paper)"><rect x="724" y="850" width="70" height="40" rx="18" fill="#f2a93b"/></g>
+<g filter="url(#paper)"><path d="M180 690 L844 690 L820 830 Q810 862 770 862 L254 862 Q214 862 204 830Z" fill="#5bb5e0"/></g>
+<g filter="url(#paper)"><rect x="165" y="660" width="694" height="56" rx="28" fill="#f4f8fb"/></g>
+<g filter="url(#paper)"><circle cx="300" cy="650" r="34" fill="#fff"/></g>
+<g filter="url(#paper)"><circle cx="350" cy="640" r="26" fill="#fff"/></g>
+<g filter="url(#paper)"><circle cx="450" cy="645" r="30" fill="#fff"/></g>
+<g filter="url(#paper)"><circle cx="580" cy="650" r="34" fill="#fff"/></g>
+<g filter="url(#paper)"><circle cx="740" cy="645" r="36" fill="#fff"/></g>
+<g filter="url(#paper)"><circle cx="800" cy="655" r="24" fill="#fff"/></g>
+<circle cx="240" cy="560" r="22" fill="#bfe6f7" stroke="#fff" stroke-width="5"/>
+<circle cx="280" cy="380" r="16" fill="#bfe6f7" stroke="#fff" stroke-width="5"/>
+<circle cx="800" cy="560" r="26" fill="#bfe6f7" stroke="#fff" stroke-width="5"/>
+<circle cx="830" cy="420" r="14" fill="#bfe6f7" stroke="#fff" stroke-width="5"/>
+<circle cx="220" cy="460" r="12" fill="#bfe6f7" stroke="#fff" stroke-width="5"/>
+</svg>

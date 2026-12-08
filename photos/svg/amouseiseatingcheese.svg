@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<!-- tail -->
+<g filter="url(#paper)"><path d="M300 840 Q180 840 190 740 Q196 680 140 670" fill="none" stroke="#f0a7b5" stroke-width="20" stroke-linecap="round"/></g>
+<!-- cheese -->
+<g filter="url(#paper)"><path d="M560 890 L560 740 Q560 720 585 715 L900 680 Q930 680 930 710 L930 890Z" fill="#ffc933"/></g>
+<g filter="url(#paper)"><path d="M560 740 Q560 720 585 715 L900 680 Q930 680 930 710 L930 735 L560 770Z" fill="#ffdc5e"/></g>
+<circle cx="680" cy="820" r="26" fill="#f0a91a"/>
+<circle cx="800" cy="780" r="20" fill="#f0a91a"/>
+<circle cx="870" cy="850" r="24" fill="#f0a91a"/>
+<!-- body -->
+<g filter="url(#paper)"><ellipse cx="400" cy="740" rx="170" ry="150" fill="#a9a9b8"/></g>
+<g filter="url(#paper)"><ellipse cx="420" cy="780" rx="100" ry="100" fill="#d9d9e3"/></g>
+<!-- feet -->
+<g filter="url(#paper)"><ellipse cx="320" cy="880" rx="55" ry="26" fill="#f0a7b5"/></g>
+<g filter="url(#paper)"><ellipse cx="470" cy="880" rx="55" ry="26" fill="#f0a7b5"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><circle cx="300" cy="400" r="85" fill="#a9a9b8"/></g>
+<circle cx="300" cy="400" r="52" fill="#f0a7b5"/>
+<g filter="url(#paper)"><circle cx="500" cy="380" r="85" fill="#a9a9b8"/></g>
+<circle cx="500" cy="380" r="52" fill="#f0a7b5"/>
+<!-- head -->
+<g filter="url(#paper)"><path d="M250 520 Q250 400 390 400 Q530 410 600 520 Q620 590 560 630 Q480 660 360 650 Q250 630 250 520Z" fill="#a9a9b8"/></g>
+<!-- arms holding cheese -->
+<g filter="url(#paper)"><path d="M470 700 Q540 700 590 690" fill="none" stroke="#a9a9b8" stroke-width="44" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="592" cy="690" r="26" fill="#f0a7b5"/></g>
+<!-- bitten cheese chunk in mouth -->
+<g filter="url(#paper)"><path d="M545 595 L600 575 L590 625Z" fill="#ffc933"/></g>
+<!-- nose -->
+<g filter="url(#paper)"><circle cx="610" cy="525" r="26" fill="#e8607a"/></g>
+<!-- eyes -->
+<ellipse cx="420" cy="500" rx="17" ry="24" fill="#3b2c35"/>
+<circle cx="425" cy="491" r="7" fill="#fff"/>
+<ellipse cx="520" cy="495" rx="15" ry="22" fill="#3b2c35"/>
+<circle cx="525" cy="487" r="6" fill="#fff"/>
+<ellipse cx="380" cy="570" rx="22" ry="13" fill="#f08a80" opacity=".65"/>
+<!-- mouth -->
+<path d="M480 585 Q530 625 580 590" fill="none" stroke="#3b2c35" stroke-width="6" stroke-linecap="round"/>
+<!-- whiskers -->
+<path d="M570 545 L660 525 M570 560 L665 565" stroke="#3b2c35" stroke-width="4" stroke-linecap="round"/>
+</svg>

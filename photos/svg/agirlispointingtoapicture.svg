@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><rect x="730" y="290" width="240" height="270" rx="18" fill="#c98a4b"/></g>
+<g filter="url(#paper)"><rect x="750" y="310" width="200" height="230" rx="8" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><rect x="750" y="310" width="200" height="230" rx="8" fill="#9fd8f0"/></g>
+<g filter="url(#paper)"><path d="M750 500 Q820 400 890 480 Q925 450 950 470 L950 540 L750 540Z" fill="#6cc070"/></g>
+<g filter="url(#paper)"><circle cx="900" cy="365" r="26" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><rect x="800" y="440" width="14" height="40" fill="#8a5a3c"/></g>
+<g filter="url(#paper)"><circle cx="807" cy="425" r="30" fill="#3f9b57"/></g>
+
+<g transform="translate(400 890)">
+<g filter="url(#paper)"><path d="M-40 -190 L-45 -45" fill="none" stroke="#f6c29a" stroke-width="44" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-87 -8 Q-85 -58 -45 -58 Q-5 -58 -3 -8Z" fill="#c0476a"/></g>
+<g filter="url(#paper)"><path d="M40 -190 L45 -45" fill="none" stroke="#f6c29a" stroke-width="44" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M3 -8 Q5 -58 45 -58 Q85 -58 87 -8Z" fill="#c0476a"/></g>
+<g filter="url(#paper)"><path d="M-80 -375 Q0 -395 80 -375 L112 -165 Q0 -140 -112 -165Z" fill="#7c5cd6"/></g>
+<g filter="url(#paper)"><path d="M-72 -345 Q-110 -290 -114 -215" fill="none" stroke="#f6c29a" stroke-width="36" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="-114" cy="-215" r="26" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M-72 -345 L-92 -322" fill="none" stroke="#7c5cd6" stroke-width="52" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><rect x="-24" y="-420" width="48" height="60" rx="20" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="-128" cy="-540" r="40" fill="#5a3523"/></g>
+<g filter="url(#paper)"><circle cx="128" cy="-540" r="40" fill="#5a3523"/></g>
+<g filter="url(#paper)"><circle cx="-112" cy="-490" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="112" cy="-490" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-505" r="115" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M-118 -505 C-140 -640 -40 -665 15 -635 Q40 -668 70 -632 C125 -615 135 -560 118 -505 Q95 -540 90 -565 Q20 -540 -30 -575 Q-60 -540 -95 -548 Q-100 -520 -118 -505Z" fill="#5a3523"/></g>
+<g filter="url(#paper)"><path d="M-150 -580 L-110 -560 L-150 -535Z M-106 -580 L-146 -560 L-106 -535Z" fill="#ff5d8f"/></g>
+<g filter="url(#paper)"><path d="M150 -580 L110 -560 L150 -535Z M106 -580 L146 -560 L106 -535Z" fill="#ff5d8f"/></g>
+<ellipse cx="-38" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="-32" cy="-495" r="5" fill="#fff"/>
+<ellipse cx="46" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="52" cy="-495" r="5" fill="#fff"/>
+<ellipse cx="-68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<ellipse cx="68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<path d="M-30 -450 Q5 -410 38 -450Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+<g filter="url(#paper)"><path d="M72 -345 L255 -440" fill="none" stroke="#f6c29a" stroke-width="36" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M72 -345 L100 -360" fill="none" stroke="#7c5cd6" stroke-width="52" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="258" cy="-441" r="24" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M265 -444 L318 -456" fill="none" stroke="#f6c29a" stroke-width="16" stroke-linecap="round"/></g>
+</g>
+</svg>

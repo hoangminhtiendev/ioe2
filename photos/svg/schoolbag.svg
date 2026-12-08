@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<!-- top handle -->
+<g filter="url(#paper)"><path d="M440 250 Q440 170 512 170 Q584 170 584 250" fill="none" stroke="#1f4f8f" stroke-width="30" stroke-linecap="round"/></g>
+<!-- main body -->
+<g filter="url(#paper)"><path d="M290 380 Q290 235 512 235 Q734 235 734 380 L750 800 Q750 890 660 890 L364 890 Q274 890 274 800Z" fill="#3b82d6"/></g>
+<!-- straps sides -->
+<g filter="url(#paper)"><path d="M290 400 Q240 560 275 780" fill="none" stroke="#1f4f8f" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M734 400 Q784 560 749 780" fill="none" stroke="#1f4f8f" stroke-width="40" stroke-linecap="round"/></g>
+<!-- top zip line -->
+<path d="M350 330 Q512 290 674 330" fill="none" stroke="#1f4f8f" stroke-width="10" stroke-linecap="round"/>
+<g filter="url(#paper)"><circle cx="512" cy="312" r="16" fill="#ffc83d"/></g>
+<!-- front pocket -->
+<g filter="url(#paper)"><path d="M340 560 Q340 520 380 520 L644 520 Q684 520 684 560 L690 800 Q690 850 640 850 L384 850 Q334 850 334 800Z" fill="#5aa0ec"/></g>
+<!-- pocket flap -->
+<g filter="url(#paper)"><path d="M340 560 Q340 520 380 520 L644 520 Q684 520 684 560 L684 600 Q512 635 340 600Z" fill="#2f6bb8"/></g>
+<!-- pocket zip -->
+<path d="M370 690 L654 690" stroke="#1f4f8f" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 8"/>
+<g filter="url(#paper)"><circle cx="512" cy="690" r="0" fill="#ffc83d"/></g>
+<g filter="url(#paper)"><rect x="494" y="690" width="36" height="56" rx="14" fill="#ffc83d"/></g>
+<!-- details -->
+<circle cx="512" cy="765" r="0" fill="#fff"/>
+<g filter="url(#paper)"><circle cx="512" cy="580" r="20" fill="#ffc83d"/></g>
+<path d="M380 820 Q512 835 644 820" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+</svg>

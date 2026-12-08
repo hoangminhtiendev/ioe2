@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<!-- legs -->
+<g filter="url(#paper)"><ellipse cx="400" cy="860" rx="85" ry="45" fill="#9a6238"/></g>
+<g filter="url(#paper)"><ellipse cx="624" cy="860" rx="85" ry="45" fill="#9a6238"/></g>
+<!-- body -->
+<g filter="url(#paper)"><ellipse cx="512" cy="680" rx="210" ry="215" fill="#b97a45"/></g>
+<g filter="url(#paper)"><ellipse cx="512" cy="710" rx="125" ry="150" fill="#e8b97e"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><circle cx="365" cy="285" r="52" fill="#b97a45"/></g>
+<g filter="url(#paper)"><circle cx="659" cy="285" r="52" fill="#b97a45"/></g>
+<circle cx="365" cy="288" r="26" fill="#e8b97e"/>
+<circle cx="659" cy="288" r="26" fill="#e8b97e"/>
+<!-- head -->
+<g filter="url(#paper)"><circle cx="512" cy="380" r="170" fill="#b97a45"/></g>
+<g filter="url(#paper)"><ellipse cx="512" cy="440" rx="85" ry="65" fill="#e8b97e"/></g>
+<ellipse cx="512" cy="415" rx="30" ry="20" fill="#3b2c35"/>
+<!-- eyes closed happy -->
+<path d="M410 355 Q440 325 470 355" fill="none" stroke="#3b2c35" stroke-width="10" stroke-linecap="round"/>
+<path d="M554 355 Q584 325 614 355" fill="none" stroke="#3b2c35" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="400" cy="420" rx="22" ry="13" fill="#f08a80" opacity=".65"/>
+<ellipse cx="624" cy="420" rx="22" ry="13" fill="#f08a80" opacity=".65"/>
+<!-- open mouth -->
+<path d="M488 455 Q512 495 536 455Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+<!-- honey pot -->
+<g filter="url(#paper)"><path d="M420 640 Q410 800 470 825 L570 825 Q630 800 620 640Z" fill="#d9822b"/></g>
+<g filter="url(#paper)"><path d="M405 640 Q405 615 440 615 L600 615 Q635 615 635 640 Q635 660 600 660 L440 660 Q405 660 405 640Z" fill="#ffc933"/></g>
+<path d="M450 660 Q455 700 475 700 Q490 700 490 660Z" fill="#ffc933"/>
+<path d="M545 660 Q548 685 562 685 Q575 685 575 660Z" fill="#ffc933"/>
+<!-- arms holding pot -->
+<g filter="url(#paper)"><path d="M340 600 Q330 700 425 725" fill="none" stroke="#b97a45" stroke-width="62" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M684 600 Q694 700 599 725" fill="none" stroke="#b97a45" stroke-width="62" stroke-linecap="round"/></g>
+<!-- hand with honey to mouth -->
+<g filter="url(#paper)"><circle cx="425" cy="725" r="34" fill="#9a6238"/></g>
+<g filter="url(#paper)"><circle cx="599" cy="725" r="34" fill="#9a6238"/></g>
+<!-- honey drip on chin -->
+<path d="M500 490 Q504 520 514 520 Q524 520 526 490Z" fill="#ffc933"/>
+</svg>

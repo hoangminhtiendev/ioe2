@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<!-- Carton -->
+<g filter="url(#paper)"><path d="M180 380 L400 380 L400 890 L180 890Z" fill="#ffffff"/></g>
+<g filter="url(#paper)"><path d="M180 380 L240 270 L460 270 L400 380Z" fill="#9fd0f2"/></g>
+<g filter="url(#paper)"><path d="M400 380 L460 270 L460 780 L400 890Z" fill="#cfe6f7"/></g>
+<g filter="url(#paper)"><rect x="180" y="380" width="220" height="90" fill="#4a90d9"/></g>
+<g filter="url(#paper)"><rect x="180" y="800" width="220" height="90" fill="#4a90d9"/></g>
+<!-- Cow picture -->
+<g filter="url(#paper)"><circle cx="290" cy="620" r="85" fill="#ffffff" stroke="#3b2c35" stroke-width="0"/></g>
+<g filter="url(#paper)"><path d="M215 560 Q190 520 225 530 Q245 545 250 565Z" fill="#3b2c35"/></g>
+<g filter="url(#paper)"><path d="M365 560 Q390 520 355 530 Q335 545 330 565Z" fill="#3b2c35"/></g>
+<g filter="url(#paper)"><path d="M240 545 Q290 520 340 545 Q345 575 330 590 Q290 570 250 590 Q235 575 240 545Z" fill="#3b2c35"/></g>
+<g filter="url(#paper)"><ellipse cx="290" cy="660" rx="52" ry="38" fill="#f6a5b5"/></g>
+<ellipse cx="268" cy="612" rx="9" ry="12" fill="#3b2c35"/>
+<ellipse cx="312" cy="612" rx="9" ry="12" fill="#3b2c35"/>
+<circle cx="271" cy="608" r="3" fill="#fff"/><circle cx="315" cy="608" r="3" fill="#fff"/>
+<ellipse cx="274" cy="660" rx="6" ry="9" fill="#a8394a"/>
+<ellipse cx="306" cy="660" rx="6" ry="9" fill="#a8394a"/>
+<!-- Glass -->
+<g filter="url(#paper)"><path d="M580 400 L850 400 L820 890 L610 890Z" fill="#e3f3fb" opacity="0.9"/></g>
+<g filter="url(#paper)"><path d="M589 520 L841 520 L820 890 L610 890Z" fill="#ffffff"/></g>
+<g filter="url(#paper)"><path d="M589 520 Q650 495 715 520 Q780 545 841 520 L842 535 L588 535Z" fill="#f4f8fc"/></g>
+<path d="M620 560 L630 840" stroke="#d6e8f5" stroke-width="18" stroke-linecap="round" fill="none"/>
+<path d="M610 430 L622 480" stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none"/>
+</svg>

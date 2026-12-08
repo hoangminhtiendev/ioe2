@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<!-- desk -->
+<g filter="url(#paper)"><rect x="150" y="610" width="724" height="40" rx="14" fill="#c98a52"/></g>
+<g filter="url(#paper)"><rect x="190" y="645" width="50" height="245" rx="10" fill="#a8693a"/></g>
+<g filter="url(#paper)"><rect x="784" y="645" width="50" height="245" rx="10" fill="#a8693a"/></g>
+<!-- chair -->
+<g filter="url(#paper)"><rect x="300" y="470" width="30" height="300" rx="14" fill="#5aa6c9"/></g>
+<g filter="url(#paper)"><rect x="300" y="740" width="230" height="36" rx="14" fill="#5aa6c9"/></g>
+<g filter="url(#paper)"><rect x="310" y="776" width="24" height="114" rx="8" fill="#3f86a8"/></g>
+<g filter="url(#paper)"><rect x="500" y="776" width="24" height="114" rx="8" fill="#3f86a8"/></g>
+<!-- character -->
+<g transform="translate(430 890) scale(0.95)">
+<g filter="url(#paper)"><path d="M-40 -190 L-45 -45" fill="none" stroke="#7b5ea7" stroke-width="66" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M40 -190 L45 -45" fill="none" stroke="#7b5ea7" stroke-width="66" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-87 -8 Q-85 -58 -45 -58 Q-5 -58 -3 -8Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M3 -8 Q5 -58 45 -58 Q85 -58 87 -8Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="-24" y="-420" width="48" height="60" rx="20" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M-55 -390 Q0 -365 55 -390 Q90 -375 90 -330 L82 -200 Q0 -180 -82 -200 L-90 -330 Q-90 -375 -55 -390Z" fill="#f5a3c0"/></g>
+<!-- hair back -->
+<g filter="url(#paper)"><path d="M-125 -500 C-150 -660 150 -660 125 -500 L135 -380 Q100 -360 90 -400 L-90 -400 Q-100 -360 -135 -380Z" fill="#6b3f2a"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-505" r="115" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M-118 -505 C-140 -640 -40 -665 15 -635 Q40 -668 70 -632 C125 -615 135 -560 118 -505 Q95 -540 90 -565 Q20 -540 -30 -575 Q-60 -540 -95 -548 Q-100 -520 -118 -505Z" fill="#6b3f2a"/></g>
+<!-- eyes looking down -->
+<path d="M-58 -480 Q-42 -468 -26 -480" fill="none" stroke="#3b2c35" stroke-width="7" stroke-linecap="round"/>
+<path d="M26 -480 Q42 -468 58 -480" fill="none" stroke="#3b2c35" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="-68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<ellipse cx="68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<path d="M-20 -447 Q0 -430 20 -447" fill="none" stroke="#3b2c35" stroke-width="6" stroke-linecap="round"/>
+</g>
+<!-- book and paper on desk -->
+<g filter="url(#paper)"><path d="M440 610 L520 575 L700 575 L720 610Z" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><path d="M470 600 L540 580 L660 580 L675 600Z" fill="#9fd4a0"/></g>
+<path d="M500 596 L640 596 M510 588 L650 588" stroke="#7a9a7a" stroke-width="4"/>
+<!-- arms -->
+<g filter="url(#paper)"><path d="M385 560 Q430 600 520 585" fill="none" stroke="#f6c29a" stroke-width="36" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M385 560 L405 580" fill="none" stroke="#f5a3c0" stroke-width="54" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M480 560 Q500 590 540 585" fill="none" stroke="#f6c29a" stroke-width="34" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="525" cy="584" r="22" fill="#f6c29a"/></g>
+<!-- pencil -->
+<g filter="url(#paper)"><path d="M520 590 L590 540" stroke="#f2c230" stroke-width="12" stroke-linecap="round"/></g>
+<!-- bed hint & lamp -->
+<g filter="url(#paper)"><rect x="790" y="470" width="14" height="140" rx="6" fill="#4a5d8c"/></g>
+<g filter="url(#paper)"><path d="M760 480 Q797 400 834 480Z" fill="#f2c230"/></g>
+<!-- bed -->
+<g filter="url(#paper)"><rect x="880" y="700" width="104" height="190" rx="22" fill="#9d7be0"/></g>
+<g filter="url(#paper)"><rect x="890" y="690" width="84" height="50" rx="20" fill="#fff6e6"/></g>
+</svg>

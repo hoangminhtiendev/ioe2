@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<g filter="url(#paper)"><path d="M230 165 L110 890" fill="none" stroke="#2f5d8c" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M230 165 L350 890" fill="none" stroke="#2f5d8c" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M794 165 L674 890" fill="none" stroke="#2f5d8c" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M794 165 L914 890" fill="none" stroke="#2f5d8c" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><rect x="170" y="135" width="684" height="56" rx="28" fill="#e8604c"/></g>
+<g transform="rotate(4 512 190)">
+<g filter="url(#paper)"><path d="M400 200 L400 650" fill="none" stroke="#8a93a6" stroke-width="14" stroke-linecap="round" stroke-dasharray="28 10"/></g>
+<g filter="url(#paper)"><path d="M624 200 L624 650" fill="none" stroke="#8a93a6" stroke-width="14" stroke-linecap="round" stroke-dasharray="28 10"/></g>
+<g filter="url(#paper)"><circle cx="400" cy="195" r="20" fill="#ffd166"/></g>
+<g filter="url(#paper)"><circle cx="624" cy="195" r="20" fill="#ffd166"/></g>
+<g filter="url(#paper)"><rect x="340" y="640" width="344" height="60" rx="28" fill="#f2b631"/></g>
+<path d="M370 664 L654 664" stroke="#fff3c4" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+<g filter="url(#paper)"><circle cx="400" cy="645" r="12" fill="#8a93a6"/></g>
+<g filter="url(#paper)"><circle cx="624" cy="645" r="12" fill="#8a93a6"/></g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<g filter="url(#paper)"><path d="M370 230 Q440 270 512 270 Q584 270 654 230 L860 330 L780 520 L700 485 L710 800 Q512 830 314 800 L324 485 L244 520 L164 330Z" fill="#3b82d6" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M370 230 Q440 335 512 335 Q584 335 654 230 Q584 270 512 270 Q440 270 370 230Z" fill="#2a63a8"/></g>
+<g filter="url(#paper)"><path d="M244 520 L164 330 L215 306 L300 450Z" fill="#2f6fba"/></g>
+<g filter="url(#paper)"><path d="M780 520 L860 330 L809 306 L724 450Z" fill="#2f6fba"/></g>
+<g filter="url(#paper)"><path d="M512 400 L535 450 L588 455 L548 490 L560 543 L512 515 L464 543 L476 490 L436 455 L489 450Z" fill="#ffd23f"/></g>
+</svg>

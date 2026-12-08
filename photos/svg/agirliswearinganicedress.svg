@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<g transform="translate(512 890) scale(1.1)">
+<!-- legs -->
+<g filter="url(#paper)"><path d="M-35 -170 L-38 -45" fill="none" stroke="#f6c29a" stroke-width="30" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M35 -170 L38 -45" fill="none" stroke="#f6c29a" stroke-width="30" stroke-linecap="round"/></g>
+<!-- shoes -->
+<g filter="url(#paper)"><path d="M-85 -8 Q-83 -58 -43 -58 Q-3 -58 -1 -8Z" fill="#c2406a"/></g>
+<g filter="url(#paper)"><path d="M1 -8 Q3 -58 43 -58 Q83 -58 85 -8Z" fill="#c2406a"/></g>
+<!-- arms behind dress -->
+<g filter="url(#paper)"><path d="M-72 -345 Q-120 -290 -112 -215" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M72 -345 Q120 -290 112 -215" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><circle cx="-112" cy="-212" r="27" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="112" cy="-212" r="27" fill="#f6c29a"/></g>
+<!-- dress skirt -->
+<g filter="url(#paper)"><path d="M-70 -260 L70 -260 Q150 -150 175 -95 Q0 -60 -175 -95 Q-150 -150 -70 -260Z" fill="#a46bd6"/></g>
+<g filter="url(#paper)"><path d="M-160 -112 Q0 -78 160 -112 L175 -95 Q0 -60 -175 -95Z" fill="#f7c948"/></g>
+<!-- bodice -->
+<g filter="url(#paper)"><path d="M-55 -390 Q0 -365 55 -390 Q90 -375 85 -330 L72 -235 Q0 -215 -72 -235 L-85 -330 Q-90 -375 -55 -390Z" fill="#c58cf0"/></g>
+<g filter="url(#paper)"><rect x="-75" y="-262" width="150" height="28" rx="12" fill="#f7c948"/></g>
+<!-- bow -->
+<g filter="url(#paper)"><path d="M0 -248 L-32 -272 L-32 -224Z M0 -248 L32 -272 L32 -224Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-248" r="10" fill="#e8604c"/></g>
+<!-- neck -->
+<g filter="url(#paper)"><rect x="-24" y="-420" width="48" height="60" rx="20" fill="#f6c29a"/></g>
+<!-- hair back -->
+<g filter="url(#paper)"><path d="M-120 -520 Q-130 -380 -95 -340 Q-70 -380 -75 -450Z M120 -520 Q130 -380 95 -340 Q70 -380 75 -450Z" fill="#6b3f2a"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><circle cx="-112" cy="-490" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="112" cy="-490" r="28" fill="#f6c29a"/></g>
+<!-- head -->
+<g filter="url(#paper)"><circle cx="0" cy="-505" r="115" fill="#f6c29a"/></g>
+<!-- hair top -->
+<g filter="url(#paper)"><path d="M-118 -505 C-140 -640 -40 -665 15 -635 Q40 -668 70 -632 C125 -615 135 -560 118 -505 Q95 -540 90 -565 Q20 -540 -30 -575 Q-60 -540 -95 -548 Q-100 -520 -118 -505Z" fill="#6b3f2a"/></g>
+<!-- hair bow -->
+<g filter="url(#paper)"><path d="M70 -630 L108 -660 L112 -610Z M70 -630 L40 -668 L32 -618Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><circle cx="72" cy="-630" r="11" fill="#f7c948"/></g>
+<!-- face -->
+<ellipse cx="-42" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="-38" cy="-497" r="5" fill="#fff"/>
+<ellipse cx="42" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="46" cy="-497" r="5" fill="#fff"/>
+<ellipse cx="-68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<ellipse cx="68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<path d="M-34 -452 Q0 -405 34 -452Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+<!-- dress dots -->
+<circle cx="-70" cy="-170" r="10" fill="#fff6e6"/><circle cx="0" cy="-150" r="10" fill="#fff6e6"/><circle cx="70" cy="-170" r="10" fill="#fff6e6"/><circle cx="-110" cy="-125" r="8" fill="#fff6e6"/><circle cx="110" cy="-125" r="8" fill="#fff6e6"/>
+</g>
+</svg>

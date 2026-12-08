@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<!-- cone -->
+<g filter="url(#paper)"><path d="M392 520 L632 520 L512 890Z" fill="#e9b266" stroke-linejoin="round"/></g>
+<path d="M430 560 L575 690 M594 560 L449 690 M475 520 L545 735 M549 520 L479 735 M410 610 L614 610 M452 740 L572 740" stroke="#c4853d" stroke-width="10" stroke-linecap="round" fill="none"/>
+<!-- chocolate bottom scoop -->
+<g filter="url(#paper)"><path d="M370 520 Q350 440 420 425 L604 425 Q674 440 654 520 Q620 560 580 535 Q545 575 512 540 Q480 575 445 535 Q405 560 370 520Z" fill="#7a4a35"/></g>
+<!-- drips -->
+<g filter="url(#paper)"><path d="M440 530 L440 585 Q440 605 458 605 Q476 605 476 585 L476 530Z" fill="#7a4a35"/></g>
+<g filter="url(#paper)"><path d="M560 530 L560 570 Q560 585 574 585 Q588 585 588 570 L588 530Z" fill="#7a4a35"/></g>
+<!-- vanilla middle scoop -->
+<g filter="url(#paper)"><path d="M385 430 Q365 350 432 335 L592 335 Q659 350 639 430 Q600 465 565 440 Q530 470 500 442 Q465 468 425 442 Q400 450 385 430Z" fill="#fff0c2"/></g>
+<!-- strawberry top scoop -->
+<g filter="url(#paper)"><path d="M405 345 Q385 240 512 215 Q639 240 619 345 Q570 375 535 350 Q500 378 470 352 Q435 372 405 345Z" fill="#ff8fab"/></g>
+<!-- cherry -->
+<g filter="url(#paper)"><circle cx="512" cy="195" r="32" fill="#d8283f"/></g>
+<path d="M512 165 Q520 130 548 115" stroke="#5b8a3c" stroke-width="9" fill="none" stroke-linecap="round"/>
+<ellipse cx="502" cy="185" rx="8" ry="11" fill="#fff" opacity=".6"/>
+<!-- sprinkles -->
+<path d="M460 275 L478 285 M540 262 L556 252 M570 305 L590 310 M450 315 L466 306" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<!-- chocolate chips -->
+<circle cx="470" cy="480" r="8" fill="#4d2c1e"/><circle cx="545" cy="490" r="8" fill="#4d2c1e"/><circle cx="600" cy="470" r="8" fill="#4d2c1e"/>
+<!-- cute face on vanilla -->
+<ellipse cx="470" cy="385" rx="10" ry="14" fill="#3b2c35"/><circle cx="473" cy="380" r="4" fill="#fff"/>
+<ellipse cx="554" cy="385" rx="10" ry="14" fill="#3b2c35"/><circle cx="557" cy="380" r="4" fill="#fff"/>
+<path d="M495 395 Q512 415 529 395Z" fill="#a8394a" stroke="#3b2c35" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="445" cy="403" rx="14" ry="8" fill="#f08a80" opacity=".6"/><ellipse cx="579" cy="403" rx="14" ry="8" fill="#f08a80" opacity=".6"/>
+<!-- melting drip puddle on floor -->
+<g filter="url(#paper)"><path d="M700 890 Q700 860 735 862 Q760 840 790 865 Q830 860 830 890Z" fill="#ff8fab"/></g>
+<g filter="url(#paper)"><path d="M446 600 Q446 640 452 660 Q458 680 466 660 Q472 640 470 600Z" fill="#7a4a35"/></g>
+</svg>

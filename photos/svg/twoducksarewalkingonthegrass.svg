@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<defs>
+<g id="duck">
+<g filter="url(#paper)"><path d="M-25 -100 L-25 -18" fill="none" stroke="#ff8a1f" stroke-width="20" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-70 0 Q-40 -34 20 0Z" fill="#ff8a1f" stroke="#ff8a1f" stroke-width="10" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M45 -100 L85 -50" fill="none" stroke="#ff8a1f" stroke-width="20" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M70 -38 Q110 -75 140 -45 Q120 -30 70 -38Z" fill="#ff8a1f" stroke="#ff8a1f" stroke-width="10" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M-120 -230 Q-185 -260 -190 -320 Q-130 -310 -90 -270Z" fill="#f2b705"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-190" rx="150" ry="105" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><path d="M-80 -200 Q-20 -250 50 -190 Q0 -120 -70 -150 Q-95 -170 -80 -200Z" fill="#f2b705"/></g>
+<g filter="url(#paper)"><circle cx="95" cy="-330" r="88" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><path d="M155 -345 Q240 -352 245 -328 Q240 -305 155 -305Z" fill="#ff8a1f"/></g>
+<ellipse cx="118" cy="-355" rx="13" ry="18" fill="#3b2c35"/>
+<circle cx="123" cy="-362" r="5" fill="#fff"/>
+<ellipse cx="100" cy="-310" rx="18" ry="11" fill="#f08a80" opacity=".65"/>
+<path d="M170 -322 Q200 -315 228 -325" fill="none" stroke="#c4620f" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g id="tuft"><path d="M-30 0 L-40 -50 L-12 -15 L0 -65 L12 -15 L40 -50 L30 0Z" fill="#3fae4a"/></g>
+</defs>
+<g transform="translate(290 890)"><use href="#duck"/></g>
+<g transform="translate(745 890) scale(.9)"><use href="#duck"/></g>
+<g filter="url(#paper)"><use href="#tuft" transform="translate(120 895)"/></g>
+<g filter="url(#paper)"><use href="#tuft" transform="translate(470 900) scale(.8)"/></g>
+<g filter="url(#paper)"><use href="#tuft" transform="translate(900 895)"/></g>
+<g filter="url(#paper)"><use href="#tuft" transform="translate(600 905) scale(.7)"/></g>
+</svg>

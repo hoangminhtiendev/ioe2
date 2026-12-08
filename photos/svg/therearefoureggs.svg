@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><ellipse cx="512" cy="860" rx="360" ry="40" fill="#c98f5a"/></g>
+<g filter="url(#paper)"><path d="M512 860 L512 860" stroke="none"/></g>
+
+<g filter="url(#paper)"><path d="M210 800 C130 800 130 620 210 520 C290 620 290 800 210 800Z" fill="#fff3dc"/></g>
+<ellipse cx="175" cy="610" rx="14" ry="26" fill="#fff" opacity=".7"/>
+
+<g filter="url(#paper)"><path d="M400 820 C320 820 320 640 400 540 C480 640 480 820 400 820Z" fill="#f6c29a"/></g>
+<ellipse cx="365" cy="630" rx="14" ry="26" fill="#fff" opacity=".6"/>
+
+<g filter="url(#paper)"><path d="M624 820 C544 820 544 640 624 540 C704 640 704 820 624 820Z" fill="#e8b4d0"/></g>
+<ellipse cx="589" cy="630" rx="14" ry="26" fill="#fff" opacity=".6"/>
+
+<g filter="url(#paper)"><path d="M814 800 C734 800 734 620 814 520 C894 620 894 800 814 800Z" fill="#a8d8ea"/></g>
+<ellipse cx="779" cy="610" rx="14" ry="26" fill="#fff" opacity=".6"/>
+
+<g fill="#3b2c35">
+<ellipse cx="185" cy="690" rx="9" ry="13"/><ellipse cx="235" cy="690" rx="9" ry="13"/>
+<ellipse cx="375" cy="710" rx="9" ry="13"/><ellipse cx="425" cy="710" rx="9" ry="13"/>
+<ellipse cx="599" cy="710" rx="9" ry="13"/><ellipse cx="649" cy="710" rx="9" ry="13"/>
+<ellipse cx="789" cy="690" rx="9" ry="13"/><ellipse cx="839" cy="690" rx="9" ry="13"/>
+</g>
+<g fill="none" stroke="#3b2c35" stroke-width="5" stroke-linecap="round">
+<path d="M195 725 Q210 740 225 725"/><path d="M385 745 Q400 760 415 745"/><path d="M609 745 Q624 760 639 745"/><path d="M799 725 Q814 740 829 725"/>
+</g>
+</svg>

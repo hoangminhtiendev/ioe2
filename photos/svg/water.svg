@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<!-- jug behind -->
+<g filter="url(#paper)"><path d="M600 260 Q690 250 700 330 Q705 400 650 420" fill="none" stroke="#4a9fd8" stroke-width="34" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M300 250 L260 200 Q250 170 290 175 L330 215 L470 215 L470 250 Q540 300 545 400 L545 780 Q545 830 495 830 L355 830 Q305 830 305 780 L305 400 Q310 300 380 250Z" fill="#bfe6fa" stroke="#4a9fd8" stroke-width="6"/></g>
+<path d="M330 215 L470 215 L470 250 L380 250Z" fill="#8fd0f2"/>
+<path d="M315 450 L535 450 L535 775 Q535 820 495 820 L355 820 Q315 820 315 775Z" fill="#5cb8ec"/>
+<path d="M315 450 Q370 430 425 450 T535 450" fill="none" stroke="#8fd0f2" stroke-width="10"/>
+<path d="M340 490 L340 760" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".6"/>
+<!-- glass front -->
+<g filter="url(#paper)"><path d="M520 500 L850 500 L815 860 Q812 890 780 890 L590 890 Q558 890 555 860Z" fill="#d8f1fd" stroke="#4a9fd8" stroke-width="6"/></g>
+<path d="M528 590 L842 590 L815 855 Q812 880 780 880 L590 880 Q560 880 557 855Z" fill="#4fb3ee"/>
+<path d="M528 590 Q600 570 685 590 T842 590" fill="none" stroke="#8fd0f2" stroke-width="10"/>
+<path d="M575 620 L590 840" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".65"/>
+<!-- drops -->
+<g filter="url(#paper)"><path d="M250 700 Q215 750 250 780 Q285 750 250 700Z" fill="#4fb3ee"/></g>
+<g filter="url(#paper)"><path d="M190 820 Q168 850 190 870 Q212 850 190 820Z" fill="#4fb3ee"/></g>
+<g filter="url(#paper)"><path d="M890 640 Q865 680 890 705 Q915 680 890 640Z" fill="#4fb3ee"/></g>
+</svg>

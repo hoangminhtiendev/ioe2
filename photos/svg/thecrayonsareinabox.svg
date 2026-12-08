@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<g filter="url(#paper)"><rect x="152" y="520" width="720" height="370" rx="40" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="152" y="520" width="720" height="60" rx="24" fill="#c94a3a"/></g>
+<g filter="url(#paper)"><path d="M262 540 L262 330 L322 270 L382 330 L382 540Z" fill="#3b82d6"/></g>
+<g filter="url(#paper)"><path d="M262 540 L262 330 L322 270 L382 330 L382 540Z" fill="#3b82d6"/></g>
+<g filter="url(#paper)"><rect x="262" y="400" width="120" height="60" fill="#2a63a8"/></g>
+<g filter="url(#paper)"><path d="M392 540 L392 300 L452 240 L512 300 L512 540Z" fill="#f5c542"/></g>
+<g filter="url(#paper)"><rect x="392" y="380" width="120" height="60" fill="#d9a526"/></g>
+<g filter="url(#paper)"><path d="M522 540 L522 340 L582 280 L642 340 L642 540Z" fill="#4cb86b"/></g>
+<g filter="url(#paper)"><rect x="522" y="410" width="120" height="60" fill="#37935166"/></g>
+<g filter="url(#paper)"><path d="M652 540 L652 310 L712 250 L772 310 L772 540Z" fill="#9b5de5"/></g>
+<g filter="url(#paper)"><rect x="652" y="390" width="120" height="60" fill="#7b43bd"/></g>
+<g filter="url(#paper)"><path d="M152 580 L872 580 L872 850 Q872 890 832 890 L192 890 Q152 890 152 850Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="152" y="580" width="720" height="50" fill="#c94a3a"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="740" r="60" fill="#fff6e6"/></g>
+<circle cx="490" cy="730" r="9" fill="#3b2c35"/>
+<circle cx="534" cy="730" r="9" fill="#3b2c35"/>
+<path d="M488 758 Q512 780 536 758" fill="none" stroke="#3b2c35" stroke-width="6" stroke-linecap="round"/>
+</svg>

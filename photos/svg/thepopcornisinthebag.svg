@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<!-- popcorn pieces behind/above bag rim -->
+<g filter="url(#paper)"><circle cx="400" cy="330" r="62" fill="#fff6e0"/></g>
+<g filter="url(#paper)"><circle cx="490" cy="270" r="70" fill="#fffaf0"/></g>
+<g filter="url(#paper)"><circle cx="590" cy="320" r="64" fill="#fff6e0"/></g>
+<g filter="url(#paper)"><circle cx="650" cy="390" r="52" fill="#fffaf0"/></g>
+<g filter="url(#paper)"><circle cx="345" cy="400" r="50" fill="#fffaf0"/></g>
+<g filter="url(#paper)"><circle cx="520" cy="370" r="62" fill="#fff6e0"/></g>
+<g filter="url(#paper)"><circle cx="440" cy="400" r="55" fill="#fffaf0"/></g>
+<circle cx="480" cy="250" r="14" fill="#f7d36b"/>
+<circle cx="405" cy="315" r="12" fill="#f7d36b"/>
+<circle cx="600" cy="305" r="13" fill="#f7d36b"/>
+<circle cx="525" cy="360" r="12" fill="#f7d36b"/>
+<circle cx="350" cy="395" r="10" fill="#f7d36b"/>
+<circle cx="650" cy="380" r="10" fill="#f7d36b"/>
+<!-- bag -->
+<g filter="url(#paper)"><path d="M280 410 L744 410 L695 880 L329 880Z" fill="#fff"/></g>
+<g filter="url(#paper)"><path d="M310 410 L400 410 L385 880 L329 880Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M490 410 L580 410 L590 880 L480 880Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M670 410 L744 410 L695 880 L640 880Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M262 410 Q512 450 762 410 L762 440 Q512 480 262 440Z" fill="#c9402f"/></g>
+<!-- face -->
+<ellipse cx="460" cy="620" rx="14" ry="19" fill="#3b2c35"/><circle cx="465" cy="613" r="5" fill="#fff"/>
+<ellipse cx="564" cy="620" rx="14" ry="19" fill="#3b2c35"/><circle cx="569" cy="613" r="5" fill="#fff"/>
+<ellipse cx="425" cy="665" rx="22" ry="13" fill="#f08a80" opacity=".7"/>
+<ellipse cx="599" cy="665" rx="22" ry="13" fill="#f08a80" opacity=".7"/>
+<path d="M480 660 Q512 710 544 660Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+</svg>

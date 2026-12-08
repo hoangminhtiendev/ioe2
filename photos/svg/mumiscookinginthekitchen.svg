@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<!-- counter -->
+<g filter="url(#paper)"><rect x="60" y="640" width="904" height="250" rx="24" fill="#c98b5a"/></g>
+<g filter="url(#paper)"><rect x="40" y="610" width="944" height="50" rx="20" fill="#8e5d3b"/></g>
+<!-- hanging shelf with pots -->
+<g filter="url(#paper)"><rect x="70" y="170" width="260" height="30" rx="12" fill="#8e5d3b"/></g>
+<g filter="url(#paper)"><rect x="100" y="110" width="70" height="60" rx="14" fill="#6fb6c9"/></g>
+<g filter="url(#paper)"><rect x="200" y="100" width="90" height="70" rx="14" fill="#f2b84b"/></g>
+<!-- stove pot on counter, right side -->
+<g filter="url(#paper)"><rect x="640" y="590" width="260" height="30" rx="12" fill="#555d6b"/></g>
+<g filter="url(#paper)"><path d="M670 450 L870 450 L860 590 Q770 605 680 590Z" fill="#9aa5b5"/></g>
+<g filter="url(#paper)"><rect x="655" y="435" width="230" height="26" rx="13" fill="#7c8798"/></g>
+<g filter="url(#paper)"><path d="M870 500 L940 480" stroke="#555d6b" stroke-width="18" stroke-linecap="round" fill="none"/></g>
+<!-- steam -->
+<path d="M730 400 Q710 370 730 340 Q750 310 730 280" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+<path d="M800 400 Q780 370 800 340 Q820 310 800 280" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+
+<g transform="translate(400 890) scale(1.1)">
+<!-- legs -->
+<g filter="url(#paper)"><path d="M-35 -190 L-40 -45" fill="none" stroke="#7a5aa6" stroke-width="62" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M35 -190 L40 -45" fill="none" stroke="#7a5aa6" stroke-width="62" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-82 -8 Q-80 -58 -40 -58 Q0 -58 2 -8Z" fill="#6b3f50"/></g>
+<g filter="url(#paper)"><path d="M-2 -8 Q0 -58 40 -58 Q80 -58 82 -8Z" fill="#6b3f50"/></g>
+<!-- dress -->
+<g filter="url(#paper)"><path d="M-70 -390 Q0 -365 70 -390 Q95 -370 90 -320 L115 -170 Q0 -140 -115 -170 L-90 -320 Q-95 -370 -70 -390Z" fill="#f08a5d"/></g>
+<!-- apron -->
+<g filter="url(#paper)"><path d="M-55 -350 L55 -350 L75 -175 Q0 -155 -75 -175Z" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><rect x="-24" y="-420" width="48" height="60" rx="20" fill="#f6c29a"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><circle cx="-112" cy="-490" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="112" cy="-490" r="28" fill="#f6c29a"/></g>
+<!-- hair back bun -->
+<g filter="url(#paper)"><circle cx="0" cy="-640" r="48" fill="#4a2f27"/></g>
+<g filter="url(#paper)"><circle cx="0" cy="-505" r="115" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M-118 -505 C-130 -630 -30 -650 0 -635 C40 -655 130 -620 118 -505 Q90 -560 60 -575 Q0 -550 -60 -575 Q-95 -550 -118 -505Z" fill="#4a2f27"/></g>
+<ellipse cx="-42" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="-38" cy="-497" r="5" fill="#fff"/>
+<ellipse cx="42" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="46" cy="-497" r="5" fill="#fff"/>
+<ellipse cx="-68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<ellipse cx="68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<path d="M-34 -452 Q0 -405 34 -452Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+<!-- left arm relaxed holding bowl -->
+<g filter="url(#paper)"><path d="M-72 -345 Q-120 -290 -100 -240" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-72 -345 L-92 -320" stroke="#f08a5d" stroke-width="56" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="-100" cy="-240" r="27" fill="#f6c29a"/></g>
+<!-- right arm reaching to pot with spoon -->
+<g filter="url(#paper)"><path d="M72 -345 Q150 -330 245 -330" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M72 -345 L110 -340" stroke="#f08a5d" stroke-width="56" stroke-linecap="round"/></g>
+<!-- spoon -->
+<g filter="url(#paper)"><path d="M245 -330 L330 -440" stroke="#c98b5a" stroke-width="14" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="245" cy="-330" r="27" fill="#f6c29a"/></g>
+</g>
+</svg>

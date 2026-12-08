@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<g transform="translate(212 0)">
+<g filter="url(#paper)"><rect x="-65" y="500" width="130" height="390" rx="16" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M-65 500 L-20 372 Q0 352 20 372 L65 500Z" fill="#f6d2a2"/></g>
+<g filter="url(#paper)"><path d="M-24 360 L0 306 L24 360 Q0 346 -24 360Z" fill="#3b2c35"/></g>
+<rect x="-22" y="525" width="26" height="340" rx="13" fill="#fff" opacity=".3"/>
+</g>
+<g transform="translate(412 0)">
+<g filter="url(#paper)"><rect x="-65" y="500" width="130" height="390" rx="16" fill="#f2b632"/></g>
+<g filter="url(#paper)"><path d="M-65 500 L-20 372 Q0 352 20 372 L65 500Z" fill="#f6d2a2"/></g>
+<g filter="url(#paper)"><path d="M-24 360 L0 306 L24 360 Q0 346 -24 360Z" fill="#3b2c35"/></g>
+<rect x="-22" y="525" width="26" height="340" rx="13" fill="#fff" opacity=".3"/>
+</g>
+<g transform="translate(612 0)">
+<g filter="url(#paper)"><rect x="-65" y="500" width="130" height="390" rx="16" fill="#4aa3df"/></g>
+<g filter="url(#paper)"><path d="M-65 500 L-20 372 Q0 352 20 372 L65 500Z" fill="#f6d2a2"/></g>
+<g filter="url(#paper)"><path d="M-24 360 L0 306 L24 360 Q0 346 -24 360Z" fill="#3b2c35"/></g>
+<rect x="-22" y="525" width="26" height="340" rx="13" fill="#fff" opacity=".3"/>
+</g>
+<g transform="translate(812 0)">
+<g filter="url(#paper)"><rect x="-65" y="500" width="130" height="390" rx="16" fill="#5cb85c"/></g>
+<g filter="url(#paper)"><path d="M-65 500 L-20 372 Q0 352 20 372 L65 500Z" fill="#f6d2a2"/></g>
+<g filter="url(#paper)"><path d="M-24 360 L0 306 L24 360 Q0 346 -24 360Z" fill="#3b2c35"/></g>
+<rect x="-22" y="525" width="26" height="340" rx="13" fill="#fff" opacity=".3"/>
+</g>
+</svg>

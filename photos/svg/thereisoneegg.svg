@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<g filter="url(#paper)"><ellipse cx="512" cy="880" rx="200" ry="28" fill="#000" opacity=".12"/></g>
+<g filter="url(#paper)"><path d="M512 270 C640 270 730 480 730 650 C730 790 640 890 512 890 C384 890 294 790 294 650 C294 480 384 270 512 270Z" fill="#fff3dc"/></g>
+<g filter="url(#paper)"><path d="M330 560 Q400 600 450 560 Q512 520 570 565 Q630 605 695 560 C685 510 660 450 630 400 Q570 440 512 400 Q450 440 395 400 C365 450 340 510 330 560Z" fill="#f7b84b"/></g>
+<g filter="url(#paper)"><circle cx="400" cy="700" r="22" fill="#f7b84b"/></g>
+<g filter="url(#paper)"><circle cx="620" cy="720" r="16" fill="#f7b84b"/></g>
+<ellipse cx="440" cy="330" rx="26" ry="55" fill="#fff" opacity=".7" transform="rotate(25 440 330)"/>
+<ellipse cx="455" cy="660" rx="13" ry="18" fill="#3b2c35"/><circle cx="459" cy="653" r="5" fill="#fff"/>
+<ellipse cx="570" cy="660" rx="13" ry="18" fill="#3b2c35"/><circle cx="574" cy="653" r="5" fill="#fff"/>
+<ellipse cx="420" cy="705" rx="20" ry="12" fill="#f08a80" opacity=".65"/>
+<ellipse cx="605" cy="705" rx="20" ry="12" fill="#f08a80" opacity=".65"/>
+<path d="M485 700 Q512 735 540 700Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+</svg>

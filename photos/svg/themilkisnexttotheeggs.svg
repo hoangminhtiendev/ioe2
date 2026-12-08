@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<!-- milk carton -->
+<g filter="url(#paper)"><path d="M130 420 L370 420 L370 890 L130 890Z" fill="#f4f8ff"/></g>
+<g filter="url(#paper)"><path d="M130 420 L370 420 L370 560 L130 560Z" fill="#4a90d9"/></g>
+<g filter="url(#paper)"><path d="M130 420 L250 290 L370 420Z" fill="#6aa8e8"/></g>
+<g filter="url(#paper)"><path d="M215 290 L285 290 L285 250 L215 250Z" fill="#4a90d9"/></g>
+<g filter="url(#paper)"><circle cx="250" cy="700" r="85" fill="#4a90d9"/></g>
+<g filter="url(#paper)"><path d="M250 640 Q215 690 225 715 Q250 745 275 715 Q285 690 250 640Z" fill="#f4f8ff"/></g>
+<!-- egg carton -->
+<g filter="url(#paper)"><path d="M470 760 L930 760 L910 890 L490 890Z" fill="#d9a066"/></g>
+<!-- eggs -->
+<g filter="url(#paper)"><ellipse cx="560" cy="700" rx="62" ry="80" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><ellipse cx="700" cy="700" rx="62" ry="80" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><ellipse cx="840" cy="700" rx="62" ry="80" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><path d="M470 780 L930 780 L918 890 L482 890Z" fill="#c68a50"/></g>
+<ellipse cx="540" cy="670" rx="14" ry="22" fill="#fff" opacity=".8"/>
+<ellipse cx="680" cy="670" rx="14" ry="22" fill="#fff" opacity=".8"/>
+<ellipse cx="820" cy="670" rx="14" ry="22" fill="#fff" opacity=".8"/>
+</svg>

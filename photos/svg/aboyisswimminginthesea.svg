@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><path d="M40 700 Q130 650 220 700 T400 700 T580 700 T760 700 T940 700 L984 700 L984 900 L40 900Z" fill="#4fb3e8"/></g>
+<g filter="url(#paper)"><path d="M40 760 Q130 715 220 760 T400 760 T580 760 T760 760 T940 760 L984 760 L984 900 L40 900Z" fill="#2f8fd0"/></g>
+
+<!-- left arm reaching forward (back) -->
+<g filter="url(#paper)"><path d="M380 640 Q300 600 230 640" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round"/></g>
+<circle cx="225" cy="642" r="24" fill="#f6c29a"/>
+
+<!-- body in water -->
+<g filter="url(#paper)"><path d="M400 640 Q500 600 620 640 L640 720 L400 720Z" fill="#e8604c"/></g>
+<!-- kicking legs -->
+<g filter="url(#paper)"><path d="M630 670 Q720 650 800 620" fill="none" stroke="#f6c29a" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M630 690 Q720 690 810 680" fill="none" stroke="#f6c29a" stroke-width="40" stroke-linecap="round"/></g>
+
+<!-- head -->
+<g filter="url(#paper)"><circle cx="400" cy="520" r="28" fill="#f6c29a" transform="translate(-100 0)"/></g>
+<g filter="url(#paper)"><circle cx="-100" cy="0" r="0" fill="none"/></g>
+<g filter="url(#paper)"><circle cx="440" cy="530" r="105" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M338 520 C320 400 420 385 465 415 Q500 395 530 430 C560 460 548 500 540 520 Q520 480 505 465 Q440 480 400 455 Q370 480 338 520Z" fill="#4a2f27"/></g>
+<ellipse cx="400" cy="535" rx="12" ry="16" fill="#3b2c35"/><circle cx="404" cy="529" r="5" fill="#fff"/>
+<ellipse cx="480" cy="535" rx="12" ry="16" fill="#3b2c35"/><circle cx="484" cy="529" r="5" fill="#fff"/>
+<ellipse cx="372" cy="565" rx="18" ry="11" fill="#f08a80" opacity=".65"/>
+<ellipse cx="508" cy="565" rx="18" ry="11" fill="#f08a80" opacity=".65"/>
+<path d="M410 568 Q440 600 470 568Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+
+<!-- right arm reaching up and over -->
+<g filter="url(#paper)"><path d="M560 640 Q600 520 680 560" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round"/></g>
+<circle cx="682" cy="562" r="24" fill="#f6c29a"/>
+
+<!-- water in front -->
+<g filter="url(#paper)"><path d="M40 720 Q130 680 220 720 T400 720 T580 720 T760 720 T940 720 L984 720 L984 900 L40 900Z" fill="#6cc5f0" opacity=".85"/></g>
+<g filter="url(#paper)"><path d="M40 820 Q130 785 220 820 T400 820 T580 820 T760 820 T940 820 L984 820 L984 900 L40 900Z" fill="#2f8fd0"/></g>
+
+<!-- splashes -->
+<circle cx="760" cy="590" r="12" fill="#bfe8fb"/><circle cx="800" cy="570" r="9" fill="#bfe8fb"/><circle cx="720" cy="520" r="10" fill="#bfe8fb"/>
+</svg>

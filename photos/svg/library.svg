@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<g filter="url(#paper)"><rect x="60" y="150" width="280" height="665" rx="18" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="684" y="150" width="280" height="665" rx="18" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="80" y="170" width="240" height="625" rx="10" fill="#7d4a28"/></g>
+<g filter="url(#paper)"><rect x="704" y="170" width="240" height="625" rx="10" fill="#7d4a28"/></g>
+<g filter="url(#paper)"><rect x="80" y="372" width="240" height="14" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="80" y="580" width="240" height="14" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="704" y="372" width="240" height="14" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="704" y="580" width="240" height="14" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="92" y="262" width="34" height="110" rx="6" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="130" y="240" width="40" height="132" rx="6" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><rect x="174" y="275" width="32" height="97" rx="6" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><rect x="210" y="250" width="38" height="122" rx="6" fill="#5cb87a"/></g>
+<g filter="url(#paper)"><rect x="252" y="270" width="52" height="102" rx="6" fill="#9b6bc4"/></g>
+<g filter="url(#paper)"><rect x="92" y="475" width="42" height="105" rx="6" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><rect x="138" y="450" width="34" height="130" rx="6" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><rect x="176" y="485" width="40" height="95" rx="6" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="220" y="460" width="36" height="120" rx="6" fill="#9b6bc4"/></g>
+<g filter="url(#paper)"><rect x="260" y="478" width="44" height="102" rx="6" fill="#5cb87a"/></g>
+<g filter="url(#paper)"><rect x="92" y="680" width="36" height="115" rx="6" fill="#5cb87a"/></g>
+<g filter="url(#paper)"><rect x="132" y="662" width="44" height="133" rx="6" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="180" y="690" width="34" height="105" rx="6" fill="#9b6bc4"/></g>
+<g filter="url(#paper)"><rect x="218" y="668" width="40" height="127" rx="6" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><rect x="262" y="685" width="42" height="110" rx="6" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><rect x="716" y="258" width="40" height="114" rx="6" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><rect x="760" y="240" width="34" height="132" rx="6" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="798" y="272" width="44" height="100" rx="6" fill="#5cb87a"/></g>
+<g filter="url(#paper)"><rect x="846" y="248" width="36" height="124" rx="6" fill="#9b6bc4"/></g>
+<g filter="url(#paper)"><rect x="886" y="268" width="44" height="104" rx="6" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><rect x="716" y="468" width="36" height="112" rx="6" fill="#9b6bc4"/></g>
+<g filter="url(#paper)"><rect x="756" y="448" width="42" height="132" rx="6" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><rect x="802" y="480" width="34" height="100" rx="6" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="840" y="458" width="40" height="122" rx="6" fill="#5cb87a"/></g>
+<g filter="url(#paper)"><rect x="884" y="476" width="46" height="104" rx="6" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><rect x="716" y="672" width="42" height="123" rx="6" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><rect x="762" y="690" width="34" height="105" rx="6" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><rect x="800" y="664" width="40" height="131" rx="6" fill="#9b6bc4"/></g>
+<g filter="url(#paper)"><rect x="844" y="684" width="36" height="111" rx="6" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="884" y="670" width="46" height="125" rx="6" fill="#5cb87a"/></g>
+<g filter="url(#paper)"><path d="M385 790 L385 880 M639 790 L639 880" fill="none" stroke="#8a5530" stroke-width="22" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><rect x="350" y="745" width="324" height="50" rx="20" fill="#c98a4f"/></g>
+<g filter="url(#paper)"><path d="M370 740 L370 640 Q370 625 385 625 L430 625 Q445 625 445 640 L445 740Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="352" y="735" width="110" height="22" rx="10" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M579 740 L579 640 Q579 625 594 625 L639 625 Q654 625 654 640 L654 740Z" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><rect x="562" y="735" width="110" height="22" rx="10" fill="#2f8fbf"/></g>
+<g filter="url(#paper)"><path d="M400 450 L505 465 L505 530 L400 515Z" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><path d="M624 450 L519 465 L519 530 L624 515Z" fill="#f4e3c0"/></g>
+<g filter="url(#paper)"><path d="M440 735 L440 790 M584 735 L584 790" fill="none" stroke="#8a5530" stroke-width="1"/></g>
+<g filter="url(#paper)"><path d="M410 745 L505 730 L519 730 L614 745 L614 752 L410 752Z" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><path d="M440 150 L584 150 L584 205 L440 205Z" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="178" r="20" fill="#f2c14e"/></g>
+<g filter="url(#paper)"><rect x="342" y="878" width="60" height="14" rx="7" fill="#8a5530"/></g>
+<g filter="url(#paper)"><rect x="622" y="878" width="60" height="14" rx="7" fill="#8a5530"/></g>
+</svg>

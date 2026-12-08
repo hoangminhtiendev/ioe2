@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<g filter="url(#paper)"><path d="M200 700 Q190 880 400 890 L624 890 Q834 880 824 700 Q512 760 200 700Z" fill="#c98f4a"/></g>
+<g filter="url(#paper)"><path d="M300 520 Q290 380 450 360 Q560 340 650 390 Q740 450 720 600 Q700 740 512 750 Q330 740 300 520Z" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><path d="M620 470 Q760 400 790 330 Q760 520 700 620 Q650 640 620 470Z" fill="#f2d9b0"/></g>
+<g filter="url(#paper)"><path d="M380 520 Q430 450 540 480 Q600 540 540 650 Q430 680 380 520Z" fill="#f4e0bd"/></g>
+<g filter="url(#paper)"><path d="M400 330 Q380 250 430 230 Q440 190 480 230 Q520 200 520 250 Q540 330 480 370Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M300 400 Q230 410 230 450 Q260 480 310 470Z" fill="#f2a93b"/></g>
+<g filter="url(#paper)"><path d="M420 300 Q430 420 480 440 Q520 420 520 300Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><circle cx="400" cy="400" r="105" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><path d="M330 400 L270 425 L335 450Z" fill="#f2a93b"/></g>
+<g filter="url(#paper)"><path d="M360 310 Q360 270 385 270 Q395 240 415 275 Q440 260 440 310Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><path d="M385 480 Q395 530 420 500 Q440 540 455 490 Q440 470 385 480Z" fill="#e8604c"/></g>
+<ellipse cx="385" cy="380" rx="12" ry="16" fill="#3b2c35"/><circle cx="389" cy="374" r="5" fill="#fff"/>
+<ellipse cx="350" cy="430" rx="18" ry="11" fill="#f08a80" opacity=".65"/>
+<g filter="url(#paper)"><path d="M180 760 Q250 700 330 740 L350 790 Q260 800 180 760Z" fill="#a8703a"/></g>
+<g filter="url(#paper)"><path d="M844 760 Q774 700 694 740 L674 790 Q764 800 844 760Z" fill="#a8703a"/></g>
+<g filter="url(#paper)"><path d="M230 800 Q512 860 794 800 L800 850 Q512 910 224 850Z" fill="#b57d3f"/></g>
+<path d="M260 830 Q512 880 770 830" fill="none" stroke="#8a5a2a" stroke-width="8" stroke-linecap="round"/>
+</svg>

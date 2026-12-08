@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<g filter="url(#paper)"><rect x="482" y="560" width="60" height="330" rx="14" fill="#5b6770"/></g>
+<g filter="url(#paper)"><rect x="470" y="868" width="84" height="28" rx="12" fill="#46515a"/></g>
+<g filter="url(#paper)"><rect x="352" y="100" width="320" height="480" rx="60" fill="#2f3b45"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="220" r="82" fill="#e8403c"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="340" r="82" fill="#5a5f45"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="460" r="82" fill="#3d5a45"/></g>
+<ellipse cx="490" cy="195" rx="28" ry="16" fill="#fff" opacity=".4"/>
+</svg>

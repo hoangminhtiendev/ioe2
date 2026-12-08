@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffe8ba"/><rect y="815" width="1024" height="209" fill="#8fe0b6"/>
+<!-- grass tufts -->
+<g filter="url(#paper)"><path d="M120 890 L135 800 L165 890 L190 780 L215 890 L245 810 L270 890Z" fill="#4caf50"/></g>
+<g filter="url(#paper)"><path d="M740 890 L760 790 L785 890 L815 800 L840 890 L870 780 L900 890Z" fill="#4caf50"/></g>
+<g filter="url(#paper)"><path d="M150 890 L170 840 L190 890 L215 830 L235 890Z" fill="#6cc24a"/></g>
+
+<!-- tail -->
+<g filter="url(#paper)"><path d="M820 520 Q890 560 880 680" fill="none" stroke="#f5f0e6" stroke-width="22" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><ellipse cx="880" cy="695" rx="20" ry="32" fill="#3b2c35"/></g>
+
+<!-- back legs -->
+<g filter="url(#paper)"><path d="M720 650 L720 850" stroke="#f5f0e6" stroke-width="64" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><rect x="688" y="840" width="64" height="50" rx="14" fill="#3b2c35"/></g>
+<!-- body -->
+<g filter="url(#paper)"><rect x="330" y="440" width="500" height="290" rx="140" fill="#f5f0e6"/></g>
+<g filter="url(#paper)"><path d="M620 470 Q700 450 760 500 Q790 580 720 620 Q650 600 640 540Z" fill="#3b2c35"/></g>
+<g filter="url(#paper)"><path d="M400 600 Q450 570 480 620 Q470 690 410 680Z" fill="#3b2c35"/></g>
+<!-- udder -->
+<g filter="url(#paper)"><ellipse cx="640" cy="735" rx="50" ry="30" fill="#f4a5b0"/></g>
+<!-- front legs -->
+<g filter="url(#paper)"><path d="M420 650 L420 850" stroke="#f5f0e6" stroke-width="64" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><rect x="388" y="840" width="64" height="50" rx="14" fill="#3b2c35"/></g>
+<g filter="url(#paper)"><path d="M520 660 L520 850" stroke="#f5f0e6" stroke-width="64" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><rect x="488" y="840" width="64" height="50" rx="14" fill="#3b2c35"/></g>
+
+<!-- neck -->
+<g filter="url(#paper)"><path d="M300 470 L400 460 L380 700 L270 720Z" fill="#f5f0e6"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><ellipse cx="190" cy="570" rx="55" ry="28" transform="rotate(-25 190 570)" fill="#3b2c35"/></g>
+<g filter="url(#paper)"><ellipse cx="400" cy="590" rx="55" ry="28" transform="rotate(25 400 590)" fill="#3b2c35"/></g>
+<!-- horns -->
+<g filter="url(#paper)"><path d="M250 540 Q225 490 255 475" fill="none" stroke="#f2d27a" stroke-width="22" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M350 540 Q375 490 345 475" fill="none" stroke="#f2d27a" stroke-width="22" stroke-linecap="round"/></g>
+<!-- head, lowered -->
+<g filter="url(#paper)"><rect x="215" y="520" width="170" height="210" rx="80" fill="#f5f0e6"/></g>
+<g filter="url(#paper)"><path d="M220 535 Q300 500 380 535 Q370 580 300 575 Q235 580 220 535Z" fill="#3b2c35"/></g>
+<!-- muzzle -->
+<g filter="url(#paper)"><rect x="205" y="680" width="190" height="120" rx="58" fill="#f4a5b0"/></g>
+<ellipse cx="260" cy="725" rx="12" ry="16" fill="#a8394a"/>
+<ellipse cx="340" cy="725" rx="12" ry="16" fill="#a8394a"/>
+<!-- eyes closed happy -->
+<path d="M240 625 Q262 605 284 625" fill="none" stroke="#3b2c35" stroke-width="7" stroke-linecap="round"/>
+<path d="M316 625 Q338 605 360 625" fill="none" stroke="#3b2c35" stroke-width="7" stroke-linecap="round"/>
+<path d="M270 765 Q300 785 330 765" fill="none" stroke="#a8394a" stroke-width="6" stroke-linecap="round"/>
+<!-- grass in mouth -->
+<g filter="url(#paper)"><path d="M300 790 L290 830 M310 790 L320 835 M300 790 L305 840" stroke="#4caf50" stroke-width="10" stroke-linecap="round"/></g>
+<!-- grass in front -->
+<g filter="url(#paper)"><path d="M200 890 L215 810 L245 890 L275 800 L300 890 L330 810 L360 890 L385 820 L410 890Z" fill="#4caf50"/></g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#bcf0df"/><rect y="815" width="1024" height="209" fill="#ffe19b"/>
+<!-- legs -->
+<g filter="url(#paper)"><rect x="330" y="760" width="130" height="130" rx="45" fill="#8e8bb8"/></g>
+<g filter="url(#paper)"><rect x="564" y="760" width="130" height="130" rx="45" fill="#8e8bb8"/></g>
+<!-- body -->
+<g filter="url(#paper)"><ellipse cx="512" cy="680" rx="270" ry="170" fill="#a29fcc"/></g>
+<g filter="url(#paper)"><ellipse cx="512" cy="740" rx="170" ry="90" fill="#c3c1e2"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><circle cx="330" cy="215" r="42" fill="#8e8bb8"/></g>
+<g filter="url(#paper)"><circle cx="694" cy="215" r="42" fill="#8e8bb8"/></g>
+<circle cx="330" cy="218" r="20" fill="#f0a7b8"/>
+<circle cx="694" cy="218" r="20" fill="#f0a7b8"/>
+<!-- lower jaw -->
+<g filter="url(#paper)"><path d="M290 520 Q290 700 512 705 Q734 700 734 520Z" fill="#a29fcc"/></g>
+<!-- mouth interior -->
+<g filter="url(#paper)"><path d="M300 400 Q300 330 512 330 Q724 330 724 400 L734 560 Q512 620 290 560Z" fill="#8a2f4a"/></g>
+<!-- tongue -->
+<path d="M370 560 Q512 480 654 560 Q600 610 512 612 Q424 610 370 560Z" fill="#f07a8f"/>
+<!-- lower teeth -->
+<path d="M350 565 L375 525 L400 575Z M624 575 L649 525 L674 565Z" fill="#fff6e6"/>
+<!-- head upper -->
+<g filter="url(#paper)"><path d="M270 400 Q250 190 512 190 Q774 190 754 400 Q740 345 512 340 Q284 345 270 400Z" fill="#a29fcc"/></g>
+<!-- upper teeth -->
+<path d="M340 355 L365 405 L392 352Z M632 352 L659 405 L684 355Z" fill="#fff6e6"/>
+<!-- nostrils -->
+<ellipse cx="440" cy="300" rx="16" ry="11" fill="#6c6a97"/>
+<ellipse cx="584" cy="300" rx="16" ry="11" fill="#6c6a97"/>
+<!-- eyes -->
+<circle cx="400" cy="235" r="28" fill="#fff"/>
+<circle cx="624" cy="235" r="28" fill="#fff"/>
+<circle cx="404" cy="238" r="15" fill="#3b2c35"/>
+<circle cx="620" cy="238" r="15" fill="#3b2c35"/>
+<circle cx="409" cy="232" r="5" fill="#fff"/>
+<circle cx="625" cy="232" r="5" fill="#fff"/>
+<!-- cheeks -->
+<ellipse cx="320" cy="320" rx="22" ry="13" fill="#f08a80" opacity=".6"/>
+<ellipse cx="704" cy="320" rx="22" ry="13" fill="#f08a80" opacity=".6"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<!-- bread loaf on right -->
+<g filter="url(#paper)"><path d="M520 890 L900 890 Q930 890 930 860 L930 700 Q990 640 930 580 Q900 520 820 520 L600 520 Q520 520 490 580 Q430 640 490 700 L490 860 Q490 890 520 890Z" fill="#e3a257"/></g>
+<g filter="url(#paper)"><path d="M540 580 Q710 520 880 580 Q900 600 880 620 Q710 570 540 620 Q520 600 540 580Z" fill="#f2c27f"/></g>
+<path d="M600 690 Q710 740 820 690" fill="none" stroke="#b9772f" stroke-width="12" stroke-linecap="round"/>
+<path d="M620 780 Q710 820 800 780" fill="none" stroke="#b9772f" stroke-width="12" stroke-linecap="round"/>
+<!-- milk carton on left -->
+<g filter="url(#paper)"><path d="M130 890 L130 480 L370 480 L370 890Z" fill="#ffffff"/></g>
+<g filter="url(#paper)"><path d="M130 480 L190 380 L310 380 L370 480Z" fill="#6fb7ea"/></g>
+<g filter="url(#paper)"><path d="M190 380 L190 335 L310 335 L310 380Z" fill="#4a97d4"/></g>
+<g filter="url(#paper)"><rect x="130" y="560" width="240" height="230" fill="#6fb7ea"/></g>
+<g filter="url(#paper)"><path d="M250 590 Q300 660 250 720 Q200 660 250 590Z" fill="#ffffff"/></g>
+<ellipse cx="225" cy="840" rx="0" ry="0"/>
+</svg>

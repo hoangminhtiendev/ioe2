@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<!-- MOM -->
+<g filter="url(#paper)"><rect x="132" y="325" width="196" height="190" rx="70" fill="#8a4b2a"/></g>
+<g filter="url(#paper)"><rect x="135" y="525" width="190" height="200" rx="60" fill="#e8604c"/></g>
+<g filter="url(#paper)"><circle cx="230" cy="420" r="85" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M145 410 Q150 320 230 325 Q310 320 315 410 Q270 360 220 360 Q180 370 145 410Z" fill="#8a4b2a"/></g>
+<ellipse cx="198" cy="415" rx="10" ry="14" fill="#3b2c35"/><circle cx="201" cy="410" r="4" fill="#fff"/>
+<ellipse cx="262" cy="415" rx="10" ry="14" fill="#3b2c35"/><circle cx="265" cy="410" r="4" fill="#fff"/>
+<ellipse cx="170" cy="445" rx="16" ry="10" fill="#f08a80" opacity=".65"/><ellipse cx="290" cy="445" rx="16" ry="10" fill="#f08a80" opacity=".65"/>
+<path d="M208 445 Q230 485 252 445Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+
+<!-- DAD -->
+<g filter="url(#paper)"><rect x="685" y="525" width="210" height="200" rx="60" fill="#2f5d8c"/></g>
+<g filter="url(#paper)"><circle cx="790" cy="420" r="85" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M703 410 Q700 320 790 325 Q880 320 877 410 Q850 365 790 365 Q730 365 703 410Z" fill="#3b2c35"/></g>
+<ellipse cx="758" cy="415" rx="10" ry="14" fill="#3b2c35"/><circle cx="761" cy="410" r="4" fill="#fff"/>
+<ellipse cx="822" cy="415" rx="10" ry="14" fill="#3b2c35"/><circle cx="825" cy="410" r="4" fill="#fff"/>
+<ellipse cx="730" cy="445" rx="16" ry="10" fill="#f08a80" opacity=".65"/><ellipse cx="850" cy="445" rx="16" ry="10" fill="#f08a80" opacity=".65"/>
+<path d="M768 445 Q790 485 812 445Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+
+<!-- GIRL -->
+<g filter="url(#paper)"><circle cx="360" cy="505" r="26" fill="#6b3f2a"/></g>
+<g filter="url(#paper)"><circle cx="520" cy="505" r="26" fill="#6b3f2a"/></g>
+<g filter="url(#paper)"><rect x="365" y="575" width="150" height="150" rx="50" fill="#f2b632"/></g>
+<g filter="url(#paper)"><circle cx="440" cy="500" r="68" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M372 495 Q372 425 440 430 Q508 425 508 495 Q470 455 435 458 Q400 462 372 495Z" fill="#6b3f2a"/></g>
+<ellipse cx="415" cy="502" rx="9" ry="12" fill="#3b2c35"/><circle cx="418" cy="498" r="3.5" fill="#fff"/>
+<ellipse cx="465" cy="502" rx="9" ry="12" fill="#3b2c35"/><circle cx="468" cy="498" r="3.5" fill="#fff"/>
+<ellipse cx="390" cy="528" rx="13" ry="8" fill="#f08a80" opacity=".65"/><ellipse cx="490" cy="528" rx="13" ry="8" fill="#f08a80" opacity=".65"/>
+<path d="M425 530 Q440 562 455 530Z" fill="#a8394a" stroke="#3b2c35" stroke-width="4" stroke-linejoin="round"/>
+
+<!-- BOY -->
+<g filter="url(#paper)"><rect x="545" y="575" width="150" height="150" rx="50" fill="#4caf7a"/></g>
+<g filter="url(#paper)"><circle cx="620" cy="500" r="68" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M552 495 Q550 425 620 430 Q690 425 688 495 Q660 462 620 465 Q580 462 552 495Z" fill="#4a2f27"/></g>
+<ellipse cx="595" cy="502" rx="9" ry="12" fill="#3b2c35"/><circle cx="598" cy="498" r="3.5" fill="#fff"/>
+<ellipse cx="645" cy="502" rx="9" ry="12" fill="#3b2c35"/><circle cx="648" cy="498" r="3.5" fill="#fff"/>
+<ellipse cx="570" cy="528" rx="13" ry="8" fill="#f08a80" opacity=".65"/><ellipse cx="670" cy="528" rx="13" ry="8" fill="#f08a80" opacity=".65"/>
+<path d="M605 530 Q620 562 635 530Z" fill="#a8394a" stroke="#3b2c35" stroke-width="4" stroke-linejoin="round"/>
+
+<!-- TABLE -->
+<g filter="url(#paper)"><rect x="140" y="700" width="40" height="180" rx="12" fill="#a8693a"/></g>
+<g filter="url(#paper)"><rect x="844" y="700" width="40" height="180" rx="12" fill="#a8693a"/></g>
+<g filter="url(#paper)"><rect x="70" y="650" width="884" height="55" rx="22" fill="#d9964f"/></g>
+
+<!-- PLATES -->
+<g filter="url(#paper)"><ellipse cx="230" cy="672" rx="70" ry="16" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><ellipse cx="790" cy="672" rx="70" ry="16" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><ellipse cx="440" cy="672" rx="55" ry="14" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><ellipse cx="620" cy="672" rx="55" ry="14" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><ellipse cx="230" cy="662" rx="34" ry="12" fill="#e8604c"/></g>
+<g filter="url(#paper)"><ellipse cx="790" cy="662" rx="34" ry="12" fill="#f2b632"/></g>
+<g filter="url(#paper)"><ellipse cx="440" cy="664" rx="28" ry="10" fill="#4caf7a"/></g>
+<g filter="url(#paper)"><ellipse cx="620" cy="664" rx="28" ry="10" fill="#e8604c"/></g>
+<!-- central bowl -->
+<g filter="url(#paper)"><path d="M480 625 L580 625 Q575 680 530 682 Q485 680 480 625Z" fill="#6aa7d8"/></g>
+<g filter="url(#paper)"><ellipse cx="530" cy="625" rx="50" ry="14" fill="#f2b632"/></g>
+
+<!-- ARMS raised with utensils -->
+<g filter="url(#paper)"><path d="M160 560 Q110 540 150 475" fill="none" stroke="#f6c29a" stroke-width="30" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M160 560 L145 545" fill="none" stroke="#e8604c" stroke-width="50" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="152" cy="470" r="22" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M152 470 L192 440" stroke="#bfc5cc" stroke-width="9" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M864 560 Q914 540 874 475" fill="none" stroke="#f6c29a" stroke-width="30" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M864 560 L879 545" fill="none" stroke="#2f5d8c" stroke-width="50" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="872" cy="470" r="22" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M872 470 L835 440" stroke="#bfc5cc" stroke-width="9" stroke-linecap="round"/></g>
+
+<!-- hands on table -->
+<g filter="url(#paper)"><circle cx="340" cy="650" r="22" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="700" cy="650" r="22" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="372" cy="648" r="19" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="508" cy="648" r="0" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="688" cy="648" r="0" fill="#f6c29a"/></g>
+</svg>

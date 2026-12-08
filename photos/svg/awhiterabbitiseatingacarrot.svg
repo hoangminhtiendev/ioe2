@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<!-- body -->
+<g filter="url(#paper)"><ellipse cx="512" cy="740" rx="210" ry="150" fill="#ffffff" stroke="#cfd6e4" stroke-width="4"/></g>
+<!-- tail -->
+<g filter="url(#paper)"><circle cx="318" cy="790" r="45" fill="#f4f6fb"/></g>
+<!-- back foot -->
+<g filter="url(#paper)"><ellipse cx="400" cy="870" rx="85" ry="34" fill="#f4f6fb"/></g>
+<g filter="url(#paper)"><ellipse cx="620" cy="870" rx="85" ry="34" fill="#f4f6fb"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><ellipse cx="440" cy="260" rx="52" ry="150" fill="#ffffff" transform="rotate(-8 440 260)"/></g>
+<g filter="url(#paper)"><ellipse cx="440" cy="270" rx="26" ry="115" fill="#f7b6c2" transform="rotate(-8 440 270)"/></g>
+<g filter="url(#paper)"><ellipse cx="590" cy="260" rx="52" ry="150" fill="#ffffff" transform="rotate(8 590 260)"/></g>
+<g filter="url(#paper)"><ellipse cx="590" cy="270" rx="26" ry="115" fill="#f7b6c2" transform="rotate(8 590 270)"/></g>
+<!-- head -->
+<g filter="url(#paper)"><circle cx="512" cy="500" r="165" fill="#ffffff" stroke="#cfd6e4" stroke-width="4"/></g>
+<!-- eyes -->
+<ellipse cx="450" cy="480" rx="15" ry="21" fill="#3b2c35"/><circle cx="455" cy="472" r="6" fill="#fff"/>
+<ellipse cx="574" cy="480" rx="15" ry="21" fill="#3b2c35"/><circle cx="579" cy="472" r="6" fill="#fff"/>
+<ellipse cx="410" cy="535" rx="25" ry="15" fill="#f08a80" opacity=".6"/>
+<ellipse cx="614" cy="535" rx="25" ry="15" fill="#f08a80" opacity=".6"/>
+<!-- nose -->
+<path d="M492 515 Q512 505 532 515 Q522 535 512 535 Q502 535 492 515Z" fill="#f08a9a"/>
+<!-- carrot -->
+<g filter="url(#paper)"><path d="M470 650 L554 650 L512 800Z" fill="#f28c28" transform="rotate(0 512 700)"/></g>
+<g filter="url(#paper)"><path d="M512 650 L488 610 M512 650 L512 600 M512 650 L538 610" stroke="#4caf50" stroke-width="22" stroke-linecap="round" fill="none"/></g>
+<!-- mouth -->
+<path d="M482 552 Q512 585 542 552" fill="none" stroke="#3b2c35" stroke-width="6" stroke-linecap="round"/>
+<!-- front paws holding carrot -->
+<g filter="url(#paper)"><ellipse cx="462" cy="700" rx="38" ry="48" fill="#ffffff" stroke="#cfd6e4" stroke-width="4"/></g>
+<g filter="url(#paper)"><ellipse cx="562" cy="700" rx="38" ry="48" fill="#ffffff" stroke="#cfd6e4" stroke-width="4"/></g>
+<!-- carrot lines -->
+<path d="M495 690 L515 692 M510 730 L528 732" stroke="#d8731a" stroke-width="6" stroke-linecap="round"/>
+</svg>

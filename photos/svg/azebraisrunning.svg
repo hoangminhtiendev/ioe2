@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<!-- tail -->
+<g filter="url(#paper)"><path d="M215 520 Q150 540 130 620" fill="none" stroke="#2b2b3a" stroke-width="22" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M130 600 Q110 650 140 665 Q165 650 150 600Z" fill="#2b2b3a"/></g>
+<!-- back legs -->
+<g filter="url(#paper)"><path d="M280 650 L190 760 L130 840" fill="none" stroke="#fafafa" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M130 840 L112 862" fill="none" stroke="#2b2b3a" stroke-width="56" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M340 670 L400 780 L350 880" fill="none" stroke="#fafafa" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M350 880 L335 880" fill="none" stroke="#2b2b3a" stroke-width="56" stroke-linecap="round"/></g>
+<!-- front legs -->
+<g filter="url(#paper)"><path d="M640 660 L740 740 L820 700" fill="none" stroke="#fafafa" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M820 700 L840 692" fill="none" stroke="#2b2b3a" stroke-width="56" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M580 670 L620 780 L580 880" fill="none" stroke="#fafafa" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M580 880 L565 880" fill="none" stroke="#2b2b3a" stroke-width="56" stroke-linecap="round"/></g>
+<!-- body -->
+<g filter="url(#paper)"><path d="M220 540 Q220 430 340 420 L600 410 Q710 420 710 540 Q710 680 590 690 L330 690 Q220 680 220 540Z" fill="#fafafa"/></g>
+<!-- stripes -->
+<path d="M320 425 Q290 500 330 580" fill="none" stroke="#2b2b3a" stroke-width="28" stroke-linecap="round"/>
+<path d="M400 420 Q370 520 410 640" fill="none" stroke="#2b2b3a" stroke-width="28" stroke-linecap="round"/>
+<path d="M490 415 Q460 520 500 665" fill="none" stroke="#2b2b3a" stroke-width="28" stroke-linecap="round"/>
+<path d="M580 415 Q550 520 590 670" fill="none" stroke="#2b2b3a" stroke-width="28" stroke-linecap="round"/>
+<path d="M670 450 Q640 520 670 600" fill="none" stroke="#2b2b3a" stroke-width="28" stroke-linecap="round"/>
+<path d="M240 480 Q260 540 245 600" fill="none" stroke="#2b2b3a" stroke-width="24" stroke-linecap="round"/>
+<!-- neck -->
+<g filter="url(#paper)"><path d="M610 440 Q650 330 700 290 L810 320 Q770 400 720 500Z" fill="#fafafa"/></g>
+<path d="M650 400 Q690 400 725 420" fill="none" stroke="#2b2b3a" stroke-width="24" stroke-linecap="round"/>
+<path d="M690 340 Q725 345 760 365" fill="none" stroke="#2b2b3a" stroke-width="24" stroke-linecap="round"/>
+<!-- mane -->
+<g filter="url(#paper)"><path d="M640 400 Q650 300 700 262 L725 285 Q690 330 680 430Z" fill="#2b2b3a"/></g>
+<!-- ear -->
+<g filter="url(#paper)"><path d="M718 270 L705 195 L765 250Z" fill="#fafafa"/></g>
+<path d="M720 255 L712 215 L748 250Z" fill="#f4a3b0"/>
+<!-- head -->
+<g filter="url(#paper)"><path d="M700 290 Q700 225 785 225 Q870 235 925 300 Q960 340 930 375 Q890 395 820 380 Q735 370 700 290Z" fill="#fafafa"/></g>
+<g filter="url(#paper)"><path d="M870 310 Q930 300 955 340 Q950 385 905 385 Q860 370 870 310Z" fill="#2b2b3a"/></g>
+<path d="M760 240 Q790 280 780 320" fill="none" stroke="#2b2b3a" stroke-width="20" stroke-linecap="round"/>
+<ellipse cx="790" cy="305" rx="14" ry="19" fill="#3b2c35"/>
+<circle cx="794" cy="298" r="5" fill="#fff"/>
+<circle cx="915" cy="335" r="7" fill="#fafafa"/>
+<ellipse cx="820" cy="350" rx="20" ry="12" fill="#f08a80" opacity=".65"/>
+<path d="M860 365 Q885 380 905 368" fill="none" stroke="#3b2c35" stroke-width="5" stroke-linecap="round"/>
+<!-- dust -->
+<circle cx="80" cy="860" r="18" fill="#e8d8c0"/>
+<circle cx="55" cy="835" r="12" fill="#e8d8c0"/>
+<circle cx="100" cy="800" r="10" fill="#e8d8c0"/>
+</svg>

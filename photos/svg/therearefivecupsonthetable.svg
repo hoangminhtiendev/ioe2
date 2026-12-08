@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<g filter="url(#paper)"><rect x="70" y="640" width="884" height="60" rx="26" fill="#c98a4b"/></g>
+<g filter="url(#paper)"><rect x="150" y="700" width="60" height="190" rx="14" fill="#a8683a"/></g>
+<g filter="url(#paper)"><rect x="814" y="700" width="60" height="190" rx="14" fill="#a8683a"/></g>
+
+<g filter="url(#paper)"><path d="M766 520 Q820 520 820 565 Q820 610 766 610" fill="none" stroke="#e8604c" stroke-width="16" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M120 640 L112 500 L254 500 L246 640Z" fill="#e8604c"/></g>
+<g filter="url(#paper)"><rect x="112" y="500" width="142" height="22" rx="10" fill="#fff6e6"/></g>
+
+<g filter="url(#paper)"><path d="M270 640 L262 500 L404 500 L396 640Z" fill="#4aa8d8"/></g>
+<g filter="url(#paper)"><rect x="262" y="500" width="142" height="22" rx="10" fill="#fff6e6"/></g>
+
+<g filter="url(#paper)"><path d="M440 640 L432 500 L574 500 L566 640Z" fill="#f2b632"/></g>
+<g filter="url(#paper)"><rect x="432" y="500" width="142" height="22" rx="10" fill="#fff6e6"/></g>
+
+<g filter="url(#paper)"><path d="M610 640 L602 500 L744 500 L736 640Z" fill="#6cc08b"/></g>
+<g filter="url(#paper)"><rect x="602" y="500" width="142" height="22" rx="10" fill="#fff6e6"/></g>
+
+<g filter="url(#paper)"><path d="M780 640 L772 500 L914 500 L906 640Z" fill="#9b6bc9"/></g>
+<g filter="url(#paper)"><rect x="772" y="500" width="142" height="22" rx="10" fill="#fff6e6"/></g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<defs>
+<g id="d">
+<g filter="url(#paper)"><path d="M-40 -48 L-80 -70 L-46 -20Z" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><ellipse cx="0" cy="-32" rx="52" ry="34" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><path d="M-28 -35 Q0 -8 30 -40 Q10 -56 -28 -35Z" fill="#f4a81a"/></g>
+<g filter="url(#paper)"><circle cx="38" cy="-80" r="26" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><path d="M60 -84 Q88 -82 84 -72 Q72 -64 60 -68Z" fill="#f0742c"/></g>
+<circle cx="47" cy="-88" r="4.5" fill="#3b2c35"/>
+</g>
+</defs>
+<g filter="url(#paper)"><ellipse cx="512" cy="640" rx="455" ry="250" fill="#4fb3e8"/></g>
+<ellipse cx="512" cy="640" rx="400" ry="205" fill="#7cc9f0" opacity=".5"/>
+<g fill="#e8f7ff" opacity=".8">
+<ellipse cx="232" cy="545" rx="70" ry="9"/><ellipse cx="372" cy="545" rx="70" ry="9"/><ellipse cx="512" cy="545" rx="70" ry="9"/><ellipse cx="652" cy="545" rx="70" ry="9"/><ellipse cx="792" cy="545" rx="70" ry="9"/>
+<ellipse cx="232" cy="665" rx="70" ry="9"/><ellipse cx="372" cy="665" rx="70" ry="9"/><ellipse cx="512" cy="665" rx="70" ry="9"/><ellipse cx="652" cy="665" rx="70" ry="9"/><ellipse cx="792" cy="665" rx="70" ry="9"/>
+<ellipse cx="302" cy="785" rx="70" ry="9"/><ellipse cx="442" cy="785" rx="70" ry="9"/><ellipse cx="582" cy="785" rx="70" ry="9"/><ellipse cx="722" cy="785" rx="70" ry="9"/>
+</g>
+<use href="#d" x="232" y="540"/><use href="#d" x="372" y="540"/><use href="#d" x="512" y="540"/><use href="#d" x="652" y="540"/><use href="#d" x="792" y="540"/>
+<use href="#d" x="232" y="660"/><use href="#d" x="372" y="660"/><use href="#d" x="512" y="660"/><use href="#d" x="652" y="660"/><use href="#d" x="792" y="660"/>
+<use href="#d" x="302" y="780"/><use href="#d" x="442" y="780"/><use href="#d" x="582" y="780"/><use href="#d" x="722" y="780"/>
+</svg>

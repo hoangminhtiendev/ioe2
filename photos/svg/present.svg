@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><rect x="232" y="460" width="560" height="430" rx="40" fill="#3f8fd8"/></g>
+<g filter="url(#paper)"><rect x="212" y="400" width="600" height="130" rx="34" fill="#5aa6ee"/></g>
+<g filter="url(#paper)"><rect x="462" y="400" width="100" height="490" rx="10" fill="#e8454f"/></g>
+<circle cx="320" cy="600" r="14" fill="#8cc4f5"/>
+<circle cx="700" cy="660" r="14" fill="#8cc4f5"/>
+<circle cx="340" cy="780" r="14" fill="#8cc4f5"/>
+<circle cx="690" cy="800" r="14" fill="#8cc4f5"/>
+<g filter="url(#paper)"><path d="M512 400 C400 250 250 260 300 360 C330 420 450 410 512 400Z" fill="#e8454f"/></g>
+<g filter="url(#paper)"><path d="M512 400 C624 250 774 260 724 360 C694 420 574 410 512 400Z" fill="#e8454f"/></g>
+<path d="M500 395 C430 320 360 305 335 345" fill="none" stroke="#b82e3a" stroke-width="10" stroke-linecap="round"/>
+<path d="M524 395 C594 320 664 305 689 345" fill="none" stroke="#b82e3a" stroke-width="10" stroke-linecap="round"/>
+<g filter="url(#paper)"><circle cx="512" cy="400" r="46" fill="#c9323f"/></g>
+<g filter="url(#paper)"><path d="M700 530 L790 560 L770 650 L680 620Z" fill="#fff1c9"/></g>
+<path d="M690 540 Q640 470 580 420" fill="none" stroke="#c9323f" stroke-width="8" stroke-linecap="round"/>
+<circle cx="702" cy="552" r="9" fill="#3b2c35"/>
+<path d="M705 585 L755 600" stroke="#e8a23c" stroke-width="8" stroke-linecap="round"/>
+<path d="M698 610 L742 624" stroke="#e8a23c" stroke-width="8" stroke-linecap="round"/>
+</svg>

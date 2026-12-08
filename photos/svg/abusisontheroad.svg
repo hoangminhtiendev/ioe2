@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><rect x="40" y="800" width="944" height="110" rx="30" fill="#5b6270"/></g>
+<g fill="#fff6e6"><rect x="90" y="852" width="100" height="14" rx="7"/><rect x="300" y="852" width="100" height="14" rx="7"/><rect x="510" y="852" width="100" height="14" rx="7"/><rect x="720" y="852" width="100" height="14" rx="7"/></g>
+<g filter="url(#paper)"><rect x="100" y="400" width="824" height="660" rx="0" fill="none"/></g>
+<g filter="url(#paper)"><rect x="100" y="420" width="824" height="340" rx="70" fill="#f7b731"/></g>
+<g filter="url(#paper)"><rect x="100" y="690" width="824" height="70" rx="30" fill="#e8933a"/></g>
+<g filter="url(#paper)"><rect x="150" y="470" width="130" height="120" rx="24" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><rect x="310" y="470" width="130" height="120" rx="24" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><rect x="470" y="470" width="130" height="120" rx="24" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><rect x="630" y="470" width="130" height="120" rx="24" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><path d="M800 470 H880 Q900 470 900 495 V620 H800Z" fill="#bfe6f5"/></g>
+<g filter="url(#paper)"><rect x="790" y="470" width="14" height="230" fill="#e8933a"/></g>
+<g filter="url(#paper)"><rect x="150" y="640" width="600" height="20" rx="10" fill="#e8604c"/></g>
+<g filter="url(#paper)"><circle cx="900" cy="715" r="20" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><circle cx="270" cy="765" r="68" fill="#3b2c35"/></g>
+<circle cx="270" cy="765" r="30" fill="#c9ced6"/>
+<g filter="url(#paper)"><circle cx="740" cy="765" r="68" fill="#3b2c35"/></g>
+<circle cx="740" cy="765" r="30" fill="#c9ced6"/>
+</svg>

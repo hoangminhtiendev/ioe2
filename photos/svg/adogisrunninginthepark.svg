@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#beecfb"/><rect y="815" width="1024" height="209" fill="#b0e79e"/>
+<!-- tree -->
+<g filter="url(#paper)"><rect x="800" y="430" width="50" height="390" rx="18" fill="#9a6a45"/></g>
+<g filter="url(#paper)"><circle cx="825" cy="360" r="130" fill="#4caf6a"/></g>
+<g filter="url(#paper)"><circle cx="740" cy="430" r="80" fill="#5cc27a"/></g>
+<!-- bush -->
+<g filter="url(#paper)"><ellipse cx="170" cy="800" rx="110" ry="70" fill="#4caf6a"/></g>
+<!-- dog -->
+<g transform="translate(512 0)">
+<!-- tail -->
+<g filter="url(#paper)"><path d="M-260 560 Q-340 500 -330 430" fill="none" stroke="#c98a4b" stroke-width="40" stroke-linecap="round"/></g>
+<!-- back legs -->
+<g filter="url(#paper)"><path d="M-170 680 L-270 800 L-300 850" fill="none" stroke="#b87a3c" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M-110 700 L-150 790 L-120 870" fill="none" stroke="#c98a4b" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/></g>
+<!-- front legs -->
+<g filter="url(#paper)"><path d="M130 690 L230 780 L300 790" fill="none" stroke="#b87a3c" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#paper)"><path d="M70 700 L110 800 L60 880" fill="none" stroke="#c98a4b" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/></g>
+<!-- body -->
+<g filter="url(#paper)"><ellipse cx="-20" cy="620" rx="260" ry="125" fill="#d99a58"/></g>
+<g filter="url(#paper)"><path d="M-120 700 Q-20 740 100 700 Q60 745 -20 745 Q-90 745 -120 700Z" fill="#f6e0b8"/></g>
+<!-- ear back -->
+<!-- head -->
+<g filter="url(#paper)"><circle cx="250" cy="480" r="125" fill="#d99a58"/></g>
+<g filter="url(#paper)"><ellipse cx="340" cy="530" rx="85" ry="62" fill="#f6e0b8"/></g>
+<g filter="url(#paper)"><path d="M170 400 Q120 420 130 560 Q190 560 215 470Z" fill="#8a5427"/></g>
+<ellipse cx="400" cy="505" rx="22" ry="17" fill="#3b2c35"/>
+<ellipse cx="285" cy="465" rx="14" ry="19" fill="#3b2c35"/>
+<circle cx="289" cy="458" r="5" fill="#fff"/>
+<path d="M310 565 Q350 600 385 560Z" fill="#e8604c" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+<path d="M330 555 Q355 560 385 555" fill="none" stroke="#3b2c35" stroke-width="5" stroke-linecap="round"/>
+</g>
+<!-- collar -->
+<g filter="url(#paper)"><path d="M130 520 Q175 590 235 585" fill="none" stroke="#e8604c" stroke-width="26" stroke-linecap="round"/></g>
+<!-- flowers -->
+<circle cx="120" cy="880" r="14" fill="#ffd84a"/><circle cx="900" cy="880" r="14" fill="#ff8fab"/><circle cx="330" cy="900" r="12" fill="#fff"/>
+</svg>

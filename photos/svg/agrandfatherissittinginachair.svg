@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#ffd4da"/><rect y="815" width="1024" height="209" fill="#f8cea4"/>
+<g filter="url(#paper)"><rect x="342" y="760" width="40" height="95" rx="14" fill="#9a4f32"/></g>
+<g filter="url(#paper)"><rect x="642" y="760" width="40" height="95" rx="14" fill="#9a4f32"/></g>
+<g filter="url(#paper)"><path d="M350 430 Q350 390 395 390 L629 390 Q674 390 674 430 L684 780 L340 780Z" fill="#c9704a"/></g>
+<g filter="url(#paper)"><path d="M420 470 Q420 445 450 445 L574 445 Q604 445 604 470 L610 710 L414 710Z" fill="#5b8f6b"/></g>
+<g filter="url(#paper)"><path d="M470 448 L512 540 L554 448Z" fill="#fff6e6"/></g>
+<g filter="url(#paper)"><rect x="486" y="390" width="52" height="70" rx="22" fill="#e9b88f"/></g>
+<g filter="url(#paper)"><rect x="296" y="610" width="72" height="170" rx="32" fill="#a85b3a"/></g>
+<g filter="url(#paper)"><rect x="656" y="610" width="72" height="170" rx="32" fill="#a85b3a"/></g>
+<g filter="url(#paper)"><rect x="326" y="700" width="372" height="100" rx="34" fill="#e08a5c"/></g>
+<g filter="url(#paper)"><path d="M462 735 L462 855" fill="none" stroke="#4a5a7a" stroke-width="70" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M562 735 L562 855" fill="none" stroke="#4a5a7a" stroke-width="70" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M440 700 Q512 740 584 700 L590 745 Q512 775 434 745Z" fill="#4a5a7a"/></g>
+<g filter="url(#paper)"><ellipse cx="456" cy="868" rx="55" ry="28" fill="#6b3f2a"/></g>
+<g filter="url(#paper)"><ellipse cx="568" cy="868" rx="55" ry="28" fill="#6b3f2a"/></g>
+<g filter="url(#paper)"><path d="M445 495 Q385 540 348 598" fill="none" stroke="#5b8f6b" stroke-width="54" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M579 495 Q639 540 676 598" fill="none" stroke="#5b8f6b" stroke-width="54" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="338" cy="598" r="29" fill="#e9b88f"/></g>
+<g filter="url(#paper)"><circle cx="686" cy="598" r="29" fill="#e9b88f"/></g>
+<g filter="url(#paper)"><circle cx="400" cy="345" r="26" fill="#e9b88f"/></g>
+<g filter="url(#paper)"><circle cx="624" cy="345" r="26" fill="#e9b88f"/></g>
+<g filter="url(#paper)"><circle cx="512" cy="335" r="108" fill="#e9b88f"/></g>
+<g filter="url(#paper)"><path d="M408 330 Q380 270 430 255 Q412 300 420 345Z" fill="#e6e6ea"/></g>
+<g filter="url(#paper)"><path d="M616 330 Q644 270 594 255 Q612 300 604 345Z" fill="#e6e6ea"/></g>
+<g filter="url(#paper)"><path d="M440 262 Q512 215 584 262 Q540 240 512 242 Q480 240 440 262Z" fill="#e6e6ea"/></g>
+<ellipse cx="470" cy="335" rx="12" ry="16" fill="#3b2c35"/><circle cx="474" cy="329" r="4" fill="#fff"/>
+<ellipse cx="554" cy="335" rx="12" ry="16" fill="#3b2c35"/><circle cx="558" cy="329" r="4" fill="#fff"/>
+<circle cx="470" cy="335" r="34" fill="none" stroke="#7a4a2a" stroke-width="6"/>
+<circle cx="554" cy="335" r="34" fill="none" stroke="#7a4a2a" stroke-width="6"/>
+<path d="M504 335 L520 335" stroke="#7a4a2a" stroke-width="6"/>
+<path d="M438 294 Q470 278 496 294" fill="none" stroke="#e6e6ea" stroke-width="10" stroke-linecap="round"/>
+<path d="M528 294 Q554 278 586 294" fill="none" stroke="#e6e6ea" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="436" cy="372" rx="19" ry="11" fill="#f08a80" opacity=".65"/>
+<ellipse cx="588" cy="372" rx="19" ry="11" fill="#f08a80" opacity=".65"/>
+<path d="M492 395 Q512 420 532 395Z" fill="#a8394a" stroke="#3b2c35" stroke-width="4" stroke-linejoin="round"/>
+<g filter="url(#paper)"><path d="M462 378 Q490 362 512 374 Q534 362 562 378 Q540 400 512 386 Q484 400 462 378Z" fill="#f2f2f5"/></g>
+</svg>

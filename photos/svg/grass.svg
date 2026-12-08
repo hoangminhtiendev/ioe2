@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<g filter="url(#paper)"><path d="M80 890 Q60 700 120 560 Q150 700 200 890Z" fill="#3fa34d"/></g>
+<g filter="url(#paper)"><path d="M820 890 Q860 700 920 540 Q940 720 960 890Z" fill="#3fa34d"/></g>
+<g filter="url(#paper)"><path d="M180 890 Q170 640 270 460 Q290 700 330 890Z" fill="#5cc45e"/></g>
+<g filter="url(#paper)"><path d="M700 890 Q720 650 800 470 Q830 700 860 890Z" fill="#5cc45e"/></g>
+<g filter="url(#paper)"><path d="M300 890 Q300 600 400 380 Q430 650 470 890Z" fill="#3fa34d"/></g>
+<g filter="url(#paper)"><path d="M580 890 Q600 620 700 400 Q730 660 760 890Z" fill="#3fa34d"/></g>
+<g filter="url(#paper)"><path d="M420 890 Q430 560 520 280 Q560 580 620 890Z" fill="#7ad66b"/></g>
+<g filter="url(#paper)"><path d="M350 890 Q380 700 450 560 Q470 740 500 890Z" fill="#56bd5a"/></g>
+<g filter="url(#paper)"><path d="M520 890 Q540 720 620 580 Q640 740 660 890Z" fill="#56bd5a"/></g>
+<g filter="url(#paper)"><path d="M40 890 L984 890 L984 840 Q800 800 512 825 Q220 800 40 840Z" fill="#35903f"/></g>
+<g fill="#d8f3ff" stroke="#6bb8d8" stroke-width="4">
+<ellipse cx="505" cy="470" rx="14" ry="20"/>
+<ellipse cx="400" cy="560" rx="11" ry="16"/>
+<ellipse cx="270" cy="620" rx="12" ry="17"/>
+<ellipse cx="740" cy="590" rx="12" ry="17"/>
+<ellipse cx="600" cy="680" rx="11" ry="16"/>
+<ellipse cx="160" cy="720" rx="10" ry="14"/>
+<ellipse cx="850" cy="700" rx="10" ry="14"/>
+<ellipse cx="450" cy="740" rx="10" ry="14"/>
+</g>
+<g fill="#fff">
+<circle cx="500" cy="462" r="4"/><circle cx="396" cy="553" r="3"/><circle cx="266" cy="613" r="3"/><circle cx="736" cy="583" r="3"/><circle cx="596" cy="673" r="3"/>
+</g>
+</svg>

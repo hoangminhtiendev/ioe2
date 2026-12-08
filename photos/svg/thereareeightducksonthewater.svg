@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<defs>
+<g id="duck">
+<g filter="url(#paper)"><path d="M-72 -30 L-100 -52 Q-96 -20 -70 0 Q-70 45 0 45 Q75 45 75 -5 Q75 -40 40 -40 L-40 -40Z" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><path d="M-35 -15 Q10 -20 40 -5 Q25 30 -15 28 Q-45 20 -35 -15Z" fill="#f5b021"/></g>
+<g filter="url(#paper)"><circle cx="45" cy="-52" r="33" fill="#ffd23f"/></g>
+<g filter="url(#paper)"><path d="M68 -62 Q105 -62 100 -48 Q96 -38 68 -40Z" fill="#ff8a3d"/></g>
+<circle cx="52" cy="-62" r="6" fill="#3b2c35"/><circle cx="54" cy="-64" r="2" fill="#fff"/>
+<ellipse cx="38" cy="-42" rx="8" ry="5" fill="#f08a80" opacity=".7"/>
+</g>
+</defs>
+<g filter="url(#paper)"><path d="M60 640 Q60 540 160 540 L864 540 Q964 540 964 640 L964 770 Q964 885 850 885 L174 885 Q60 885 60 770Z" fill="#4fa3e0"/></g>
+<g transform="translate(170 640) scale(.85)"><use href="#duck"/></g>
+<g transform="translate(380 640) scale(.85)"><use href="#duck"/></g>
+<g transform="translate(590 640) scale(.85)"><use href="#duck"/></g>
+<g transform="translate(800 640) scale(.85)"><use href="#duck"/></g>
+<path d="M60 672 Q85 658 110 672 T160 672 T210 672 T260 672 T310 672 T360 672 T410 672 T460 672 T510 672 T560 672 T610 672 T660 672 T710 672 T760 672 T810 672 T860 672 T910 672 T960 672 L964 705 L60 705Z" fill="#7cc4f2"/>
+<g transform="translate(270 790) scale(.85)"><use href="#duck"/></g>
+<g transform="translate(480 790) scale(.85)"><use href="#duck"/></g>
+<g transform="translate(690 790) scale(.85)"><use href="#duck"/></g>
+<g transform="translate(900 790) scale(.85)"><use href="#duck"/></g>
+<path d="M60 822 Q85 808 110 822 T160 822 T210 822 T260 822 T310 822 T360 822 T410 822 T460 822 T510 822 T560 822 T610 822 T660 822 T710 822 T760 822 T810 822 T860 822 T910 822 T960 822 L964 770 L964 770 Q964 885 850 885 L174 885 Q60 885 60 770Z" fill="#3f8fd0"/>
+</svg>

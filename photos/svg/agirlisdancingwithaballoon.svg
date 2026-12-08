@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-1500" y="-1500" width="3000" height="3000"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="m"/><feFlood flood-color="#1d1b3a"/><feComposite in2="m" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="1024" height="1024" fill="#d5d0fa"/><rect y="815" width="1024" height="209" fill="#bfe795"/>
+<!-- balloon -->
+<g filter="url(#paper)"><path d="M300 400 Q250 250 330 170" fill="none" stroke="#8a8a8a" stroke-width="6" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><ellipse cx="330" cy="130" rx="85" ry="100" fill="#ef4f6c"/></g>
+<g filter="url(#paper)"><path d="M315 225 L345 225 L330 245Z" fill="#ef4f6c"/></g>
+<ellipse cx="300" cy="95" rx="18" ry="30" fill="#fff" opacity=".5"/>
+<path d="M330 245 Q300 330 290 400" fill="none" stroke="#8a8a8a" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(540 890) scale(1.1)">
+<!-- back leg (kicked up) -->
+<g filter="url(#paper)"><path d="M40 -190 L110 -90" fill="none" stroke="#7a4fb0" stroke-width="62" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M70 -50 Q75 -100 125 -100 Q170 -95 165 -50Z" fill="#e8604c"/></g>
+<!-- standing leg -->
+<g filter="url(#paper)"><path d="M-40 -190 L-45 -45" fill="none" stroke="#f6c29a" stroke-width="40" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-87 -8 Q-85 -58 -45 -58 Q-5 -58 -3 -8Z" fill="#e8604c"/></g>
+<!-- skirt -->
+<g filter="url(#paper)"><path d="M-70 -260 L70 -260 L120 -150 Q0 -120 -120 -150Z" fill="#f4b73d"/></g>
+<!-- neck -->
+<g filter="url(#paper)"><rect x="-24" y="-420" width="48" height="60" rx="20" fill="#f6c29a"/></g>
+<!-- torso -->
+<g filter="url(#paper)"><path d="M-55 -390 Q0 -365 55 -390 Q90 -375 90 -330 L80 -230 Q0 -210 -80 -230 L-90 -330 Q-90 -375 -55 -390Z" fill="#4fb6a8"/></g>
+<!-- left arm out -->
+<g filter="url(#paper)"><path d="M-72 -345 Q-150 -330 -200 -280" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M-72 -345 L-100 -335" fill="none" stroke="#4fb6a8" stroke-width="56" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="-200" cy="-280" r="27" fill="#f6c29a"/></g>
+<!-- right arm up holding string -->
+<g filter="url(#paper)"><path d="M72 -345 Q-30 -420 -240 -560" fill="none" stroke="#f6c29a" stroke-width="38" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><path d="M72 -345 L50 -355" fill="none" stroke="#4fb6a8" stroke-width="56" stroke-linecap="round"/></g>
+<g filter="url(#paper)"><circle cx="-240" cy="-560" r="27" fill="#f6c29a"/></g>
+<!-- ears -->
+<g filter="url(#paper)"><circle cx="-112" cy="-490" r="28" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><circle cx="112" cy="-490" r="28" fill="#f6c29a"/></g>
+<!-- pigtails -->
+<g filter="url(#paper)"><circle cx="-135" cy="-440" r="38" fill="#7a3b2a"/></g>
+<g filter="url(#paper)"><circle cx="135" cy="-440" r="38" fill="#7a3b2a"/></g>
+<!-- head -->
+<g filter="url(#paper)"><circle cx="0" cy="-505" r="115" fill="#f6c29a"/></g>
+<g filter="url(#paper)"><path d="M-118 -505 C-140 -640 -40 -665 15 -635 Q40 -668 70 -632 C125 -615 135 -560 118 -505 Q95 -540 80 -565 Q20 -540 -30 -575 Q-60 -540 -95 -548 Q-100 -520 -118 -505Z" fill="#7a3b2a"/></g>
+<ellipse cx="-42" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="-38" cy="-497" r="5" fill="#fff"/>
+<ellipse cx="42" cy="-490" rx="13" ry="18" fill="#3b2c35"/><circle cx="46" cy="-497" r="5" fill="#fff"/>
+<ellipse cx="-68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<ellipse cx="68" cy="-455" rx="21" ry="13" fill="#f08a80" opacity=".65"/>
+<path d="M-34 -452 Q0 -405 34 -452Z" fill="#a8394a" stroke="#3b2c35" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<!-- string to hand -->
+<path d="M290 400 Q280 420 290 330" fill="none" stroke="none"/>
+</svg>
