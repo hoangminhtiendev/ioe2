@@ -528,10 +528,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/theclassisintheclassroom.mp3",
         "choices": [
-          "A. The class is in the carrot.",
+          "A. The class is in the cabinet.",
           "B. The class is in the classroom.",
-          "C. The class is in the castle.",
-          "D. The class is in the clock."
+          "C. The class is in the canteen.",
+          "D. The class is in the clinic."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The class is in the classroom.\n👉 🎧 Bài nghe: The class is in the classroom.\nCả lớp đang ở trong phòng học."
@@ -627,8 +627,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/closethedrawer.mp3",
         "choices": [
           "A. Close the door.",
-          "B. Close the drum.",
-          "C. Close the dragon.",
+          "B. Close the dictionary.",
+          "C. Close the drone.",
           "D. Close the drawer."
         ],
         "correctAnswerIndex": 3,
@@ -1189,17 +1189,17 @@
       },
       {
         "id": 85,
-        "question": "Which word belongs to this group?\ndiary, pencil, glue, ___",
+        "question": "Which word belongs to this group?\npencil, glue, scissors, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. fifteen",
-          "B. old",
-          "C. fun",
-          "D. printer"
+          "A. medal",
+          "B. fifteen",
+          "C. map",
+          "D. mouse"
         ],
-        "correctAnswerIndex": 3,
-        "hint": "✅ D. printer\n👉 printer (máy in) cùng nhóm đồ dùng học tập."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. map\n👉 map (bản đồ) cùng nhóm đồ dùng học tập."
       },
       {
         "id": 86,
@@ -1301,17 +1301,17 @@
       },
       {
         "id": 93,
-        "question": "Which word belongs to this group?\neraser, table, backpack, ___",
+        "question": "Which word belongs to this group?\neraser, backpack, stapler, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. fin",
-          "B. wallet",
-          "C. skates",
-          "D. spoon"
+          "A. spoon",
+          "B. skates",
+          "C. bag",
+          "D. fin"
         ],
-        "correctAnswerIndex": 1,
-        "hint": "✅ B. wallet\n👉 wallet (ví) cùng nhóm đồ dùng học tập."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. bag\n👉 bag (cái cặp) cùng nhóm đồ dùng học tập."
       },
       {
         "id": 94,
@@ -4259,13 +4259,13 @@
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. frog",
-          "B. jelly",
+          "A. jelly",
+          "B. bored",
           "C. purple",
-          "D. hot"
+          "D. frog"
         ],
-        "correctAnswerIndex": 3,
-        "hint": "✅ D. hot\n👉 hot (nóng) cùng nhóm cảm giác, cảm xúc."
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. bored\n👉 bored (chán) cùng nhóm cảm xúc."
       },
       {
         "id": 303,
@@ -4303,11 +4303,11 @@
         "choices": [
           "A. TV",
           "B. gloves",
-          "C. bored",
+          "C. excited",
           "D. cake"
         ],
         "correctAnswerIndex": 2,
-        "hint": "✅ C. bored\n👉 bored (chán) cùng nhóm cảm giác, cảm xúc."
+        "hint": "✅ C. excited\n👉 excited (hào hứng) cùng nhóm cảm xúc."
       },
       {
         "id": 306,
@@ -4423,17 +4423,17 @@
       },
       {
         "id": 314,
-        "question": "Which word belongs to this group?\nscared, sad, hot, ___",
+        "question": "Which word belongs to this group?\nscared, sad, thirsty, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. hungry",
-          "B. paper",
-          "C. eraser",
+          "A. eraser",
+          "B. hungry",
+          "C. paper",
           "D. foot"
         ],
-        "correctAnswerIndex": 0,
-        "hint": "✅ A. hungry\n👉 hungry (đói) cùng nhóm cảm giác, cảm xúc."
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. hungry\n👉 hungry (đói) cùng nhóm cảm xúc."
       },
       {
         "id": 315,
@@ -4493,17 +4493,17 @@
       },
       {
         "id": 319,
-        "question": "Which word belongs to this group?\nsleepy, cold, hot, ___",
+        "question": "Which word belongs to this group?\nsleepy, angry, bored, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. thirsty",
-          "B. puzzle",
-          "C. tiger",
+          "A. puzzle",
+          "B. tiger",
+          "C. thirsty",
           "D. café"
         ],
-        "correctAnswerIndex": 0,
-        "hint": "✅ A. thirsty\n👉 thirsty (khát) cùng nhóm cảm giác, cảm xúc."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. thirsty\n👉 thirsty (khát) cùng nhóm cảm xúc."
       },
       {
         "id": 320,
@@ -5001,9 +5001,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/aboyisdrinkingaglassofwater.mp3",
         "choices": [
-          "A. A boy is drinking a guitar of water.",
-          "B. A boy is drinking a goose of water.",
-          "C. A boy is drinking a goal of water.",
+          "A. A boy is drinking a gold of water.",
+          "B. A boy is drinking a grey of water.",
+          "C. A boy is drinking a green of water.",
           "D. A boy is drinking a glass of water."
         ],
         "correctAnswerIndex": 3,
@@ -6697,7 +6697,7 @@
         "choices": [
           "A. Wash your shoes.",
           "B. Wash your socks.",
-          "C. Wash your scissors.",
+          "C. Wash your saturns.",
           "D. Wash your shirts."
         ],
         "correctAnswerIndex": 3,
@@ -9176,17 +9176,17 @@
       },
       {
         "id": 651,
-        "question": "Which word belongs to this group?\nfrog, donkey, fin, ___",
+        "question": "Which word belongs to this group?\nfrog, donkey, cow, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
           "A. horse",
-          "B. fourth",
+          "B. hair",
           "C. snow",
           "D. sky"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. horse\n👉 horse (con ngựa) cùng nhóm vật nuôi."
+        "hint": "✅ A. horse\n👉 horse (con ngựa) cùng nhóm con vật."
       },
       {
         "id": 652,
@@ -10149,17 +10149,17 @@
       },
       {
         "id": 720,
-        "question": "Which word belongs to this group?\nwing, giraffe, turtle, ___",
+        "question": "Which word belongs to this group?\ngiraffe, turtle, rabbit, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. stool",
-          "B. Saturday",
-          "C. clean",
-          "D. peacock"
+          "A. Saturday",
+          "B. clean",
+          "C. peacock",
+          "D. stool"
         ],
-        "correctAnswerIndex": 3,
-        "hint": "✅ D. peacock\n👉 peacock (con công) cùng nhóm động vật."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. peacock\n👉 peacock (con công) cùng nhóm con vật."
       }
     ]
   },
@@ -11344,8 +11344,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shesinthekitchen.mp3",
         "choices": [
           "A. She's in the knife.",
-          "B. She's in the knee.",
-          "C. She's in the koala.",
+          "B. She's in the keyboard.",
+          "C. She's in the karate.",
           "D. She's in the kitchen."
         ],
         "correctAnswerIndex": 3,
@@ -11553,13 +11553,13 @@
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. face",
-          "B. black",
-          "C. yard",
-          "D. book"
+          "A. black",
+          "B. garden",
+          "C. book",
+          "D. face"
         ],
-        "correctAnswerIndex": 2,
-        "hint": "✅ C. yard\n👉 yard (sân nhà) cùng nhóm phòng và khu vực trong nhà."
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. garden\n👉 garden (khu vườn) cùng nhóm phòng/nơi trong nhà."
       },
       {
         "id": 820,
@@ -11577,17 +11577,17 @@
       },
       {
         "id": 821,
-        "question": "Which word belongs to this group?\nchair, bucket, bedroom, ___",
+        "question": "Which word belongs to this group?\nchair, bucket, floor, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. chicken",
-          "B. dining room",
-          "C. safe",
+          "A. cupcake",
+          "B. camera",
+          "C. chicken",
           "D. rice"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. dining room\n👉 dining room (phòng ăn) cùng nhóm đồ trong nhà."
+        "hint": "✅ B. camera\n👉 camera (máy ảnh) cùng nhóm đồ vật trong nhà."
       },
       {
         "id": 822,
@@ -12344,9 +12344,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/kicktheballintothegarage.mp3",
         "choices": [
-          "A. Kick the ball into the grass.",
-          "B. Kick the ball into the gate.",
-          "C. Kick the ball into the garden.",
+          "A. Kick the ball into the goose.",
+          "B. Kick the ball into the gorilla.",
+          "C. Kick the ball into the goal.",
           "D. Kick the ball into the garage."
         ],
         "correctAnswerIndex": 3,
@@ -14447,17 +14447,17 @@
       },
       {
         "id": 1024,
-        "question": "Which word belongs to this group?\nbeach, hospital, school, ___",
+        "question": "Which word belongs to this group?\nhospital, school, village, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. square",
-          "B. crayon",
-          "C. café",
-          "D. thirteen"
+          "A. crayon",
+          "B. thirteen",
+          "C. street",
+          "D. square"
         ],
         "correctAnswerIndex": 2,
-        "hint": "✅ C. café\n👉 café (quán cà phê) cùng nhóm địa điểm."
+        "hint": "✅ C. street\n👉 street (đường phố) cùng nhóm địa điểm."
       },
       {
         "id": 1025,
@@ -14615,17 +14615,17 @@
       },
       {
         "id": 1036,
-        "question": "Which word belongs to this group?\nbeach, bakery, café, ___",
+        "question": "Which word belongs to this group?\nbakery, café, grocery store, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. town",
-          "B. circle",
-          "C. scissors",
-          "D. sandwich"
+          "A. sandwich",
+          "B. scissors",
+          "C. clothes shop",
+          "D. circle"
         ],
-        "correctAnswerIndex": 0,
-        "hint": "✅ A. town\n👉 town (thị trấn) cùng nhóm địa điểm."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. clothes shop\n👉 clothes shop (cửa hàng quần áo) cùng nhóm cửa hàng."
       },
       {
         "id": 1037,
@@ -14923,17 +14923,17 @@
       },
       {
         "id": 1058,
-        "question": "Which word belongs to this group?\nlibrary, bookshop, bakery, ___",
+        "question": "Which word belongs to this group?\nbookshop, bakery, clothes shop, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. market",
-          "B. cake",
-          "C. red",
+          "A. red",
+          "B. market",
+          "C. cake",
           "D. board game"
         ],
-        "correctAnswerIndex": 0,
-        "hint": "✅ A. market\n👉 market (chợ) cùng nhóm địa điểm."
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. market\n👉 market (chợ) cùng nhóm cửa hàng."
       },
       {
         "id": 1059,
@@ -15035,31 +15035,31 @@
       },
       {
         "id": 1066,
-        "question": "Which word belongs to this group?\ntraffic light, village, pharmacy, ___",
+        "question": "Which word belongs to this group?\nvillage, zoo, school, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. skating",
-          "B. cup",
-          "C. lion",
-          "D. bridge"
+          "A. cup",
+          "B. boat",
+          "C. bridge",
+          "D. lion"
         ],
-        "correctAnswerIndex": 3,
-        "hint": "✅ D. bridge\n👉 bridge (cây cầu) cùng nhóm địa điểm."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. bridge\n👉 bridge (cây cầu) cùng nhóm địa điểm."
       },
       {
         "id": 1067,
-        "question": "Which word belongs to this group?\ncafé, library, market, ___",
+        "question": "Which word belongs to this group?\ncafé, market, grocery store, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
           "A. rice",
-          "B. tummy",
-          "C. village",
-          "D. scissors"
+          "B. scissors",
+          "C. tummy",
+          "D. bakery"
         ],
-        "correctAnswerIndex": 2,
-        "hint": "✅ C. village\n👉 village (ngôi làng) cùng nhóm địa điểm."
+        "correctAnswerIndex": 3,
+        "hint": "✅ D. bakery\n👉 bakery (tiệm bánh) cùng nhóm cửa hàng."
       },
       {
         "id": 1068,
@@ -15152,12 +15152,12 @@
         "questionAudioUrl": "",
         "choices": [
           "A. dictionary",
-          "B. coin",
+          "B. grocery store",
           "C. belt",
           "D. ear"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. coin\n👉 coin (đồng xu) cùng nhóm địa điểm."
+        "hint": "✅ B. grocery store\n👉 grocery store (cửa hàng tạp hóa) cùng nhóm cửa hàng."
       },
       {
         "id": 1075,
@@ -15217,31 +15217,31 @@
       },
       {
         "id": 1079,
-        "question": "Which word belongs to this group?\nzoo, road, from, ___",
+        "question": "Which word belongs to this group?\nzoo, road, farm, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
           "A. bird",
-          "B. bag",
+          "B. park",
           "C. warm",
-          "D. bird"
+          "D. bag"
         ],
         "correctAnswerIndex": 1,
-        "hint": "✅ B. bag\n👉 bag (cái cặp) cùng nhóm địa điểm."
+        "hint": "✅ B. park\n👉 park (công viên) cùng nhóm địa điểm."
       },
       {
         "id": 1080,
-        "question": "Which word belongs to this group?\nhospital, café, town, ___",
+        "question": "Which word belongs to this group?\nhospital, town, road, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. shop",
-          "B. boat",
-          "C. cold",
-          "D. cousin"
+          "A. station",
+          "B. cold",
+          "C. cousin",
+          "D. boat"
         ],
         "correctAnswerIndex": 0,
-        "hint": "✅ A. shop\n👉 shop (cửa hàng) cùng nhóm địa điểm."
+        "hint": "✅ A. station\n👉 station (nhà ga) cùng nhóm địa điểm."
       }
     ]
   },
@@ -15256,13 +15256,13 @@
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. tea",
-          "B. neck",
-          "C. teapot",
-          "D. tag"
+          "A. teapot",
+          "B. hide-and-seek",
+          "C. neck",
+          "D. tea"
         ],
-        "correctAnswerIndex": 3,
-        "hint": "✅ D. tag\n👉 tag (trò đuổi bắt) cùng nhóm trò chơi, thể thao."
+        "correctAnswerIndex": 1,
+        "hint": "✅ B. hide-and-seek\n👉 hide-and-seek (trò trốn tìm) cùng nhóm thể thao."
       },
       {
         "id": 1082,
@@ -15350,17 +15350,17 @@
       },
       {
         "id": 1088,
-        "question": "Which word belongs to this group?\nhopscotch, football, tag, ___",
+        "question": "Which word belongs to this group?\nhopscotch, football, karate, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. sandals",
-          "B. crayon",
-          "C. cousin",
-          "D. volleyball"
+          "A. volleyball",
+          "B. cousin",
+          "C. sandals",
+          "D. crayon"
         ],
-        "correctAnswerIndex": 3,
-        "hint": "✅ D. volleyball\n👉 volleyball (bóng chuyền) cùng nhóm trò chơi, thể thao."
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. volleyball\n👉 volleyball (bóng chuyền) cùng nhóm thể thao."
       },
       {
         "id": 1089,
@@ -15686,17 +15686,17 @@
       },
       {
         "id": 1112,
-        "question": "Which word belongs to this group?\ntag, hopscotch, football, ___",
+        "question": "Which word belongs to this group?\nhopscotch, football, karate, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. hide and seek",
-          "B. Monday",
-          "C. leg",
-          "D. cousin"
+          "A. cousin",
+          "B. leg",
+          "C. hide and seek",
+          "D. Monday"
         ],
-        "correctAnswerIndex": 0,
-        "hint": "✅ A. hide and seek\n👉 hide and seek (trốn tìm) cùng nhóm trò chơi, thể thao."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. hide and seek\n👉 hide and seek (trốn tìm) cùng nhóm thể thao."
       },
       {
         "id": 1113,
@@ -15756,17 +15756,17 @@
       },
       {
         "id": 1117,
-        "question": "Which word belongs to this group?\nsoccer, badminton, tag, ___",
+        "question": "Which word belongs to this group?\nsoccer, badminton, prize, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
           "A. tummy",
-          "B. hopscotch",
-          "C. vest",
+          "B. vest",
+          "C. hopscotch",
           "D. cat"
         ],
-        "correctAnswerIndex": 1,
-        "hint": "✅ B. hopscotch\n👉 hopscotch (nhảy lò cò) cùng nhóm trò chơi, thể thao."
+        "correctAnswerIndex": 2,
+        "hint": "✅ C. hopscotch\n👉 hopscotch (nhảy lò cò) cùng nhóm thể thao."
       },
       {
         "id": 1118,
@@ -15952,17 +15952,17 @@
       },
       {
         "id": 1131,
-        "question": "Which word belongs to this group?\ntag, basketball, volleyball, ___",
+        "question": "Which word belongs to this group?\nbasketball, volleyball, hopscotch, ___",
         "questionImageUrl": "",
         "questionAudioUrl": "",
         "choices": [
-          "A. sandwich",
-          "B. football",
+          "A. football",
+          "B. sandwich",
           "C. hot",
           "D. bed"
         ],
-        "correctAnswerIndex": 1,
-        "hint": "✅ B. football\n👉 football (môn bóng đá) cùng nhóm trò chơi, thể thao."
+        "correctAnswerIndex": 0,
+        "hint": "✅ A. football\n👉 football (môn bóng đá) cùng nhóm thể thao."
       },
       {
         "id": 1132,

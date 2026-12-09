@@ -2056,7 +2056,7 @@
         "imageNames": [
           "Close the door.",
           "Close the drawer.",
-          "Close the diary."
+          "Close the drone."
         ],
         "correctIndex": 1,
         "hint": "Close the drawer: Hãy đóng ngăn kéo lại."
@@ -2107,7 +2107,7 @@
         "imageNames": [
           "Close the drawer.",
           "Close the door.",
-          "Close the diary."
+          "Close the drone."
         ],
         "correctIndex": 1,
         "hint": "Close the door: Hãy đóng cửa lại."
@@ -5587,9 +5587,9 @@
           ""
         ],
         "imageNames": [
-          "We have eighteen balls.",
+          "We have seventeen balls.",
           "We have sixteen balls.",
-          "We have seventeen balls."
+          "We have sixty balls."
         ],
         "correctIndex": 1,
         "hint": "We have sixteen balls: Chúng mình có mười sáu quả bóng."
@@ -5664,7 +5664,7 @@
       },
       {
         "id": 1438,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ihaveoneapples.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ihaveoneapple.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -5673,11 +5673,11 @@
         ],
         "imageNames": [
           "I have two apples.",
-          "I have one apples.",
+          "I have one apple.",
           "I have three apples."
         ],
         "correctIndex": 1,
-        "hint": "I have one apples: Mình có một quả táo."
+        "hint": "I have one apple: Mình có một quả táo."
       },
       {
         "id": 1439,
@@ -5961,9 +5961,9 @@
           ""
         ],
         "imageNames": [
-          "She has eleven hat.",
+          "She has eleven hats.",
           "She has one hat.",
-          "She has seven hat."
+          "She has seven hats."
         ],
         "correctIndex": 1,
         "hint": "She has one hat: Cô ấy có một cái mũ."
@@ -6038,7 +6038,7 @@
       },
       {
         "id": 1460,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shehassevenhat.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shehassevenhats.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -6046,12 +6046,12 @@
           ""
         ],
         "imageNames": [
-          "She has seven hat.",
-          "She has sixteen hat.",
-          "She has seventeen hat."
+          "She has seven hats.",
+          "She has sixteen hats.",
+          "She has seventeen hats."
         ],
         "correctIndex": 0,
-        "hint": "She has seven hat: Cô ấy có bảy cái mũ."
+        "hint": "She has seven hats: Cô ấy có bảy cái mũ."
       },
       {
         "id": 1461,
@@ -6242,7 +6242,7 @@
       },
       {
         "id": 1472,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shehaselevenhat.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shehaselevenhats.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -6251,11 +6251,11 @@
         ],
         "imageNames": [
           "She has one hat.",
-          "She has seven hat.",
-          "She has eleven hat."
+          "She has seven hats.",
+          "She has eleven hats."
         ],
         "correctIndex": 2,
-        "hint": "She has eleven hat: Cô ấy có mười một cái mũ."
+        "hint": "She has eleven hats: Cô ấy có mười một cái mũ."
       },
       {
         "id": 1473,
@@ -6386,7 +6386,7 @@
           ""
         ],
         "imageNames": [
-          "I have one apples.",
+          "I have one apple.",
           "I have two apples.",
           "I have three apples."
         ],
@@ -7872,9 +7872,9 @@
           ""
         ],
         "imageNames": [
-          "My old bag is big.",
+          "My one bag is big.",
           "My orange bag is big.",
-          "My open bag is big."
+          "My oval bag is big."
         ],
         "correctIndex": 1,
         "hint": "My orange bag is big: Cái cặp màu cam của mình to."
@@ -8587,8 +8587,8 @@
         ],
         "imageNames": [
           "My old bag is big.",
-          "My orange bag is big.",
-          "My open bag is big."
+          "My oval bag is big.",
+          "My orange bag is big."
         ],
         "correctIndex": 0,
         "hint": "My old bag is big: Cái cặp cũ của mình to."
@@ -10277,8 +10277,8 @@
         ],
         "imageNames": [
           "Dad is in the kitchen.",
-          "Dad is in the koala.",
-          "Dad is in the kitten."
+          "Dad is in the kettle.",
+          "Dad is in the keyboard."
         ],
         "correctIndex": 0,
         "hint": "Dad is in the kitchen: Bố đang ở trong bếp."
@@ -10378,9 +10378,9 @@
           ""
         ],
         "imageNames": [
-          "Dad is in the children.",
+          "Dad is in the cup.",
           "Dad is in the car.",
-          "Dad is in the cousin."
+          "Dad is in the chair."
         ],
         "correctIndex": 1,
         "hint": "Dad is in the car: Bố đang ở trong xe."
@@ -11076,8 +11076,8 @@
         ],
         "imageNames": [
           "Dad is in the class.",
-          "Dad is in the child.",
-          "Dad is in the cousin."
+          "Dad is in the castle.",
+          "Dad is in the clinic."
         ],
         "correctIndex": 0,
         "hint": "Dad is in the class: Bố đang ở trong lớp."
@@ -16876,7 +16876,7 @@
           ""
         ],
         "imageNames": [
-          "She wears stockings.",
+          "She wears skirts.",
           "She wears sandals.",
           "She wears sunglasses."
         ],
@@ -17267,7 +17267,7 @@
           ""
         ],
         "imageNames": [
-          "She wears stockings.",
+          "She wears saturdays.",
           "She wears sandals.",
           "She wears sunglasses."
         ],
@@ -17438,7 +17438,7 @@
         ],
         "imageNames": [
           "I like this jacket.",
-          "I like this jeans.",
+          "I like this jungle.",
           "I like this jumper."
         ],
         "correctIndex": 0,
@@ -17463,7 +17463,7 @@
       },
       {
         "id": 1805,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ilikethisjeans.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/ilikethesejeans.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -17471,12 +17471,12 @@
           ""
         ],
         "imageNames": [
-          "I like this jeans.",
+          "I like these jeans.",
           "I like this jacket.",
           "I like this jumper."
         ],
         "correctIndex": 0,
-        "hint": "I like this jeans: Mình thích chiếc quần bò này."
+        "hint": "I like these jeans: Mình thích chiếc quần bò này."
       },
       {
         "id": 1806,
@@ -17862,8 +17862,8 @@
           ""
         ],
         "imageNames": [
-          "I like this jeans.",
           "I like this jacket.",
+          "I like this juice.",
           "I like this jumper."
         ],
         "correctIndex": 2,
@@ -19297,9 +19297,9 @@
           ""
         ],
         "imageNames": [
-          "I can see a bean.",
+          "I can see a bone.",
           "I can see a banana.",
-          "I can see a bread."
+          "I can see a bank."
         ],
         "correctIndex": 1,
         "hint": "I can see a banana.: Mình thấy quả chuối."
@@ -19561,7 +19561,7 @@
       },
       {
         "id": 1863,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/icanseeabread.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/icanseebread.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -19571,10 +19571,10 @@
         "imageNames": [
           "I can see a bean.",
           "I can see a banana.",
-          "I can see a bread."
+          "I can see bread."
         ],
         "correctIndex": 2,
-        "hint": "I can see a bread.: Mình thấy bánh mì."
+        "hint": "I can see bread.: Mình thấy bánh mì."
       },
       {
         "id": 1864,
@@ -23885,8 +23885,8 @@
         ],
         "imageNames": [
           "The bird is in the nest.",
-          "The bird is in the net.",
-          "The bird is in the neck."
+          "The bird is in the night.",
+          "The bird is in the noon."
         ],
         "correctIndex": 0,
         "hint": "The bird is in the nest: Con chim ở trong tổ."
@@ -24071,9 +24071,9 @@
           ""
         ],
         "imageNames": [
-          "The bird is in the neck.",
+          "The bird is in the night.",
           "The bird is in the net.",
-          "The bird is in the nest."
+          "The bird is in the notebook."
         ],
         "correctIndex": 1,
         "hint": "The bird is in the net: Con chim ở trong lưới."
@@ -24514,8 +24514,8 @@
         ],
         "imageNames": [
           "The bird is in the neck.",
-          "The bird is in the nest.",
-          "The bird is in the net."
+          "The bird is in the night.",
+          "The bird is in the november."
         ],
         "correctIndex": 0,
         "hint": "The bird is in the neck: Con chim ở trên cổ."
@@ -30263,7 +30263,7 @@
           ""
         ],
         "imageNames": [
-          "I sit in the kitten.",
+          "I sit in the karate.",
           "I sit in the kitchen.",
           "I sit in the knife."
         ],
@@ -30536,7 +30536,7 @@
         ],
         "imageNames": [
           "We eat in the dish.",
-          "We eat in the door.",
+          "We eat in the desert.",
           "We eat in the diner."
         ],
         "correctIndex": 2,
@@ -30705,7 +30705,7 @@
           ""
         ],
         "imageNames": [
-          "Mum is in the kitten.",
+          "Mum is in the karate.",
           "Mum is in the knife.",
           "Mum is in the kitchen."
         ],
@@ -30807,7 +30807,7 @@
           ""
         ],
         "imageNames": [
-          "The ball is in the yard.",
+          "The ball is in the rugby.",
           "The ball is in the yoga.",
           "The ball is in the yacht."
         ],
@@ -31080,7 +31080,7 @@
         ],
         "imageNames": [
           "The ball is in the yard.",
-          "The ball is in the yak.",
+          "The ball is in the blackboard.",
           "The ball is in the yoga."
         ],
         "correctIndex": 0,
@@ -31113,8 +31113,8 @@
           ""
         ],
         "imageNames": [
-          "We eat in the desk.",
-          "We eat in the door.",
+          "We eat in the dish.",
+          "We eat in the desert.",
           "We eat in the dorm."
         ],
         "correctIndex": 2,
@@ -32429,9 +32429,9 @@
           ""
         ],
         "imageNames": [
-          "Play in the sandbox.",
+          "Play in the sun.",
           "Play in the sand.",
-          "Play in the snow."
+          "Play in the scooter."
         ],
         "correctIndex": 1,
         "hint": "Play in the sand: Hãy chơi trên cát."
@@ -32481,8 +32481,8 @@
         ],
         "imageNames": [
           "The cat is in the box.",
-          "The cat is in the ball.",
-          "The cat is in the boat."
+          "The cat is in the bush.",
+          "The cat is in the bin."
         ],
         "correctIndex": 0,
         "hint": "The cat is in the box: Con mèo ở trong cái hộp."
@@ -32871,9 +32871,9 @@
           ""
         ],
         "imageNames": [
-          "Play in the sand.",
+          "Play in the sun.",
           "Play in the snow.",
-          "Play in the sandbox."
+          "Play in the sky."
         ],
         "correctIndex": 1,
         "hint": "Play in the snow: Hãy chơi trong tuyết."
@@ -33025,8 +33025,8 @@
         ],
         "imageNames": [
           "Kick the ball into the garden.",
-          "Kick the ball into the garage.",
-          "Kick the ball into the goal."
+          "Kick the ball into the goal.",
+          "Kick the ball into the guitar."
         ],
         "correctIndex": 0,
         "hint": "Kick the ball into the garden: Hãy đá bóng vào vườn."
@@ -33041,9 +33041,9 @@
           ""
         ],
         "imageNames": [
-          "Kick the ball into the goal.",
+          "Kick the ball into the goose.",
           "Kick the ball into the garage.",
-          "Kick the ball into the garden."
+          "Kick the ball into the goal."
         ],
         "correctIndex": 1,
         "hint": "Kick the ball into the garage: Hãy đá bóng vào ga-ra."
@@ -33449,9 +33449,9 @@
           ""
         ],
         "imageNames": [
-          "Kick the ball into the garage.",
+          "Kick the ball into the guitar.",
           "Kick the ball into the goal.",
-          "Kick the ball into the garden."
+          "Kick the ball into the goldfish."
         ],
         "correctIndex": 1,
         "hint": "Kick the ball into the goal: Hãy đá bóng vào khung thành."
@@ -34834,8 +34834,8 @@
         ],
         "imageNames": [
           "She rides a bike.",
-          "She rides a board.",
-          "She rides a bus."
+          "She rides a bus.",
+          "She rides a boat."
         ],
         "correctIndex": 0,
         "hint": "She rides a bike: Cô ấy đi xe đạp."
@@ -35292,9 +35292,9 @@
           ""
         ],
         "imageNames": [
-          "She rides a bike.",
+          "She rides a bicycle.",
           "She rides a bus.",
-          "She rides a board."
+          "She rides a boat."
         ],
         "correctIndex": 1,
         "hint": "She rides a bus: Cô ấy đi xe buýt."
@@ -39166,8 +39166,8 @@
         ],
         "imageNames": [
           "I live in a village.",
-          "I live in a volleyball.",
-          "I live in a violin."
+          "I live in a vase.",
+          "I live in a volleyball."
         ],
         "correctIndex": 0,
         "hint": "I live in a village: Mình sống ở một ngôi làng."
