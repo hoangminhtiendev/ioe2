@@ -1799,8 +1799,8 @@
           ""
         ],
         "imageNames": [
-          "Wave your hall.",
-          "Wave your hotel.",
+          "Wave your hair.",
+          "Wave your head.",
           "Wave your hand."
         ],
         "correctIndex": 2,
@@ -3746,7 +3746,7 @@
         "imageNames": [
           "This is a paintbrush.",
           "This is a pencil.",
-          "This is a pocket."
+          "This is a picture."
         ],
         "correctIndex": 1,
         "hint": "This is a pencil: Đây là một cây bút chì."
@@ -3949,7 +3949,7 @@
         ],
         "imageNames": [
           "She has a scooter.",
-          "She has a sharpener.",
+          "She has a scarf.",
           "She has a stapler."
         ],
         "correctIndex": 0,
@@ -8552,8 +8552,8 @@
           ""
         ],
         "imageNames": [
-          "It is a stripe.",
-          "It is a spot.",
+          "It is a star.",
+          "It is a heart.",
           "It is a square."
         ],
         "correctIndex": 2,
@@ -10329,7 +10329,7 @@
         "imageNames": [
           "I call my mum.",
           "I call my mother.",
-          "I call my mate."
+          "I call my miner."
         ],
         "correctIndex": 1,
         "hint": "I call my mother: Mình gọi người mẹ của mình."
@@ -10463,7 +10463,7 @@
           ""
         ],
         "imageNames": [
-          "I kiss my mate.",
+          "I kiss my man.",
           "I kiss my mother.",
           "I kiss my mum."
         ],
@@ -10635,7 +10635,7 @@
         "imageNames": [
           "I kiss my mother.",
           "I kiss my mum.",
-          "I kiss my mate."
+          "I kiss my man."
         ],
         "correctIndex": 0,
         "hint": "I kiss my mother: Mình hôn người mẹ của mình."
@@ -10769,7 +10769,7 @@
           ""
         ],
         "imageNames": [
-          "I call my mate.",
+          "I call my miner.",
           "I call my mum.",
           "I call my mother."
         ],
@@ -10788,7 +10788,7 @@
         "imageNames": [
           "I love my baby.",
           "I love my brother.",
-          "I love my bird."
+          "I love my beekeeper."
         ],
         "correctIndex": 1,
         "hint": "I love my brother: Mình yêu anh trai mình."
@@ -10990,7 +10990,7 @@
           ""
         ],
         "imageNames": [
-          "I love my bird.",
+          "I love my boy.",
           "I love my baby.",
           "I love my brother."
         ],
@@ -13073,7 +13073,7 @@
         "imageNames": [
           "They are afraid.",
           "They are angry.",
-          "They are animal."
+          "They are happy."
         ],
         "correctIndex": 1,
         "hint": "They are angry: Họ đang giận."
@@ -13294,7 +13294,7 @@
         "imageNames": [
           "They are afraid.",
           "They are angry.",
-          "They are adult."
+          "They are colourful."
         ],
         "correctIndex": 0,
         "hint": "They are afraid: Họ đang sợ."
@@ -14592,7 +14592,7 @@
         ],
         "imageNames": [
           "Shake your head.",
-          "Shake your hips.",
+          "Shake your hair.",
           "Shake your hand."
         ],
         "correctIndex": 0,
@@ -14693,7 +14693,7 @@
           ""
         ],
         "imageNames": [
-          "Wave your heel.",
+          "Wave your hair.",
           "Wave your head.",
           "Wave your hand."
         ],
@@ -14711,8 +14711,8 @@
         ],
         "imageNames": [
           "Touch your shoulder.",
-          "Touch your shoe.",
-          "Touch your shin."
+          "Touch your stomach.",
+          "Touch your tooth."
         ],
         "correctIndex": 0,
         "hint": "Touch your shoulder: Hãy chạm vào vai bạn."
@@ -15341,7 +15341,7 @@
         "imageNames": [
           "I wash my hair.",
           "I wash my hands.",
-          "I wash my hat."
+          "I wash my teeth."
         ],
         "correctIndex": 1,
         "hint": "I wash my hands: Mình rửa tay."
@@ -15357,8 +15357,8 @@
         ],
         "imageNames": [
           "Wave your scarf.",
-          "Wave your shrug.",
-          "Wave your scratch."
+          "Wave your skirt.",
+          "Wave your sleeve."
         ],
         "correctIndex": 0,
         "hint": "Wave your scarf: Hãy vẫy khăn."
@@ -15373,9 +15373,9 @@
           ""
         ],
         "imageNames": [
-          "Point to your karate.",
+          "Point to your beard.",
           "Point to your knee.",
-          "Point to your kangaroo."
+          "Point to your leg."
         ],
         "correctIndex": 1,
         "hint": "Point to your knee: Hãy chỉ vào đầu gối bạn."
@@ -15391,7 +15391,7 @@
         ],
         "imageNames": [
           "Bend your arm.",
-          "Bend your afternoon.",
+          "Bend your arms.",
           "Bend your ankle."
         ],
         "correctIndex": 2,
@@ -15408,7 +15408,7 @@
         ],
         "imageNames": [
           "Point to your neck.",
-          "Point to your nurse.",
+          "Point to your eyes.",
           "Point to your nose."
         ],
         "correctIndex": 2,
@@ -15443,7 +15443,7 @@
         "imageNames": [
           "Point to your nose.",
           "Point to your neck.",
-          "Point to your nest."
+          "Point to your toe."
         ],
         "correctIndex": 1,
         "hint": "Point to your neck: Hãy chỉ vào cổ bạn."
@@ -15544,7 +15544,7 @@
         ],
         "imageNames": [
           "I wash my hair.",
-          "I wash my hat.",
+          "I wash my head.",
           "I wash my hands."
         ],
         "correctIndex": 0,
@@ -15560,8 +15560,8 @@
           ""
         ],
         "imageNames": [
-          "Open your magazine.",
-          "Open your map.",
+          "Open your moustache.",
+          "Open your feet.",
           "Open your mouth."
         ],
         "correctIndex": 2,
@@ -15578,7 +15578,7 @@
         ],
         "imageNames": [
           "Bend your kitchen.",
-          "Bend your karate.",
+          "Bend your foot.",
           "Bend your knee."
         ],
         "correctIndex": 2,
@@ -15594,7 +15594,7 @@
           ""
         ],
         "imageNames": [
-          "Shake your hips.",
+          "Shake your hair.",
           "Shake your head.",
           "Shake your hand."
         ],
@@ -19078,7 +19078,7 @@
         "imageNames": [
           "I want some rolls.",
           "I want some rice.",
-          "I want some raisins."
+          "I want some cakes."
         ],
         "correctIndex": 1,
         "hint": "I want some rice.: Mình muốn ít cơm."
@@ -19382,7 +19382,7 @@
           ""
         ],
         "imageNames": [
-          "We eat nuggets.",
+          "We eat sandwiches.",
           "We eat nuts.",
           "We eat noodles."
         ],
@@ -19672,7 +19672,7 @@
         ],
         "imageNames": [
           "They want tea.",
-          "They want tomatoes.",
+          "They want coffee.",
           "They want toast."
         ],
         "correctIndex": 0,
@@ -19825,7 +19825,7 @@
         ],
         "imageNames": [
           "Dad wants cola.",
-          "Dad wants cocoa.",
+          "Dad wants water.",
           "Dad wants coffee."
         ],
         "correctIndex": 0,
@@ -19894,7 +19894,7 @@
         "imageNames": [
           "We eat nuts.",
           "We eat noodles.",
-          "We eat nuggets."
+          "We eat soup."
         ],
         "correctIndex": 1,
         "hint": "We eat noodles.: Chúng mình ăn mì."
@@ -19926,7 +19926,7 @@
           ""
         ],
         "imageNames": [
-          "She has a pie.",
+          "She has a papaya.",
           "She has a plum.",
           "She has a pear."
         ],
@@ -19977,7 +19977,7 @@
           ""
         ],
         "imageNames": [
-          "Dad wants cocoa.",
+          "Dad wants water.",
           "Dad wants coffee.",
           "Dad wants cola."
         ],
@@ -19994,7 +19994,7 @@
           ""
         ],
         "imageNames": [
-          "The syrup is hot.",
+          "The sandwich is hot.",
           "The sauce is hot.",
           "The soup is hot."
         ],
@@ -20045,7 +20045,7 @@
           ""
         ],
         "imageNames": [
-          "She has a pie.",
+          "She has a pineapple.",
           "She has a plum.",
           "She has a pear."
         ],
@@ -20064,7 +20064,7 @@
         "imageNames": [
           "I want some rice.",
           "I want some rolls.",
-          "I want some raisins."
+          "I want some radishes."
         ],
         "correctIndex": 1,
         "hint": "I want some rolls.: Mình muốn ít bánh mì cuộn."
@@ -20079,7 +20079,7 @@
           ""
         ],
         "imageNames": [
-          "The syrup is hot.",
+          "The stone is hot.",
           "The sauce is hot.",
           "The soup is hot."
         ],
@@ -22111,7 +22111,7 @@
         "imageNames": [
           "Blow the candles.",
           "Blow the chips.",
-          "Blow the crackers."
+          "Blow the campfire."
         ],
         "correctIndex": 0,
         "hint": "Blow the candles: Hãy thổi nến."
@@ -23886,7 +23886,7 @@
         "imageNames": [
           "The bird is in the nest.",
           "The bird is in the night.",
-          "The bird is in the noon."
+          "The bird is in the shell."
         ],
         "correctIndex": 0,
         "hint": "The bird is in the nest: Con chim ở trong tổ."
@@ -24515,7 +24515,7 @@
         "imageNames": [
           "The bird is in the neck.",
           "The bird is in the night.",
-          "The bird is in the november."
+          "The bird is in the face."
         ],
         "correctIndex": 0,
         "hint": "The bird is in the neck: Con chim ở trên cổ."
@@ -30214,7 +30214,7 @@
         "imageNames": [
           "I am in the kitchen.",
           "I am in the karate.",
-          "I am in the knife."
+          "I am in the bathroom."
         ],
         "correctIndex": 0,
         "hint": "I am in the kitchen: Mình đang ở trong bếp."
@@ -30265,7 +30265,7 @@
         "imageNames": [
           "I sit in the karate.",
           "I sit in the kitchen.",
-          "I sit in the knife."
+          "I sit in the bathroom."
         ],
         "correctIndex": 1,
         "hint": "I sit in the kitchen: Mình ngồi trong bếp."
@@ -30281,8 +30281,8 @@
         ],
         "imageNames": [
           "I am in the kindergarten.",
-          "I am in the knife.",
-          "I am in the kitchen."
+          "I am in the kitchen.",
+          "I am in the keyboard."
         ],
         "correctIndex": 0,
         "hint": "I am in the kindergarten: Mình đang ở trường mẫu giáo."
@@ -30706,7 +30706,7 @@
         ],
         "imageNames": [
           "Mum is in the karate.",
-          "Mum is in the knife.",
+          "Mum is in the backyard.",
           "Mum is in the kitchen."
         ],
         "correctIndex": 2,
@@ -30892,7 +30892,7 @@
           ""
         ],
         "imageNames": [
-          "Answer the quiet.",
+          "Answer the quiz.",
           "Answer the question.",
           "Answer the queen."
         ],
@@ -39727,7 +39727,7 @@
         ],
         "imageNames": [
           "I live in a city.",
-          "I live in a change.",
+          "I live in a cinema.",
           "I live in a customer."
         ],
         "correctIndex": 0,

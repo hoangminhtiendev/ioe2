@@ -80,7 +80,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/imfinethankyou.mp3",
         "choices": [
-          "A. I'm free, thank you.",
+          "A. I'm saying, thank you.",
           "B. I'm fine, thank you.",
           "C. I'm fit, thank you.",
           "D. I'm full, thank you."
@@ -671,7 +671,7 @@
           "A. A girl is cleaning the board.",
           "B. A girl is cleaning the bed.",
           "C. A girl is cleaning the boy.",
-          "D. A girl is cleaning the buddy."
+          "D. A girl is cleaning the books."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. A girl is cleaning the board.\n👉 🎧 Bài nghe: A girl is cleaning the board.\nMột bạn gái đang lau bảng."
@@ -858,7 +858,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/isthisyourruler.mp3",
         "choices": [
           "A. Is this your rubber?",
-          "B. Is this your river?",
+          "B. Is this your notebook?",
           "C. Is this your rice?",
           "D. Is this your ruler?"
         ],
@@ -1082,7 +1082,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/agirlisholdingapairofscissors.mp3",
         "choices": [
           "A. A girl is holding a poster of scissors.",
-          "B. A girl is holding a pocket of scissors.",
+          "B. A girl is holding a pencil case.",
           "C. A girl is holding a page of scissors.",
           "D. A girl is holding a pair of scissors."
         ],
@@ -2637,7 +2637,7 @@
         "choices": [
           "A. I like purple.",
           "B. I like pasta.",
-          "C. I like paper.",
+          "C. I like blue.",
           "D. I like pink."
         ],
         "correctAnswerIndex": 0,
@@ -2747,10 +2747,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/whatshapeisit.mp3",
         "choices": [
-          "A. What star is it?",
-          "B. What square is it?",
+          "A. What size is it?",
+          "B. What sound is it?",
           "C. What shape is it?",
-          "D. What silver is it?"
+          "D. What smell is it?"
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. What shape is it?\n👉 🎧 Bài nghe: What shape is it?\nNó là hình gì?."
@@ -4001,9 +4001,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/adadisplayingwithhisdaughter.mp3",
         "choices": [
           "A. A dad is playing with his daughter.",
-          "B. A dad is playing with his dentist.",
+          "B. A dad is playing with his brother.",
           "C. A dad is playing with his dad.",
-          "D. A dad is playing with his doctor."
+          "D. A dad is playing with his mum."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. A dad is playing with his daughter.\n👉 🎧 Bài nghe: A dad is playing with his daughter.\nMột người bố đang chơi với con gái."
@@ -4765,7 +4765,7 @@
         "choices": [
           "A. A thirsty girl is drinking water.",
           "B. A tidy girl is drinking water.",
-          "C. A thankful girl is drinking water.",
+          "C. A happy girl is drinking water.",
           "D. A thin girl is drinking water."
         ],
         "correctAnswerIndex": 0,
@@ -5953,7 +5953,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/canyouhelpme.mp3",
         "choices": [
-          "A. Can you hug me?",
+          "A. Can you send me?",
           "B. Can you hear me?",
           "C. Can you help me?",
           "D. Can you hold this?"
@@ -6065,7 +6065,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/imwearingacoat.mp3",
         "choices": [
-          "A. I'm wearing a cardigan.",
+          "A. I'm wearing a necklace.",
           "B. I'm wearing a cap.",
           "C. I'm wearing a costume.",
           "D. I'm wearing a coat."
@@ -6697,7 +6697,7 @@
         "choices": [
           "A. Wash your shoes.",
           "B. Wash your socks.",
-          "C. Wash your saturns.",
+          "C. Wash your sandals.",
           "D. Wash your shirts."
         ],
         "correctAnswerIndex": 3,
@@ -9055,9 +9055,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/thekitteniscute.mp3",
         "choices": [
           "A. The kitten is cute.",
-          "B. The kitten is collect.",
+          "B. The kitten is cuddly.",
           "C. The kitten is close.",
-          "D. The kitten is cross."
+          "D. The kitten is clean."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The kitten is cute.\n👉 🎧 Bài nghe: The kitten is cute.\nMèo con dễ thương."
@@ -9327,10 +9327,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/thesnakeislong.mp3",
         "choices": [
-          "A. The snake is like.",
+          "A. The snake is thin.",
           "B. The snake is long.",
-          "C. The snake is lonely.",
-          "D. The snake is large."
+          "C. The snake is large.",
+          "D. The snake is short."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The snake is long.\n👉 🎧 Bài nghe: The snake is long.\nCon rắn dài."
@@ -9540,7 +9540,7 @@
           "A. Do you like the zoo?",
           "B. Do you like the zebra?",
           "C. Do you like the zebu?",
-          "D. Do you like the zip?"
+          "D. Do you like the aquarium?"
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. Do you like the zoo?\n👉 🎧 Bài nghe: Do you like the zoo?\nBạn có thích sở thú không?."
@@ -10653,7 +10653,7 @@
           "A. I play with my dice.",
           "B. I play with my doll.",
           "C. I play with my drum.",
-          "D. I play with my dinosaur."
+          "D. I play with my robot."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. I play with my doll.\n👉 🎧 Bài nghe: I play with my doll.\nMình chơi với búp bê."
@@ -10930,7 +10930,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/myrobotisnew.mp3",
         "choices": [
-          "A. My robot is ninth.",
+          "A. My robot is nice.",
           "B. My robot is number.",
           "C. My robot is neat.",
           "D. My robot is new."
@@ -11343,7 +11343,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe2/audios/shesinthekitchen.mp3",
         "choices": [
-          "A. She's in the knife.",
+          "A. She's in the backyard.",
           "B. She's in the keyboard.",
           "C. She's in the karate.",
           "D. She's in the kitchen."
@@ -14859,7 +14859,7 @@
         "choices": [
           "A. I want to go to the zebu.",
           "B. I want to go to the zebra.",
-          "C. I want to go to the zip.",
+          "C. I want to go to the village.",
           "D. I want to go to the zoo."
         ],
         "correctAnswerIndex": 3,
